@@ -1,0 +1,4513 @@
+{
+  "schemaVersion": 1,
+  "method": "PDFium 216dpi sRGB; per-channel median of 3x3pt top/left/right interior patches, away from cube lettering; approximate PDF colours, not measured paint",
+  "sources": {
+    "army-painter-speedpaint-practical": {
+      "url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/A3_Speedpaint_Practical_Naming_Chart.pdf?v=1719908068",
+      "sha256": "328814842ba65f4049db3fc4d2ef72db4d2fd614ab47dbc42e16290a6c0b4f8f",
+      "rangeId": "speedpaint-2"
+    }
+  },
+  "paints": [
+    {
+      "id": "speedpaint-2-grim-black",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Grim Black",
+      "secondaryName": "Black",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#000000",
+      "colorFaces": {
+        "top": "#000000",
+        "left": "#33332e",
+        "right": "#22211c"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        206.5,
+        56.05,
+        209.5
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          206.5,
+          56.05,
+          209.5
+        ],
+        "left": [
+          42.05,
+          230.5,
+          45.05,
+          233.5
+        ],
+        "right": [
+          64.05,
+          230.5,
+          67.05,
+          233.5
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        203.0,
+        73.1,
+        243.56
+      ]
+    },
+    {
+      "id": "speedpaint-2-occultist-cloak",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Occultist Cloak",
+      "secondaryName": "Blackish Blue Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#2e2f3b",
+      "colorFaces": {
+        "top": "#2e2f3b",
+        "left": "#626574",
+        "right": "#1e1d20"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        256.151,
+        56.05,
+        259.151
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          256.151,
+          56.05,
+          259.151
+        ],
+        "left": [
+          42.05,
+          280.151,
+          45.05,
+          283.151
+        ],
+        "right": [
+          64.05,
+          280.151,
+          67.05,
+          283.151
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        252.651,
+        73.1,
+        293.212
+      ]
+    },
+    {
+      "id": "speedpaint-2-gravelord-grey",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Gravelord Grey",
+      "secondaryName": "Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#43464a",
+      "colorFaces": {
+        "top": "#43464a",
+        "left": "#75797e",
+        "right": "#303234"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        305.803,
+        56.05,
+        308.803
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          305.803,
+          56.05,
+          308.803
+        ],
+        "left": [
+          42.05,
+          329.803,
+          45.05,
+          332.803
+        ],
+        "right": [
+          64.05,
+          329.803,
+          67.05,
+          332.803
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        302.303,
+        73.1,
+        342.863
+      ]
+    },
+    {
+      "id": "speedpaint-2-holy-white",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Holy White",
+      "secondaryName": "Greyish White",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ececec",
+      "colorFaces": {
+        "top": "#ececec",
+        "left": "#cfd0d0",
+        "right": "#a7a9a9"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        355.454,
+        56.05,
+        358.454
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          355.454,
+          56.05,
+          358.454
+        ],
+        "left": [
+          42.05,
+          379.454,
+          45.05,
+          382.454
+        ],
+        "right": [
+          64.05,
+          379.454,
+          67.05,
+          382.454
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        351.954,
+        73.1,
+        392.514
+      ]
+    },
+    {
+      "id": "speedpaint-2-blinding-light",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Blinding Light",
+      "secondaryName": "White",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ffffff",
+      "colorFaces": {
+        "top": "#ffffff",
+        "left": "#e2e3e3",
+        "right": "#bbbdbd"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        405.106,
+        56.05,
+        408.106
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          405.106,
+          56.05,
+          408.106
+        ],
+        "left": [
+          42.05,
+          429.106,
+          45.05,
+          432.106
+        ],
+        "right": [
+          64.05,
+          429.106,
+          67.05,
+          432.106
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        401.606,
+        73.1,
+        442.166
+      ]
+    },
+    {
+      "id": "speedpaint-2-cloudburst-blue",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Cloudburst Blue",
+      "secondaryName": "Dark Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#38415a",
+      "colorFaces": {
+        "top": "#38415a",
+        "left": "#696d81",
+        "right": "#2d3247"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        454.757,
+        56.05,
+        457.757
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          454.757,
+          56.05,
+          457.757
+        ],
+        "left": [
+          42.05,
+          478.757,
+          45.05,
+          481.757
+        ],
+        "right": [
+          64.05,
+          478.757,
+          67.05,
+          481.757
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        451.257,
+        73.1,
+        491.817
+      ]
+    },
+    {
+      "id": "speedpaint-2-runic-grey",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Runic Grey",
+      "secondaryName": "Bluish Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#537a8c",
+      "colorFaces": {
+        "top": "#537a8c",
+        "left": "#899ca9",
+        "right": "#405f6c"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        504.409,
+        56.05,
+        507.409
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          504.409,
+          56.05,
+          507.409
+        ],
+        "left": [
+          42.05,
+          528.409,
+          45.05,
+          531.409
+        ],
+        "right": [
+          64.05,
+          528.409,
+          67.05,
+          531.409
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        500.909,
+        73.1,
+        541.469
+      ]
+    },
+    {
+      "id": "speedpaint-2-ashen-stone",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ashen Stone",
+      "secondaryName": "Light Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#b7c1c6",
+      "colorFaces": {
+        "top": "#b7c1c6",
+        "left": "#cbd4d7",
+        "right": "#718392"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        554.061,
+        56.05,
+        557.061
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          554.061,
+          56.05,
+          557.061
+        ],
+        "left": [
+          42.05,
+          578.061,
+          45.05,
+          581.061
+        ],
+        "right": [
+          64.05,
+          578.061,
+          67.05,
+          581.061
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        550.561,
+        73.1,
+        591.12
+      ]
+    },
+    {
+      "id": "speedpaint-2-battleship-grey",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Battleship Grey",
+      "secondaryName": "Light Bluish Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#bbced7",
+      "colorFaces": {
+        "top": "#bbced7",
+        "left": "#d5e1e7",
+        "right": "#6d99ac"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        603.712,
+        56.05,
+        606.712
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          603.712,
+          56.05,
+          606.712
+        ],
+        "left": [
+          42.05,
+          627.712,
+          45.05,
+          630.712
+        ],
+        "right": [
+          64.05,
+          627.712,
+          67.05,
+          630.712
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        600.212,
+        73.1,
+        640.772
+      ]
+    },
+    {
+      "id": "speedpaint-2-dusk-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Dusk Red",
+      "secondaryName": "Pale Purplish Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#703c3b",
+      "colorFaces": {
+        "top": "#703c3b",
+        "left": "#9d5f5a",
+        "right": "#43221a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        653.363,
+        56.05,
+        656.363
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          653.363,
+          56.05,
+          656.363
+        ],
+        "left": [
+          42.05,
+          677.363,
+          45.05,
+          680.363
+        ],
+        "right": [
+          64.05,
+          677.363,
+          67.05,
+          680.363
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        649.863,
+        73.1,
+        690.423
+      ]
+    },
+    {
+      "id": "speedpaint-2-satchel-brown",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Satchel Brown",
+      "secondaryName": "Dark Reddish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#5c382a",
+      "colorFaces": {
+        "top": "#5c382a",
+        "left": "#7e4e3b",
+        "right": "#3f2a22"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        703.015,
+        56.05,
+        706.015
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          703.015,
+          56.05,
+          706.015
+        ],
+        "left": [
+          42.05,
+          727.015,
+          45.05,
+          730.015
+        ],
+        "right": [
+          64.05,
+          727.015,
+          67.05,
+          730.015
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        699.515,
+        73.1,
+        740.075
+      ]
+    },
+    {
+      "id": "speedpaint-2-dark-wood",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Dark Wood",
+      "secondaryName": "Deep Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#452b0b",
+      "colorFaces": {
+        "top": "#452b0b",
+        "left": "#725941",
+        "right": "#321b00"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        752.667,
+        56.05,
+        755.667
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          752.667,
+          56.05,
+          755.667
+        ],
+        "left": [
+          42.05,
+          776.667,
+          45.05,
+          779.667
+        ],
+        "right": [
+          64.05,
+          776.667,
+          67.05,
+          779.667
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        749.167,
+        73.1,
+        789.726
+      ]
+    },
+    {
+      "id": "speedpaint-2-burnished-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Burnished Red",
+      "secondaryName": "Reddish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#653a2e",
+      "colorFaces": {
+        "top": "#653a2e",
+        "left": "#8d5540",
+        "right": "#462312"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        802.318,
+        56.05,
+        805.318
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          802.318,
+          56.05,
+          805.318
+        ],
+        "left": [
+          42.05,
+          826.318,
+          45.05,
+          829.318
+        ],
+        "right": [
+          64.05,
+          826.318,
+          67.05,
+          829.318
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        798.818,
+        73.1,
+        839.378
+      ]
+    },
+    {
+      "id": "speedpaint-2-ruddy-fur",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ruddy Fur",
+      "secondaryName": "Deep Reddish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#a1491e",
+      "colorFaces": {
+        "top": "#a1491e",
+        "left": "#bb7a55",
+        "right": "#572e15"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        851.969,
+        56.05,
+        854.969
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          851.969,
+          56.05,
+          854.969
+        ],
+        "left": [
+          42.05,
+          875.969,
+          45.05,
+          878.969
+        ],
+        "right": [
+          64.05,
+          875.969,
+          67.05,
+          878.969
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        848.469,
+        73.1,
+        889.029
+      ]
+    },
+    {
+      "id": "speedpaint-2-hardened-leather",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Hardened Leather",
+      "secondaryName": "Light Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#945201",
+      "colorFaces": {
+        "top": "#945201",
+        "left": "#b6783b",
+        "right": "#573100"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        901.621,
+        56.05,
+        904.621
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          901.621,
+          56.05,
+          904.621
+        ],
+        "left": [
+          42.05,
+          925.621,
+          45.05,
+          928.621
+        ],
+        "right": [
+          64.05,
+          925.621,
+          67.05,
+          928.621
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        898.121,
+        73.1,
+        938.681
+      ]
+    },
+    {
+      "id": "speedpaint-2-noble-skin",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Noble Skin",
+      "secondaryName": "Dark Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#4c4837",
+      "colorFaces": {
+        "top": "#4c4837",
+        "left": "#73695c",
+        "right": "#27231a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        951.273,
+        56.05,
+        954.273
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          951.273,
+          56.05,
+          954.273
+        ],
+        "left": [
+          42.05,
+          975.273,
+          45.05,
+          978.273
+        ],
+        "right": [
+          64.05,
+          975.273,
+          67.05,
+          978.273
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        947.773,
+        73.1,
+        988.332
+      ]
+    },
+    {
+      "id": "speedpaint-2-goddess-glow",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Goddess Glow",
+      "secondaryName": "Light Purplish Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#9c5651",
+      "colorFaces": {
+        "top": "#9c5651",
+        "left": "#b6837b",
+        "right": "#6f3530"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        1000.924,
+        56.05,
+        1003.924
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          1000.924,
+          56.05,
+          1003.924
+        ],
+        "left": [
+          42.05,
+          1024.924,
+          45.05,
+          1027.924
+        ],
+        "right": [
+          64.05,
+          1024.924,
+          67.05,
+          1027.924
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        997.424,
+        73.1,
+        1037.984
+      ]
+    },
+    {
+      "id": "speedpaint-2-warrior-skin",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Warrior Skin",
+      "secondaryName": "Light Reddish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#a67251",
+      "colorFaces": {
+        "top": "#a67251",
+        "left": "#be977c",
+        "right": "#764936"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        53.05,
+        1050.575,
+        56.05,
+        1053.575
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          53.05,
+          1050.575,
+          56.05,
+          1053.575
+        ],
+        "left": [
+          42.05,
+          1074.575,
+          45.05,
+          1077.575
+        ],
+        "right": [
+          64.05,
+          1074.575,
+          67.05,
+          1077.575
+        ]
+      },
+      "cubeBbox": [
+        36.0,
+        1047.075,
+        73.1,
+        1087.635
+      ]
+    },
+    {
+      "id": "speedpaint-2-murder-scene",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Murder Scene",
+      "secondaryName": "Black Purplish Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#6f2638",
+      "colorFaces": {
+        "top": "#6f2638",
+        "left": "#a24863",
+        "right": "#320c17"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        206.5,
+        210.028,
+        209.5
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          206.5,
+          210.028,
+          209.5
+        ],
+        "left": [
+          196.028,
+          230.5,
+          199.028,
+          233.5
+        ],
+        "right": [
+          218.028,
+          230.5,
+          221.028,
+          233.5
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        203.0,
+        227.078,
+        243.56
+      ]
+    },
+    {
+      "id": "speedpaint-2-slaughter-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Slaughter Red",
+      "secondaryName": "Deep Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#9e1123",
+      "colorFaces": {
+        "top": "#9e1123",
+        "left": "#af403f",
+        "right": "#5f0a00"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        256.151,
+        210.028,
+        259.151
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          256.151,
+          210.028,
+          259.151
+        ],
+        "left": [
+          196.028,
+          280.151,
+          199.028,
+          283.151
+        ],
+        "right": [
+          218.028,
+          280.151,
+          221.028,
+          283.151
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        252.651,
+        227.078,
+        293.212
+      ]
+    },
+    {
+      "id": "speedpaint-2-blood-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Blood Red",
+      "secondaryName": "Strong Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#e92e09",
+      "colorFaces": {
+        "top": "#e92e09",
+        "left": "#ed6032",
+        "right": "#9f0e09"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        305.803,
+        210.028,
+        308.803
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          305.803,
+          210.028,
+          308.803
+        ],
+        "left": [
+          196.028,
+          329.803,
+          199.028,
+          332.803
+        ],
+        "right": [
+          218.028,
+          329.803,
+          221.028,
+          332.803
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        302.303,
+        227.078,
+        342.863
+      ]
+    },
+    {
+      "id": "speedpaint-2-poppy-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Poppy Red",
+      "secondaryName": "Brilliant Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#cf4439",
+      "colorFaces": {
+        "top": "#cf4439",
+        "left": "#e46461",
+        "right": "#962519"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        355.454,
+        210.028,
+        358.454
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          355.454,
+          210.028,
+          358.454
+        ],
+        "left": [
+          196.028,
+          379.454,
+          199.028,
+          382.454
+        ],
+        "right": [
+          218.028,
+          379.454,
+          221.028,
+          382.454
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        351.954,
+        227.078,
+        392.514
+      ]
+    },
+    {
+      "id": "speedpaint-2-bright-red",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Bright Red",
+      "secondaryName": "Reddish Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ed593b",
+      "colorFaces": {
+        "top": "#ed593b",
+        "left": "#f5a082",
+        "right": "#b04827"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        405.106,
+        210.028,
+        408.106
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          405.106,
+          210.028,
+          408.106
+        ],
+        "left": [
+          196.028,
+          429.106,
+          199.028,
+          432.106
+        ],
+        "right": [
+          218.028,
+          429.106,
+          221.028,
+          432.106
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        401.606,
+        227.078,
+        442.166
+      ]
+    },
+    {
+      "id": "speedpaint-2-maize-yellow",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Maize Yellow",
+      "secondaryName": "Vivid Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ffdc00",
+      "colorFaces": {
+        "top": "#ffdc00",
+        "left": "#ffea89",
+        "right": "#feca03"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        454.757,
+        210.028,
+        457.757
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          454.757,
+          210.028,
+          457.757
+        ],
+        "left": [
+          196.028,
+          478.757,
+          199.028,
+          481.757
+        ],
+        "right": [
+          218.028,
+          478.757,
+          221.028,
+          481.757
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        451.257,
+        227.078,
+        491.817
+      ]
+    },
+    {
+      "id": "speedpaint-2-ancient-honey",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ancient Honey",
+      "secondaryName": "Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#f4c203",
+      "colorFaces": {
+        "top": "#f4c203",
+        "left": "#ffeb7b",
+        "right": "#da920d"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        504.409,
+        210.028,
+        507.409
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          504.409,
+          210.028,
+          507.409
+        ],
+        "left": [
+          196.028,
+          528.409,
+          199.028,
+          531.409
+        ],
+        "right": [
+          218.028,
+          528.409,
+          221.028,
+          531.409
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        500.909,
+        227.078,
+        541.469
+      ]
+    },
+    {
+      "id": "speedpaint-2-zealot-yellow",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Zealot Yellow",
+      "secondaryName": "Orange Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#fec800",
+      "colorFaces": {
+        "top": "#fec800",
+        "left": "#ffd85d",
+        "right": "#d46c00"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        554.061,
+        210.028,
+        557.061
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          554.061,
+          210.028,
+          557.061
+        ],
+        "left": [
+          196.028,
+          578.061,
+          199.028,
+          581.061
+        ],
+        "right": [
+          218.028,
+          578.061,
+          221.028,
+          581.061
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        550.561,
+        227.078,
+        591.12
+      ]
+    },
+    {
+      "id": "speedpaint-2-sand-golem",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Sand Golem",
+      "secondaryName": "Deep Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#cf9800",
+      "colorFaces": {
+        "top": "#cf9800",
+        "left": "#d8ab40",
+        "right": "#9f7d00"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        603.712,
+        210.028,
+        606.712
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          603.712,
+          210.028,
+          606.712
+        ],
+        "left": [
+          196.028,
+          627.712,
+          199.028,
+          630.712
+        ],
+        "right": [
+          218.028,
+          627.712,
+          221.028,
+          630.712
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        600.212,
+        227.078,
+        640.772
+      ]
+    },
+    {
+      "id": "speedpaint-2-nuclear-sunrise",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Nuclear Sunrise",
+      "secondaryName": "Vivid Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ef6f1b",
+      "colorFaces": {
+        "top": "#ef6f1b",
+        "left": "#f49137",
+        "right": "#c64015"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        653.363,
+        210.028,
+        656.363
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          653.363,
+          210.028,
+          656.363
+        ],
+        "left": [
+          196.028,
+          677.363,
+          199.028,
+          680.363
+        ],
+        "right": [
+          218.028,
+          677.363,
+          221.028,
+          680.363
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        649.863,
+        227.078,
+        690.423
+      ]
+    },
+    {
+      "id": "speedpaint-2-fire-giant-orange",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Fire Giant Orange",
+      "secondaryName": "Light Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#f17a1a",
+      "colorFaces": {
+        "top": "#f17a1a",
+        "left": "#f5964c",
+        "right": "#b64e0f"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        703.015,
+        210.028,
+        706.015
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          703.015,
+          210.028,
+          706.015
+        ],
+        "left": [
+          196.028,
+          727.015,
+          199.028,
+          730.015
+        ],
+        "right": [
+          218.028,
+          727.015,
+          221.028,
+          730.015
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        699.515,
+        227.078,
+        740.075
+      ]
+    },
+    {
+      "id": "speedpaint-2-aged-hide",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Aged Hide",
+      "secondaryName": "Pale Yellowish Pink",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#dd6d4f",
+      "colorFaces": {
+        "top": "#dd6d4f",
+        "left": "#e79a7d",
+        "right": "#af3d26"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        752.667,
+        210.028,
+        755.667
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          752.667,
+          210.028,
+          755.667
+        ],
+        "left": [
+          196.028,
+          776.667,
+          199.028,
+          779.667
+        ],
+        "right": [
+          218.028,
+          776.667,
+          221.028,
+          779.667
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        749.167,
+        227.078,
+        789.726
+      ]
+    },
+    {
+      "id": "speedpaint-2-peachy-flesh",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Peachy Flesh",
+      "secondaryName": "Light Yellowish Pink",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#f7a86a",
+      "colorFaces": {
+        "top": "#f7a86a",
+        "left": "#fac294",
+        "right": "#cd7437"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        802.318,
+        210.028,
+        805.318
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          802.318,
+          210.028,
+          805.318
+        ],
+        "left": [
+          196.028,
+          826.318,
+          199.028,
+          829.318
+        ],
+        "right": [
+          218.028,
+          826.318,
+          221.028,
+          829.318
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        798.818,
+        227.078,
+        839.378
+      ]
+    },
+    {
+      "id": "speedpaint-2-crusader-skin",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Crusader Skin",
+      "secondaryName": "Pale Reddish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#f6aa7d",
+      "colorFaces": {
+        "top": "#f6aa7d",
+        "left": "#fbccae",
+        "right": "#bc7c57"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        851.969,
+        210.028,
+        854.969
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          851.969,
+          210.028,
+          854.969
+        ],
+        "left": [
+          196.028,
+          875.969,
+          199.028,
+          878.969
+        ],
+        "right": [
+          218.028,
+          875.969,
+          221.028,
+          878.969
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        848.469,
+        227.078,
+        889.029
+      ]
+    },
+    {
+      "id": "speedpaint-2-fire-drake",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Fire Drake",
+      "secondaryName": "Brownish Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#cb6c3f",
+      "colorFaces": {
+        "top": "#cb6c3f",
+        "left": "#d78450",
+        "right": "#903f1f"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        901.621,
+        210.028,
+        904.621
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          901.621,
+          210.028,
+          904.621
+        ],
+        "left": [
+          196.028,
+          925.621,
+          199.028,
+          928.621
+        ],
+        "right": [
+          218.028,
+          925.621,
+          221.028,
+          928.621
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        898.121,
+        227.078,
+        938.681
+      ]
+    },
+    {
+      "id": "speedpaint-2-bony-matter",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Bony Matter",
+      "secondaryName": "Pale Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#b79672",
+      "colorFaces": {
+        "top": "#b79672",
+        "left": "#cbb297",
+        "right": "#977250"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        951.273,
+        210.028,
+        954.273
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          951.273,
+          210.028,
+          954.273
+        ],
+        "left": [
+          196.028,
+          975.273,
+          199.028,
+          978.273
+        ],
+        "right": [
+          218.028,
+          975.273,
+          221.028,
+          978.273
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        947.773,
+        227.078,
+        988.332
+      ]
+    },
+    {
+      "id": "speedpaint-2-pallid-bone",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pallid Bone",
+      "secondaryName": "Pale Yellowish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#e8d398",
+      "colorFaces": {
+        "top": "#e8d398",
+        "left": "#efe0b6",
+        "right": "#c3ac77"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        1000.924,
+        210.028,
+        1003.924
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          1000.924,
+          210.028,
+          1003.924
+        ],
+        "left": [
+          196.028,
+          1024.924,
+          199.028,
+          1027.924
+        ],
+        "right": [
+          218.028,
+          1024.924,
+          221.028,
+          1027.924
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        997.424,
+        227.078,
+        1037.984
+      ]
+    },
+    {
+      "id": "speedpaint-2-howling-sand",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Howling Sand",
+      "secondaryName": "Pale Yellowish Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#d1d6b8",
+      "colorFaces": {
+        "top": "#d1d6b8",
+        "left": "#e8e9d1",
+        "right": "#999875"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        207.028,
+        1050.575,
+        210.028,
+        1053.575
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          207.028,
+          1050.575,
+          210.028,
+          1053.575
+        ],
+        "left": [
+          196.028,
+          1074.575,
+          199.028,
+          1077.575
+        ],
+        "right": [
+          218.028,
+          1074.575,
+          221.028,
+          1077.575
+        ]
+      },
+      "cubeBbox": [
+        189.978,
+        1047.075,
+        227.078,
+        1087.635
+      ]
+    },
+    {
+      "id": "speedpaint-2-burnt-moss",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Burnt Moss",
+      "secondaryName": "Blackish Green Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#495c50",
+      "colorFaces": {
+        "top": "#495c50",
+        "left": "#7b8c81",
+        "right": "#222e26"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        206.5,
+        364.006,
+        209.5
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          206.5,
+          364.006,
+          209.5
+        ],
+        "left": [
+          350.006,
+          230.5,
+          353.006,
+          233.5
+        ],
+        "right": [
+          372.006,
+          230.5,
+          375.006,
+          233.5
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        203.0,
+        381.056,
+        243.56
+      ]
+    },
+    {
+      "id": "speedpaint-2-gunner-camo",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Gunner Camo",
+      "secondaryName": "Dark Greyish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#2c523e",
+      "colorFaces": {
+        "top": "#2c523e",
+        "left": "#536f60",
+        "right": "#152f23"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        256.151,
+        364.006,
+        259.151
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          256.151,
+          364.006,
+          259.151
+        ],
+        "left": [
+          350.006,
+          280.151,
+          353.006,
+          283.151
+        ],
+        "right": [
+          372.006,
+          280.151,
+          375.006,
+          283.151
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        252.651,
+        381.056,
+        293.212
+      ]
+    },
+    {
+      "id": "speedpaint-2-absolution-green",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Absolution Green",
+      "secondaryName": "Deep Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#0c4720",
+      "colorFaces": {
+        "top": "#0c4720",
+        "left": "#345a34",
+        "right": "#0c2202"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        305.803,
+        364.006,
+        308.803
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          305.803,
+          364.006,
+          308.803
+        ],
+        "left": [
+          350.006,
+          329.803,
+          353.006,
+          332.803
+        ],
+        "right": [
+          372.006,
+          329.803,
+          375.006,
+          332.803
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        302.303,
+        381.056,
+        342.863
+      ]
+    },
+    {
+      "id": "speedpaint-2-orc-skin",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Orc Skin",
+      "secondaryName": "Strong Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#198220",
+      "colorFaces": {
+        "top": "#198220",
+        "left": "#25a62d",
+        "right": "#00521a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        355.454,
+        364.006,
+        358.454
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          355.454,
+          364.006,
+          358.454
+        ],
+        "left": [
+          350.006,
+          379.454,
+          353.006,
+          382.454
+        ],
+        "right": [
+          372.006,
+          379.454,
+          375.006,
+          382.454
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        351.954,
+        381.056,
+        392.514
+      ]
+    },
+    {
+      "id": "speedpaint-2-mummified-grime",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Mummified Grime",
+      "secondaryName": "Greenish Grey",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#645e42",
+      "colorFaces": {
+        "top": "#645e42",
+        "left": "#9c957c",
+        "right": "#322b14"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        405.106,
+        364.006,
+        408.106
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          405.106,
+          364.006,
+          408.106
+        ],
+        "left": [
+          350.006,
+          429.106,
+          353.006,
+          432.106
+        ],
+        "right": [
+          372.006,
+          429.106,
+          375.006,
+          432.106
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        401.606,
+        381.056,
+        442.166
+      ]
+    },
+    {
+      "id": "speedpaint-2-camo-cloak",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Camo Cloak",
+      "secondaryName": "Greyish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#557237",
+      "colorFaces": {
+        "top": "#557237",
+        "left": "#869569",
+        "right": "#384e20"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        454.757,
+        364.006,
+        457.757
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          454.757,
+          364.006,
+          457.757
+        ],
+        "left": [
+          350.006,
+          478.757,
+          353.006,
+          481.757
+        ],
+        "right": [
+          372.006,
+          478.757,
+          375.006,
+          481.757
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        451.257,
+        381.056,
+        491.817
+      ]
+    },
+    {
+      "id": "speedpaint-2-shamrock-green",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Shamrock Green",
+      "secondaryName": "Vivid Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#5aaf24",
+      "colorFaces": {
+        "top": "#5aaf24",
+        "left": "#95c76a",
+        "right": "#008a29"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        504.409,
+        364.006,
+        507.409
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          504.409,
+          364.006,
+          507.409
+        ],
+        "left": [
+          350.006,
+          528.409,
+          353.006,
+          531.409
+        ],
+        "right": [
+          372.006,
+          528.409,
+          375.006,
+          531.409
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        500.909,
+        381.056,
+        541.469
+      ]
+    },
+    {
+      "id": "speedpaint-2-ghoul-green",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ghoul Green",
+      "secondaryName": "Brilliant Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#3bae66",
+      "colorFaces": {
+        "top": "#3bae66",
+        "left": "#88c793",
+        "right": "#238748"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        554.061,
+        364.006,
+        557.061
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          554.061,
+          364.006,
+          557.061
+        ],
+        "left": [
+          350.006,
+          578.061,
+          353.006,
+          581.061
+        ],
+        "right": [
+          372.006,
+          578.061,
+          375.006,
+          581.061
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        550.561,
+        381.056,
+        591.12
+      ]
+    },
+    {
+      "id": "speedpaint-2-forest-sprite",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Forest Sprite",
+      "secondaryName": "Yellowish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#6aa343",
+      "colorFaces": {
+        "top": "#6aa343",
+        "left": "#9abd7b",
+        "right": "#4c771c"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        603.712,
+        364.006,
+        606.712
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          603.712,
+          364.006,
+          606.712
+        ],
+        "left": [
+          350.006,
+          627.712,
+          353.006,
+          630.712
+        ],
+        "right": [
+          372.006,
+          627.712,
+          375.006,
+          630.712
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        600.212,
+        381.056,
+        640.772
+      ]
+    },
+    {
+      "id": "speedpaint-2-brownish-decay",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Brownish Decay",
+      "secondaryName": "Strong Yellowish Brown",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#645520",
+      "colorFaces": {
+        "top": "#645520",
+        "left": "#887332",
+        "right": "#4b4012"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        653.363,
+        364.006,
+        656.363
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          653.363,
+          364.006,
+          656.363
+        ],
+        "left": [
+          350.006,
+          677.363,
+          353.006,
+          680.363
+        ],
+        "right": [
+          372.006,
+          677.363,
+          375.006,
+          680.363
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        649.863,
+        381.056,
+        690.423
+      ]
+    },
+    {
+      "id": "speedpaint-2-desolate-brown",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Desolate Brown",
+      "secondaryName": "Olive",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#777237",
+      "colorFaces": {
+        "top": "#777237",
+        "left": "#a19226",
+        "right": "#423f28"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        703.015,
+        364.006,
+        706.015
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          703.015,
+          364.006,
+          706.015
+        ],
+        "left": [
+          350.006,
+          727.015,
+          353.006,
+          730.015
+        ],
+        "right": [
+          372.006,
+          727.015,
+          375.006,
+          730.015
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        699.515,
+        381.056,
+        740.075
+      ]
+    },
+    {
+      "id": "speedpaint-2-algae-green",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Algae Green",
+      "secondaryName": "Light Olive Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#98af52",
+      "colorFaces": {
+        "top": "#98af52",
+        "left": "#acbd75",
+        "right": "#53692f"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        752.667,
+        364.006,
+        755.667
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          752.667,
+          364.006,
+          755.667
+        ],
+        "left": [
+          350.006,
+          776.667,
+          353.006,
+          779.667
+        ],
+        "right": [
+          372.006,
+          776.667,
+          375.006,
+          779.667
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        749.167,
+        381.056,
+        789.726
+      ]
+    },
+    {
+      "id": "speedpaint-2-ghillie-dew",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ghillie Dew",
+      "secondaryName": "Brilliant Yellowish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#8bbd0d",
+      "colorFaces": {
+        "top": "#8bbd0d",
+        "left": "#b2ce3c",
+        "right": "#527600"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        802.318,
+        364.006,
+        805.318
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          802.318,
+          364.006,
+          805.318
+        ],
+        "left": [
+          350.006,
+          826.318,
+          353.006,
+          829.318
+        ],
+        "right": [
+          372.006,
+          826.318,
+          375.006,
+          829.318
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        798.818,
+        381.056,
+        839.378
+      ]
+    },
+    {
+      "id": "speedpaint-2-charming-chartreuse",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Charming Chartreuse",
+      "secondaryName": "Greenish Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#d6dd34",
+      "colorFaces": {
+        "top": "#d6dd34",
+        "left": "#dee46b",
+        "right": "#939802"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        851.969,
+        364.006,
+        854.969
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          851.969,
+          364.006,
+          854.969
+        ],
+        "left": [
+          350.006,
+          875.969,
+          353.006,
+          878.969
+        ],
+        "right": [
+          372.006,
+          875.969,
+          375.006,
+          878.969
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        848.469,
+        381.056,
+        889.029
+      ]
+    },
+    {
+      "id": "speedpaint-2-malignant-green",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Malignant Green",
+      "secondaryName": "Light Greenish Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#cad948",
+      "colorFaces": {
+        "top": "#cad948",
+        "left": "#dae489",
+        "right": "#adaf25"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        901.621,
+        364.006,
+        904.621
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          901.621,
+          364.006,
+          904.621
+        ],
+        "left": [
+          350.006,
+          925.621,
+          353.006,
+          928.621
+        ],
+        "right": [
+          372.006,
+          925.621,
+          375.006,
+          928.621
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        898.121,
+        381.056,
+        938.681
+      ]
+    },
+    {
+      "id": "speedpaint-2-maggot-skin",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Maggot Skin",
+      "secondaryName": "Pale Yellowish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#cccf60",
+      "colorFaces": {
+        "top": "#cccf60",
+        "left": "#dfe9a2",
+        "right": "#919336"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        951.273,
+        364.006,
+        954.273
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          951.273,
+          364.006,
+          954.273
+        ],
+        "left": [
+          350.006,
+          975.273,
+          353.006,
+          978.273
+        ],
+        "right": [
+          372.006,
+          975.273,
+          375.006,
+          978.273
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        947.773,
+        381.056,
+        988.332
+      ]
+    },
+    {
+      "id": "speedpaint-2-rigor-mortis",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Rigor Mortis",
+      "secondaryName": "Light Greyish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#adb270",
+      "colorFaces": {
+        "top": "#adb270",
+        "left": "#d2d4a5",
+        "right": "#7f8349"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        1000.924,
+        364.006,
+        1003.924
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          1000.924,
+          364.006,
+          1003.924
+        ],
+        "left": [
+          350.006,
+          1024.924,
+          353.006,
+          1027.924
+        ],
+        "right": [
+          372.006,
+          1024.924,
+          375.006,
+          1027.924
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        997.424,
+        381.056,
+        1037.984
+      ]
+    },
+    {
+      "id": "speedpaint-2-ochre-clay",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Ochre Clay",
+      "secondaryName": "Strong Greenish Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#b4a40b",
+      "colorFaces": {
+        "top": "#b4a40b",
+        "left": "#c5af45",
+        "right": "#72671e"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        361.006,
+        1050.575,
+        364.006,
+        1053.575
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          361.006,
+          1050.575,
+          364.006,
+          1053.575
+        ],
+        "left": [
+          350.006,
+          1074.575,
+          353.006,
+          1077.575
+        ],
+        "right": [
+          372.006,
+          1074.575,
+          375.006,
+          1077.575
+        ]
+      },
+      "cubeBbox": [
+        343.956,
+        1047.075,
+        381.056,
+        1087.635
+      ]
+    },
+    {
+      "id": "speedpaint-2-tyrian-navy",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Tyrian Navy",
+      "secondaryName": "Blackish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#243f4e",
+      "colorFaces": {
+        "top": "#243f4e",
+        "left": "#799099",
+        "right": "#24242a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        206.5,
+        517.984,
+        209.5
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          206.5,
+          517.984,
+          209.5
+        ],
+        "left": [
+          503.984,
+          230.5,
+          506.984,
+          233.5
+        ],
+        "right": [
+          525.984,
+          230.5,
+          528.984,
+          233.5
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        203.0,
+        535.034,
+        243.56
+      ]
+    },
+    {
+      "id": "speedpaint-2-beowulf-blue",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Beowulf Blue",
+      "secondaryName": "Dark Purplish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#003f88",
+      "colorFaces": {
+        "top": "#003f88",
+        "left": "#3461a3",
+        "right": "#181b54"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        256.151,
+        517.984,
+        259.151
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          256.151,
+          517.984,
+          259.151
+        ],
+        "left": [
+          503.984,
+          280.151,
+          506.984,
+          283.151
+        ],
+        "right": [
+          525.984,
+          280.151,
+          528.984,
+          283.151
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        252.651,
+        535.034,
+        293.212
+      ]
+    },
+    {
+      "id": "speedpaint-2-highlord-blue",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Highlord Blue",
+      "secondaryName": "Deep Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#005587",
+      "colorFaces": {
+        "top": "#005587",
+        "left": "#557cbb",
+        "right": "#003761"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        305.803,
+        517.984,
+        308.803
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          305.803,
+          517.984,
+          308.803
+        ],
+        "left": [
+          503.984,
+          329.803,
+          506.984,
+          332.803
+        ],
+        "right": [
+          525.984,
+          329.803,
+          528.984,
+          332.803
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        302.303,
+        535.034,
+        342.863
+      ]
+    },
+    {
+      "id": "speedpaint-2-plasmatic-bolt",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Plasmatic Bolt",
+      "secondaryName": "Vivid Bluish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#49b9af",
+      "colorFaces": {
+        "top": "#49b9af",
+        "left": "#8fcfc6",
+        "right": "#00a192"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        355.454,
+        517.984,
+        358.454
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          355.454,
+          517.984,
+          358.454
+        ],
+        "left": [
+          503.984,
+          379.454,
+          506.984,
+          382.454
+        ],
+        "right": [
+          525.984,
+          379.454,
+          528.984,
+          382.454
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        351.954,
+        535.034,
+        392.514
+      ]
+    },
+    {
+      "id": "speedpaint-2-thunderbird-blue",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Thunderbird Blue",
+      "secondaryName": "Bluish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#62bd9e",
+      "colorFaces": {
+        "top": "#62bd9e",
+        "left": "#acd9c7",
+        "right": "#1b8a6a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        405.106,
+        517.984,
+        408.106
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          405.106,
+          517.984,
+          408.106
+        ],
+        "left": [
+          503.984,
+          429.106,
+          506.984,
+          432.106
+        ],
+        "right": [
+          525.984,
+          429.106,
+          528.984,
+          432.106
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        401.606,
+        535.034,
+        442.166
+      ]
+    },
+    {
+      "id": "speedpaint-2-lizardfolk-cyan",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Lizardfolk Cyan",
+      "secondaryName": "Greenish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#339da3",
+      "colorFaces": {
+        "top": "#339da3",
+        "left": "#80cbcd",
+        "right": "#175c63"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        454.757,
+        517.984,
+        457.757
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          454.757,
+          517.984,
+          457.757
+        ],
+        "left": [
+          503.984,
+          478.757,
+          506.984,
+          481.757
+        ],
+        "right": [
+          525.984,
+          478.757,
+          528.984,
+          481.757
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        451.257,
+        535.034,
+        491.817
+      ]
+    },
+    {
+      "id": "speedpaint-2-raging-sea",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Raging Sea",
+      "secondaryName": "Deep Greenish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#009aaa",
+      "colorFaces": {
+        "top": "#009aaa",
+        "left": "#18b7c9",
+        "right": "#285e5e"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        504.409,
+        517.984,
+        507.409
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          504.409,
+          517.984,
+          507.409
+        ],
+        "left": [
+          503.984,
+          528.409,
+          506.984,
+          531.409
+        ],
+        "right": [
+          525.984,
+          528.409,
+          528.984,
+          531.409
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        500.909,
+        535.034,
+        541.469
+      ]
+    },
+    {
+      "id": "speedpaint-2-caribbean-ocean",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Caribbean Ocean",
+      "secondaryName": "Brilliant Greenish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#00adbe",
+      "colorFaces": {
+        "top": "#00adbe",
+        "left": "#6bc5d0",
+        "right": "#00879f"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        554.061,
+        517.984,
+        557.061
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          554.061,
+          517.984,
+          557.061
+        ],
+        "left": [
+          503.984,
+          578.061,
+          506.984,
+          581.061
+        ],
+        "right": [
+          525.984,
+          578.061,
+          528.984,
+          581.061
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        550.561,
+        535.034,
+        591.12
+      ]
+    },
+    {
+      "id": "speedpaint-2-magic-blue",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Magic Blue",
+      "secondaryName": "Vivid Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#007bb5",
+      "colorFaces": {
+        "top": "#007bb5",
+        "left": "#539cc8",
+        "right": "#00608d"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        603.712,
+        517.984,
+        606.712
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          603.712,
+          517.984,
+          606.712
+        ],
+        "left": [
+          503.984,
+          627.712,
+          506.984,
+          630.712
+        ],
+        "right": [
+          525.984,
+          627.712,
+          528.984,
+          630.712
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        600.212,
+        535.034,
+        640.772
+      ]
+    },
+    {
+      "id": "speedpaint-2-tidal-wave",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Tidal Wave",
+      "secondaryName": "Light Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#007bbf",
+      "colorFaces": {
+        "top": "#007bbf",
+        "left": "#75b3e0",
+        "right": "#004a8a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        653.363,
+        517.984,
+        656.363
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          653.363,
+          517.984,
+          656.363
+        ],
+        "left": [
+          503.984,
+          677.363,
+          506.984,
+          680.363
+        ],
+        "right": [
+          525.984,
+          677.363,
+          528.984,
+          680.363
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        649.863,
+        535.034,
+        690.423
+      ]
+    },
+    {
+      "id": "speedpaint-2-royal-robes",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Royal Robes",
+      "secondaryName": "Brilliant Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#3869af",
+      "colorFaces": {
+        "top": "#3869af",
+        "left": "#7c95c9",
+        "right": "#123f93"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        703.015,
+        517.984,
+        706.015
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          703.015,
+          517.984,
+          706.015
+        ],
+        "left": [
+          503.984,
+          727.015,
+          506.984,
+          730.015
+        ],
+        "right": [
+          525.984,
+          727.015,
+          528.984,
+          730.015
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        699.515,
+        535.034,
+        740.075
+      ]
+    },
+    {
+      "id": "speedpaint-2-periwinkle-purple",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Periwinkle Purple",
+      "secondaryName": "Purplish Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#56539e",
+      "colorFaces": {
+        "top": "#56539e",
+        "left": "#8781ba",
+        "right": "#323368"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        752.667,
+        517.984,
+        755.667
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          752.667,
+          517.984,
+          755.667
+        ],
+        "left": [
+          503.984,
+          776.667,
+          506.984,
+          779.667
+        ],
+        "right": [
+          525.984,
+          776.667,
+          528.984,
+          779.667
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        749.167,
+        535.034,
+        789.726
+      ]
+    },
+    {
+      "id": "speedpaint-2-purple-swarm",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Purple Swarm",
+      "secondaryName": "Vivid Purple",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#63308a",
+      "colorFaces": {
+        "top": "#63308a",
+        "left": "#8d69a9",
+        "right": "#271549"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        802.318,
+        517.984,
+        805.318
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          802.318,
+          517.984,
+          805.318
+        ],
+        "left": [
+          503.984,
+          826.318,
+          506.984,
+          829.318
+        ],
+        "right": [
+          525.984,
+          826.318,
+          528.984,
+          829.318
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        798.818,
+        535.034,
+        839.378
+      ]
+    },
+    {
+      "id": "speedpaint-2-hive-dweller-purple",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Hive Dweller Purple",
+      "secondaryName": "Very Dark Purple",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#523373",
+      "colorFaces": {
+        "top": "#523373",
+        "left": "#725387",
+        "right": "#2d1043"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        851.969,
+        517.984,
+        854.969
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          851.969,
+          517.984,
+          854.969
+        ],
+        "left": [
+          503.984,
+          875.969,
+          506.984,
+          878.969
+        ],
+        "right": [
+          525.984,
+          875.969,
+          528.984,
+          878.969
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        848.469,
+        535.034,
+        889.029
+      ]
+    },
+    {
+      "id": "speedpaint-2-moody-mauve",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Moody Mauve",
+      "secondaryName": "Strong Purple",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#a24e81",
+      "colorFaces": {
+        "top": "#a24e81",
+        "left": "#b17098",
+        "right": "#4d3142"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        901.621,
+        517.984,
+        904.621
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          901.621,
+          517.984,
+          904.621
+        ],
+        "left": [
+          503.984,
+          925.621,
+          506.984,
+          928.621
+        ],
+        "right": [
+          525.984,
+          925.621,
+          528.984,
+          928.621
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        898.121,
+        535.034,
+        938.681
+      ]
+    },
+    {
+      "id": "speedpaint-2-moonlake-coral",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Moonlake Coral",
+      "secondaryName": "Strong Reddish Purple",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#a93571",
+      "colorFaces": {
+        "top": "#a93571",
+        "left": "#cb6192",
+        "right": "#522c33"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        951.273,
+        517.984,
+        954.273
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          951.273,
+          517.984,
+          954.273
+        ],
+        "left": [
+          503.984,
+          975.273,
+          506.984,
+          978.273
+        ],
+        "right": [
+          525.984,
+          975.273,
+          528.984,
+          978.273
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        947.773,
+        535.034,
+        988.332
+      ]
+    },
+    {
+      "id": "speedpaint-2-purple-alchemy",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Purple Alchemy",
+      "secondaryName": "Strong Pink",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#af3b6c",
+      "colorFaces": {
+        "top": "#af3b6c",
+        "left": "#c47892",
+        "right": "#882e53"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        1000.924,
+        517.984,
+        1003.924
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          1000.924,
+          517.984,
+          1003.924
+        ],
+        "left": [
+          503.984,
+          1024.924,
+          506.984,
+          1027.924
+        ],
+        "right": [
+          525.984,
+          1024.924,
+          528.984,
+          1027.924
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        997.424,
+        535.034,
+        1037.984
+      ]
+    },
+    {
+      "id": "speedpaint-2-familiar-pink",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Familiar Pink",
+      "secondaryName": "Vivid Pink",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#e02a88",
+      "colorFaces": {
+        "top": "#e02a88",
+        "left": "#e97bae",
+        "right": "#be2475"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        514.984,
+        1050.575,
+        517.984,
+        1053.575
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          514.984,
+          1050.575,
+          517.984,
+          1053.575
+        ],
+        "left": [
+          503.984,
+          1074.575,
+          506.984,
+          1077.575
+        ],
+        "right": [
+          525.984,
+          1074.575,
+          528.984,
+          1077.575
+        ]
+      },
+      "cubeBbox": [
+        497.934,
+        1047.075,
+        535.034,
+        1087.635
+      ]
+    },
+    {
+      "id": "speedpaint-2-carmine-dragon",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Carmine Dragon",
+      "secondaryName": "Brilliant Pinkish Red",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#e82e5b",
+      "colorFaces": {
+        "top": "#e82e5b",
+        "left": "#ef7a85",
+        "right": "#c3002e"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        206.5,
+        671.962,
+        209.5
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          206.5,
+          671.962,
+          209.5
+        ],
+        "left": [
+          657.962,
+          230.5,
+          660.962,
+          233.5
+        ],
+        "right": [
+          679.962,
+          230.5,
+          682.962,
+          233.5
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        203.0,
+        689.012,
+        243.56
+      ]
+    },
+    {
+      "id": "speedpaint-2-pastel-yellow",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pastel Yellow",
+      "secondaryName": "Very Light Yellow",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#ffeb7b",
+      "colorFaces": {
+        "top": "#ffeb7b",
+        "left": "#faf6b8",
+        "right": "#ffde3c"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        256.151,
+        671.962,
+        259.151
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          256.151,
+          671.962,
+          259.151
+        ],
+        "left": [
+          657.962,
+          280.151,
+          660.962,
+          283.151
+        ],
+        "right": [
+          679.962,
+          280.151,
+          682.962,
+          283.151
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        252.651,
+        689.012,
+        293.212
+      ]
+    },
+    {
+      "id": "speedpaint-2-pastel-salmon",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pastel Salmon",
+      "secondaryName": "Very Light Orange",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#fbc89b",
+      "colorFaces": {
+        "top": "#fbc89b",
+        "left": "#fee9d7",
+        "right": "#f7a86a"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        305.803,
+        671.962,
+        308.803
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          305.803,
+          671.962,
+          308.803
+        ],
+        "left": [
+          657.962,
+          329.803,
+          660.962,
+          332.803
+        ],
+        "right": [
+          679.962,
+          329.803,
+          682.962,
+          332.803
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        302.303,
+        689.012,
+        342.863
+      ]
+    },
+    {
+      "id": "speedpaint-2-princess-pink",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Princess Pink",
+      "secondaryName": "Very Light Pink",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#eaa2b7",
+      "colorFaces": {
+        "top": "#eaa2b7",
+        "left": "#fad7de",
+        "right": "#db678b"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        355.454,
+        671.962,
+        358.454
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          355.454,
+          671.962,
+          358.454
+        ],
+        "left": [
+          657.962,
+          379.454,
+          660.962,
+          382.454
+        ],
+        "right": [
+          679.962,
+          379.454,
+          682.962,
+          382.454
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        351.954,
+        689.012,
+        392.514
+      ]
+    },
+    {
+      "id": "speedpaint-2-pastel-lavender",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pastel Lavender",
+      "secondaryName": "Very Light Purple",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#d9c4de",
+      "colorFaces": {
+        "top": "#d9c4de",
+        "left": "#ede6f3",
+        "right": "#8e6fad"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        405.106,
+        671.962,
+        408.106
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          405.106,
+          671.962,
+          408.106
+        ],
+        "left": [
+          657.962,
+          429.106,
+          660.962,
+          432.106
+        ],
+        "right": [
+          679.962,
+          429.106,
+          682.962,
+          432.106
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        401.606,
+        689.012,
+        442.166
+      ]
+    },
+    {
+      "id": "speedpaint-2-pastel-indigo",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pastel Indigo",
+      "secondaryName": "Very Light Blue",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#9fc1e4",
+      "colorFaces": {
+        "top": "#9fc1e4",
+        "left": "#c8dbf1",
+        "right": "#427abb"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        454.757,
+        671.962,
+        457.757
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          454.757,
+          671.962,
+          457.757
+        ],
+        "left": [
+          657.962,
+          478.757,
+          660.962,
+          481.757
+        ],
+        "right": [
+          679.962,
+          478.757,
+          682.962,
+          481.757
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        451.257,
+        689.012,
+        491.817
+      ]
+    },
+    {
+      "id": "speedpaint-2-pastel-seafoam",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Pastel Seafoam",
+      "secondaryName": "Very Light Bluish Green",
+      "productCode": null,
+      "subtype": "Contrast / speedpaint",
+      "colorHex": "#b9dfd1",
+      "colorFaces": {
+        "top": "#b9dfd1",
+        "left": "#ddefe8",
+        "right": "#73c3a8"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        504.409,
+        671.962,
+        507.409
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          504.409,
+          671.962,
+          507.409
+        ],
+        "left": [
+          657.962,
+          528.409,
+          660.962,
+          531.409
+        ],
+        "right": [
+          679.962,
+          528.409,
+          682.962,
+          531.409
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        500.909,
+        689.012,
+        541.469
+      ]
+    },
+    {
+      "id": "speedpaint-2-glittering-loot",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Glittering Loot",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#795f00",
+      "colorFaces": {
+        "top": "#795f00",
+        "left": "#b48c00",
+        "right": "#453500"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        554.061,
+        671.962,
+        557.061
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          554.061,
+          671.962,
+          557.061
+        ],
+        "left": [
+          657.962,
+          578.061,
+          660.962,
+          581.061
+        ],
+        "right": [
+          679.962,
+          578.061,
+          682.962,
+          581.061
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        550.561,
+        689.012,
+        591.12
+      ]
+    },
+    {
+      "id": "speedpaint-2-hoplite-gold",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Hoplite Gold",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#866c01",
+      "colorFaces": {
+        "top": "#866c01",
+        "left": "#c8a002",
+        "right": "#4c3c00"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        603.712,
+        671.962,
+        606.712
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          603.712,
+          671.962,
+          606.712
+        ],
+        "left": [
+          657.962,
+          627.712,
+          660.962,
+          630.712
+        ],
+        "right": [
+          679.962,
+          627.712,
+          682.962,
+          630.712
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        600.212,
+        689.012,
+        640.772
+      ]
+    },
+    {
+      "id": "speedpaint-2-golden-armour",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Golden Armour",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#684200",
+      "colorFaces": {
+        "top": "#684200",
+        "left": "#9b6200",
+        "right": "#3b2500"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        653.363,
+        671.962,
+        656.363
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          653.363,
+          671.962,
+          656.363
+        ],
+        "left": [
+          657.962,
+          677.363,
+          660.962,
+          680.363
+        ],
+        "right": [
+          679.962,
+          677.363,
+          682.962,
+          680.363
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        649.863,
+        689.012,
+        690.423
+      ]
+    },
+    {
+      "id": "speedpaint-2-hoard-bronze",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Hoard Bronze",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#7c6b3a",
+      "colorFaces": {
+        "top": "#7c6b3a",
+        "left": "#b99e57",
+        "right": "#463c21"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        703.015,
+        671.962,
+        706.015
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          703.015,
+          671.962,
+          706.015
+        ],
+        "left": [
+          657.962,
+          727.015,
+          660.962,
+          730.015
+        ],
+        "right": [
+          679.962,
+          727.015,
+          682.962,
+          730.015
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        699.515,
+        689.012,
+        740.075
+      ]
+    },
+    {
+      "id": "speedpaint-2-brazen-copper",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Brazen Copper",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#603831",
+      "colorFaces": {
+        "top": "#603831",
+        "left": "#905348",
+        "right": "#371f1b"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        752.667,
+        671.962,
+        755.667
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          752.667,
+          671.962,
+          755.667
+        ],
+        "left": [
+          657.962,
+          776.667,
+          660.962,
+          779.667
+        ],
+        "right": [
+          679.962,
+          776.667,
+          682.962,
+          779.667
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        749.167,
+        689.012,
+        789.726
+      ]
+    },
+    {
+      "id": "speedpaint-2-talos-bronze",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Talos Bronze",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#75412d",
+      "colorFaces": {
+        "top": "#75412d",
+        "left": "#ae6043",
+        "right": "#432419"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        802.318,
+        671.962,
+        805.318
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          802.318,
+          671.962,
+          805.318
+        ],
+        "left": [
+          657.962,
+          826.318,
+          660.962,
+          829.318
+        ],
+        "right": [
+          679.962,
+          826.318,
+          682.962,
+          829.318
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        798.818,
+        689.012,
+        839.378
+      ]
+    },
+    {
+      "id": "speedpaint-2-enchanted-steel",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Enchanted Steel",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#485458",
+      "colorFaces": {
+        "top": "#485458",
+        "left": "#6b7c82",
+        "right": "#292f31"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        851.969,
+        671.962,
+        854.969
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          851.969,
+          671.962,
+          854.969
+        ],
+        "left": [
+          657.962,
+          875.969,
+          660.962,
+          878.969
+        ],
+        "right": [
+          679.962,
+          875.969,
+          682.962,
+          878.969
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        848.469,
+        689.012,
+        889.029
+      ]
+    },
+    {
+      "id": "speedpaint-2-broadsword-silver",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Broadsword Silver",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#535454",
+      "colorFaces": {
+        "top": "#535454",
+        "left": "#7b7c7c",
+        "right": "#2f2f2f"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        901.621,
+        671.962,
+        904.621
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          901.621,
+          671.962,
+          904.621
+        ],
+        "left": [
+          657.962,
+          925.621,
+          660.962,
+          928.621
+        ],
+        "right": [
+          679.962,
+          925.621,
+          682.962,
+          928.621
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        898.121,
+        689.012,
+        938.681
+      ]
+    },
+    {
+      "id": "speedpaint-2-polished-silver",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Polished Silver",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#7e8080",
+      "colorFaces": {
+        "top": "#7e8080",
+        "left": "#bbbdbd",
+        "right": "#484848"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        951.273,
+        671.962,
+        954.273
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          951.273,
+          671.962,
+          954.273
+        ],
+        "left": [
+          657.962,
+          975.273,
+          660.962,
+          978.273
+        ],
+        "right": [
+          679.962,
+          975.273,
+          682.962,
+          978.273
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        947.773,
+        689.012,
+        988.332
+      ]
+    },
+    {
+      "id": "speedpaint-2-aztec-gold",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Aztec Gold",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Metallic",
+      "colorHex": "#717725",
+      "colorFaces": {
+        "top": "#717725",
+        "left": "#a7ae37",
+        "right": "#404315"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        1000.924,
+        671.962,
+        1003.924
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          1000.924,
+          671.962,
+          1003.924
+        ],
+        "left": [
+          657.962,
+          1024.924,
+          660.962,
+          1027.924
+        ],
+        "right": [
+          679.962,
+          1024.924,
+          682.962,
+          1027.924
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        997.424,
+        689.012,
+        1037.984
+      ]
+    },
+    {
+      "id": "speedpaint-2-speedpaint-medium",
+      "companyId": "army-painter",
+      "rangeId": "speedpaint-2",
+      "name": "Speedpaint Medium",
+      "secondaryName": null,
+      "productCode": null,
+      "subtype": "Medium",
+      "colorHex": "#ffffff",
+      "colorFaces": {
+        "top": "#ffffff",
+        "left": "#e2e3e3",
+        "right": "#bbbdbd"
+      },
+      "approximate": true,
+      "sourceId": "army-painter-speedpaint-practical",
+      "page": 1,
+      "sampleBbox": [
+        668.962,
+        1050.575,
+        671.962,
+        1053.575
+      ],
+      "faceSampleBboxes": {
+        "top": [
+          668.962,
+          1050.575,
+          671.962,
+          1053.575
+        ],
+        "left": [
+          657.962,
+          1074.575,
+          660.962,
+          1077.575
+        ],
+        "right": [
+          679.962,
+          1074.575,
+          682.962,
+          1077.575
+        ]
+      },
+      "cubeBbox": [
+        651.912,
+        1047.075,
+        689.012,
+        1087.635
+      ]
+    }
+  ]
+}

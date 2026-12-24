@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "accessedAt": "2026-09-26",
+  "distributionReview": "pending; no PDF artwork or product images bundled",
+  "sources": [
+    {
+      "id": "monument-pro-acryl-list",
+      "publisher": "Monument Hobbies",
+      "rangeId": "pro-acryl",
+      "landingUrl": "https://monumenthobbies.com/pages/color-brochure",
+      "documentUrl": "https://drive.google.com/uc?export=download&id=1s37xlpZDHq1IGg4wyGyhsNbBSnrLqTzZ",
+      "revision": null,
+      "sha256": "bd4b7071d50e51ee60620dfa7635c91ff3d427bbe1d52d5094bb54d90aaa68e6",
+      "status": "extracted-staging",
+      "coverage": "144 paints and one separate metallic medium, visually checked after text deduplication. Includes Standard, Metallics, Transparents, Signature, AMP, Fluorescents and Washes. Excludes Expert Artist Acrylics, 1-Step, primers, basing and pigments. Unknown Signature/AMP types remain Unspecified; current-release reconciliation pending."
+    },
+    {
+      "id": "gw-citadel-gift-guide-2025",
+      "publisher": "Games Workshop",
+      "rangeId": "citadel-colour",
+      "landingUrl": null,
+      "documentUrl": "https://assets.warhammer-community.com/warhammer_christmas_gift_guide_2025-ab0gbw34xo-t3umfix5so.pdf",
+      "revision": "2025 gift guide",
+      "sha256": "e625d1c0b9fac1dd29ada5b50e06e478d17fc7b924ffe7e4f2d658d4125682a9",
+      "status": "extracted-staging",
+      "coverage": "Manual visual transcription of PDF pages 22-23: 271 paints and four separate auxiliaries across Base, Layer, Shade, Contrast, Dry and Technical. Type distinguishes repeated names. No Air or sprays in this extraction; codes, later releases and Warhammer Colour branding remain to reconcile."
+    },
+    {
+      "id": "vallejo-game-color-cc266-2025",
+      "publisher": "Vallejo",
+      "rangeId": "game-color",
+      "landingUrl": null,
+      "documentUrl": "https://acrylicosvallejo.com/wp-content/uploads/2025/09/CC266-Game_Color.pdf",
+      "revision": "CC266 R02 printed footer; PDF metadata title says Rev03",
+      "sha256": "f5a042f92e5f4a9bd944627653a2c5556636fc8767805af820abe874e8dcd18f",
+      "status": "extracted-staging",
+      "coverage": "Page 1: 129 Game Color products; excludes Xpress Color, auxiliaries and equivalences. Source erratum: 72.030 Goblin Green and 72.029 Sick Green both print position 51; position 80 is absent. Preserve codes and printed positions; do not renumber."
+    },
+    {
+      "id": "vallejo-model-color-cc329-r00",
+      "publisher": "Vallejo",
+      "rangeId": "model-color",
+      "landingUrl": null,
+      "documentUrl": "https://acrylicosvallejo.com/wp-content/uploads/2024/03/CC329-R00-Model-Color-NewIC.pdf",
+      "revision": "CC329 R00",
+      "sha256": "5e226eb3b27c02fdc5e09dabe24da0d6e04e53cf66fe4de29c386351e4269abb",
+      "status": "extracted-staging",
+      "coverage": "Page 1 chart positions 1-204 only. Excludes auxiliaries, Liquid Metal, combinations and equivalences. Current-range reconciliation pending."
+    },
+    {
+      "id": "vallejo-metal-color-catalog-2026",
+      "publisher": "Vallejo",
+      "rangeId": "metal-color",
+      "landingUrl": null,
+      "documentUrl": "https://acrylicosvallejo.com/wp-content/uploads/2025/10/Catalogo_2026-R02.pdf",
+      "revision": "2026 catalog R02 (filename)",
+      "sha256": "112c145a7d438131240e8791687da46ef6b575a883d10891c39c004ec666249a",
+      "status": "extracted-staging",
+      "coverage": "PDF page 44 (also printed page 44): 17 metallic paints; primer and varnish separately staged. Replaces legacy Rev01 as the extraction source; the candidate Rev04 URL returned 404."
+    },
+    {
+      "id": "two-thin-coats-180-v6",
+      "publisher": "Trans Atlantis Games / Duncan Rhodes Painting Academy",
+      "rangeId": "two-thin-coats",
+      "landingUrl": "https://transatlantisgames.com/product-list/",
+      "documentUrl": "https://transatlantisgames.com/wp-content/uploads/2024/05/a3-180-Paint-Colour-Chart-v6-1.pdf",
+      "revision": "180 Paint Colour Chart v6 (filename)",
+      "sha256": "33543ba8ddc80033af3b576ae207d185c61a28fd107aad1b401da26d6bb54893",
+      "status": "extracted-staging",
+      "coverage": "Page 2 comparison headers: 176 paints, two auxiliaries and two quarantined swatches both labelled Overlord Brass. Visible Ares Flesh overrides hidden overlapping Bard Skin text. Roles retained separately from type. Codes, triad relationships and later releases including Dark Arts remain to verify."
+    },
+    {
+      "id": "army-painter-fanatic-poster",
+      "publisher": "The Army Painter",
+      "rangeId": "warpaints-fanatic",
+      "landingUrl": "https://thearmypainter.com/pages/downloads",
+      "documentUrl": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/A3_All_Warpaints_Fanatic_Poster.pdf?v=1713535843",
+      "revision": null,
+      "sha256": "3bc9ecd17c48051bfd8a5321bf28ec40f23443f09d417eed186341be9f58e02c",
+      "status": "extracted-staging",
+      "coverage": "One-page 12 by 18 poster: 210 paints and six separately staged auxiliaries. Codes not printed; official product-page enrichment and newer-release checks pending."
+    },
+    {
+      "id": "army-painter-air-poster",
+      "publisher": "The Army Painter",
+      "rangeId": "warpaints-air",
+      "landingUrl": "https://thearmypainter.com/pages/downloads",
+      "documentUrl": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/A3_All_Warpaints_Air_Poster_web.pdf?v=1746018856",
+      "revision": null,
+      "sha256": "bdf4deffab56f21efc225c51212f4bf98f34c77bee5d7d178774474bb101691a",
+      "status": "extracted-staging",
+      "coverage": "Manual visual transcription of 134 poster cells: 126 paints and eight separately staged auxiliaries. Paint labels are not extractable text. Codes and current product-list reconciliation pending."
+    }
+  ]
+}

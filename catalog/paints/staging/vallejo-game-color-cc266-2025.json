@@ -1,0 +1,2976 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "vallejo-game-color-cc266-2025",
+  "sourceSha256": "f5a042f92e5f4a9bd944627653a2c5556636fc8767805af820abe874e8dcd18f",
+  "paints": [
+    {
+      "id": "paint:vallejo:game-color:72.001",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dead White",
+      "productCode": "72.001",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:1;product-code:72.001",
+        "bbox": [
+          1675.28,
+          66.92,
+          1718.18,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.101",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Off-White",
+      "productCode": "72.101",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:2;product-code:72.101",
+        "bbox": [
+          1718.43,
+          66.92,
+          1761.33,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.098",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Elfic Flesh",
+      "productCode": "72.098",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:3;product-code:72.098",
+        "bbox": [
+          1761.57,
+          66.92,
+          1804.47,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.034",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bone White",
+      "productCode": "72.034",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:4;product-code:72.034",
+        "bbox": [
+          1804.72,
+          66.92,
+          1847.62,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.003",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Pale Flesh",
+      "productCode": "72.003",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:5;product-code:72.003",
+        "bbox": [
+          1847.87,
+          66.92,
+          1890.77,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.100",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Rosy Flesh",
+      "productCode": "72.100",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:6;product-code:72.100",
+        "bbox": [
+          1891.02,
+          66.92,
+          1933.92,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.107",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Athena Skin",
+      "productCode": "72.107",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:7;product-code:72.107",
+        "bbox": [
+          1934.17,
+          66.92,
+          1977.07,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.108",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Succubus Skin",
+      "productCode": "72.108",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:8;product-code:72.108",
+        "bbox": [
+          1977.32,
+          66.92,
+          2020.22,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.099",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Skin Tone",
+      "productCode": "72.099",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:9;product-code:72.099",
+        "bbox": [
+          2020.47,
+          66.92,
+          2063.37,
+          79.92
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.004",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Elf Skin Tone",
+      "productCode": "72.004",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:10;product-code:72.004",
+        "bbox": [
+          1675.28,
+          109.44,
+          1718.18,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.071",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Barbarian Skin",
+      "productCode": "72.071",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:11;product-code:72.071",
+        "bbox": [
+          1718.43,
+          109.44,
+          1761.33,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.109",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Toxic Yellow",
+      "productCode": "72.109",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:12;product-code:72.109",
+        "bbox": [
+          1761.57,
+          109.44,
+          1804.47,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.005",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Moon Yellow",
+      "productCode": "72.005",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:13;product-code:72.005",
+        "bbox": [
+          1804.72,
+          109.44,
+          1847.62,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.006",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sun Yellow",
+      "productCode": "72.006",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:14;product-code:72.006",
+        "bbox": [
+          1847.87,
+          109.44,
+          1890.77,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.007",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Gold Yellow",
+      "productCode": "72.007",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:15;product-code:72.007",
+        "bbox": [
+          1891.02,
+          109.44,
+          1933.92,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.038",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Scrofulous Brown",
+      "productCode": "72.038",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:16;product-code:72.038",
+        "bbox": [
+          1934.17,
+          109.44,
+          1977.07,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.110",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sunset Orange",
+      "productCode": "72.110",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:17;product-code:72.110",
+        "bbox": [
+          1977.32,
+          109.44,
+          2020.22,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.008",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Orange Fire",
+      "productCode": "72.008",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:18;product-code:72.008",
+        "bbox": [
+          2020.47,
+          109.44,
+          2063.37,
+          122.44
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.009",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Hot Orange",
+      "productCode": "72.009",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:19;product-code:72.009",
+        "bbox": [
+          1675.28,
+          151.96,
+          1718.18,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.106",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Scarlet Blood",
+      "productCode": "72.106",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:20;product-code:72.106",
+        "bbox": [
+          1718.43,
+          151.96,
+          1761.33,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.010",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bloody Red",
+      "productCode": "72.010",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:21;product-code:72.010",
+        "bbox": [
+          1761.57,
+          151.96,
+          1804.47,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.012",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Scarlet Red",
+      "productCode": "72.012",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:22;product-code:72.012",
+        "bbox": [
+          1804.72,
+          151.96,
+          1847.62,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.011",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Gory Red",
+      "productCode": "72.011",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:23;product-code:72.011",
+        "bbox": [
+          1847.87,
+          151.96,
+          1890.77,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.111",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Nocturnal Red",
+      "productCode": "72.111",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:24;product-code:72.111",
+        "bbox": [
+          1891.02,
+          151.96,
+          1933.92,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.112",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Evil Red",
+      "productCode": "72.112",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:25;product-code:72.112",
+        "bbox": [
+          1934.17,
+          151.96,
+          1977.07,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.013",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Squid Pink",
+      "productCode": "72.013",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:26;product-code:72.013",
+        "bbox": [
+          1977.32,
+          151.96,
+          2020.22,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.014",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Warlord Purple",
+      "productCode": "72.014",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:27;product-code:72.014",
+        "bbox": [
+          2020.47,
+          151.96,
+          2063.37,
+          164.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.113",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Deep Magenta",
+      "productCode": "72.113",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:28;product-code:72.113",
+        "bbox": [
+          1675.28,
+          194.48,
+          1718.18,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.114",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Lustful Purple",
+      "productCode": "72.114",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:29;product-code:72.114",
+        "bbox": [
+          1718.43,
+          194.48,
+          1761.33,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.076",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Alien Purple",
+      "productCode": "72.076",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:30;product-code:72.076",
+        "bbox": [
+          1761.57,
+          194.48,
+          1804.47,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.015",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Hexed Lichen",
+      "productCode": "72.015",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:31;product-code:72.015",
+        "bbox": [
+          1804.72,
+          194.48,
+          1847.62,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.016",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Royal Purple",
+      "productCode": "72.016",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:32;product-code:72.016",
+        "bbox": [
+          1847.87,
+          194.48,
+          1890.77,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.116",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Midnight Purple",
+      "productCode": "72.116",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:33;product-code:72.116",
+        "bbox": [
+          1891.02,
+          194.48,
+          1933.92,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.117",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Elfic Blue",
+      "productCode": "72.117",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:34;product-code:72.117",
+        "bbox": [
+          1934.17,
+          194.48,
+          1977.07,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.022",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Ultramarine Blue",
+      "productCode": "72.022",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:35;product-code:72.022",
+        "bbox": [
+          1977.32,
+          194.48,
+          2020.22,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.019",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Night Blue",
+      "productCode": "72.019",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:36;product-code:72.019",
+        "bbox": [
+          2020.47,
+          194.48,
+          2063.37,
+          207.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.118",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sunrise Blue",
+      "productCode": "72.118",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:37;product-code:72.118",
+        "bbox": [
+          1675.28,
+          237.0,
+          1718.18,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.023",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Electric Blue",
+      "productCode": "72.023",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:38;product-code:72.023",
+        "bbox": [
+          1718.43,
+          237.0,
+          1761.33,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.021",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Magic Blue",
+      "productCode": "72.021",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:39;product-code:72.021",
+        "bbox": [
+          1761.57,
+          237.0,
+          1804.47,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.020",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Imperial Blue",
+      "productCode": "72.020",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:40;product-code:72.020",
+        "bbox": [
+          1804.72,
+          237.0,
+          1847.62,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.096",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Verdigris",
+      "productCode": "72.096",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:41;product-code:72.096",
+        "bbox": [
+          1847.87,
+          237.0,
+          1890.77,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.119",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Aquamarine",
+      "productCode": "72.119",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:42;product-code:72.119",
+        "bbox": [
+          1891.02,
+          237.0,
+          1933.92,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.024",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Turquoise",
+      "productCode": "72.024",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:43;product-code:72.024",
+        "bbox": [
+          1934.17,
+          237.0,
+          1977.07,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.120",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Abyssal Turquoise",
+      "productCode": "72.120",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:44;product-code:72.120",
+        "bbox": [
+          1977.32,
+          237.0,
+          2020.22,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.121",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Ghost Green",
+      "productCode": "72.121",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:45;product-code:72.121",
+        "bbox": [
+          2020.47,
+          237.0,
+          2063.37,
+          250.0
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.025",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Foul Green",
+      "productCode": "72.025",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:46;product-code:72.025",
+        "bbox": [
+          1675.28,
+          279.52,
+          1718.18,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.026",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Jade Green",
+      "productCode": "72.026",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:47;product-code:72.026",
+        "bbox": [
+          1718.43,
+          279.52,
+          1761.33,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.027",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Scurvy Green",
+      "productCode": "72.027",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:48;product-code:72.027",
+        "bbox": [
+          1761.57,
+          279.52,
+          1804.47,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.122",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bile Green",
+      "productCode": "72.122",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:49;product-code:72.122",
+        "bbox": [
+          1804.72,
+          279.52,
+          1847.62,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.032",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Scorpy Green",
+      "productCode": "72.032",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:50;product-code:72.032",
+        "bbox": [
+          1847.87,
+          279.52,
+          1890.77,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.030",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Goblin Green",
+      "productCode": "72.030",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:51;product-code:72.030",
+        "bbox": [
+          1891.02,
+          279.52,
+          1933.92,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.029",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sick Green",
+      "productCode": "72.029",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:51;product-code:72.029",
+        "bbox": [
+          1934.17,
+          279.52,
+          1977.07,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.123",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Angel Green",
+      "productCode": "72.123",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:52;product-code:72.123",
+        "bbox": [
+          1977.32,
+          279.52,
+          2020.22,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.028",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dark Green",
+      "productCode": "72.028",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:53;product-code:72.028",
+        "bbox": [
+          2020.47,
+          279.52,
+          2063.37,
+          292.52
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.035",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dead Flesh",
+      "productCode": "72.035",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:54;product-code:72.035",
+        "bbox": [
+          1675.28,
+          322.04,
+          1718.18,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.031",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Camouflage Green",
+      "productCode": "72.031",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:55;product-code:72.031",
+        "bbox": [
+          1718.43,
+          322.04,
+          1761.33,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.145",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dirty Grey",
+      "productCode": "72.145",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:56;product-code:72.145",
+        "bbox": [
+          1761.57,
+          322.04,
+          1804.47,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.067",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Cayman Green",
+      "productCode": "72.067",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:57;product-code:72.067",
+        "bbox": [
+          1804.72,
+          322.04,
+          1847.62,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.061",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Khaki",
+      "productCode": "72.061",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:58;product-code:72.061",
+        "bbox": [
+          1847.87,
+          322.04,
+          1890.77,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.063",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Desert Yellow",
+      "productCode": "72.063",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:59;product-code:72.063",
+        "bbox": [
+          1891.02,
+          322.04,
+          1933.92,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.062",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Earth",
+      "productCode": "72.062",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:60;product-code:72.062",
+        "bbox": [
+          1934.17,
+          322.04,
+          1977.07,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.036",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bronze Brown",
+      "productCode": "72.036",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:61;product-code:72.036",
+        "bbox": [
+          1977.32,
+          322.04,
+          2020.22,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.039",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Plague Brown",
+      "productCode": "72.039",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:62;product-code:72.039",
+        "bbox": [
+          2020.47,
+          322.04,
+          2063.37,
+          335.04
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.040",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Leather Brown",
+      "productCode": "72.040",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:63;product-code:72.040",
+        "bbox": [
+          1675.28,
+          364.56,
+          1718.18,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.043",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Beasty Brown",
+      "productCode": "72.043",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:64;product-code:72.043",
+        "bbox": [
+          1718.43,
+          364.56,
+          1761.33,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.042",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Parasite Brown",
+      "productCode": "72.042",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:65;product-code:72.042",
+        "bbox": [
+          1761.57,
+          364.56,
+          1804.47,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.115",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Grunge Brown",
+      "productCode": "72.115",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:66;product-code:72.115",
+        "bbox": [
+          1804.72,
+          364.56,
+          1847.62,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.124",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Gorgon Brown",
+      "productCode": "72.124",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:67;product-code:72.124",
+        "bbox": [
+          1847.87,
+          364.56,
+          1890.77,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.066",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Tan",
+      "productCode": "72.066",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:68;product-code:72.066",
+        "bbox": [
+          1891.02,
+          364.56,
+          1933.92,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.044",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dark Flesh Tone",
+      "productCode": "72.044",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:69;product-code:72.044",
+        "bbox": [
+          1934.17,
+          364.56,
+          1977.07,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.045",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Charred Brown",
+      "productCode": "72.045",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:70;product-code:72.045",
+        "bbox": [
+          1977.32,
+          364.56,
+          2020.22,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.047",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Wolf Grey",
+      "productCode": "72.047",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:71;product-code:72.047",
+        "bbox": [
+          2020.47,
+          364.56,
+          2063.37,
+          377.56
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.095",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Glacier Blue",
+      "productCode": "72.095",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:72;product-code:72.095",
+        "bbox": [
+          1675.28,
+          407.08,
+          1718.18,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.102",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Steel Grey",
+      "productCode": "72.102",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:73;product-code:72.102",
+        "bbox": [
+          1718.43,
+          407.08,
+          1761.33,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.048",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sombre Grey",
+      "productCode": "72.048",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:74;product-code:72.048",
+        "bbox": [
+          1761.57,
+          407.08,
+          1804.47,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.148",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Warm Grey",
+      "productCode": "72.148",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:75;product-code:72.148",
+        "bbox": [
+          1804.72,
+          407.08,
+          1847.62,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.049",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Stonewall Grey",
+      "productCode": "72.049",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:76;product-code:72.049",
+        "bbox": [
+          1847.87,
+          407.08,
+          1890.77,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.050",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Neutral Grey",
+      "productCode": "72.050",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:77;product-code:72.050",
+        "bbox": [
+          1891.02,
+          407.08,
+          1933.92,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.155",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Charcoal",
+      "productCode": "72.155",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:78;product-code:72.155",
+        "bbox": [
+          1934.17,
+          407.08,
+          1977.07,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.051",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Black",
+      "productCode": "72.051",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:79;product-code:72.051",
+        "bbox": [
+          1977.32,
+          407.08,
+          2020.22,
+          420.08
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.208",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Yellow",
+      "productCode": "73.208",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:81;product-code:73.208",
+        "bbox": [
+          422.36,
+          54.75,
+          465.26,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.204",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Flesh",
+      "productCode": "73.204",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:82;product-code:73.204",
+        "bbox": [
+          465.51,
+          54.75,
+          508.41,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.206",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Red",
+      "productCode": "73.206",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:83;product-code:73.206",
+        "bbox": [
+          508.66,
+          54.75,
+          551.56,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.209",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Violet",
+      "productCode": "73.209",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:84;product-code:73.209",
+        "bbox": [
+          551.81,
+          54.75,
+          594.71,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.207",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Blue",
+      "productCode": "73.207",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:85;product-code:73.207",
+        "bbox": [
+          594.96,
+          54.75,
+          637.86,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.203",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Umber",
+      "productCode": "73.203",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:86;product-code:73.203",
+        "bbox": [
+          638.11,
+          54.75,
+          681.01,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.200",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sepia",
+      "productCode": "73.200",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:87;product-code:73.200",
+        "bbox": [
+          681.26,
+          54.75,
+          724.16,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:73.201",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Black",
+      "productCode": "73.201",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:88;product-code:73.201",
+        "bbox": [
+          724.41,
+          54.75,
+          767.31,
+          67.75
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.600",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Vomit",
+      "productCode": "72.600",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:89;product-code:72.600",
+        "bbox": [
+          422.36,
+          153.96,
+          465.26,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.601",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fresh Blood",
+      "productCode": "72.601",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:90;product-code:72.601",
+        "bbox": [
+          465.51,
+          153.96,
+          508.41,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.602",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Thick Blood",
+      "productCode": "72.602",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:91;product-code:72.602",
+        "bbox": [
+          508.66,
+          153.96,
+          551.56,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.603",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Demon Blood",
+      "productCode": "72.603",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:92;product-code:72.603",
+        "bbox": [
+          551.81,
+          153.96,
+          594.71,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.604",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Frost",
+      "productCode": "72.604",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:93;product-code:72.604",
+        "bbox": [
+          594.96,
+          153.96,
+          637.86,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.605",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Green Rust",
+      "productCode": "72.605",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:94;product-code:72.605",
+        "bbox": [
+          638.11,
+          153.96,
+          681.01,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.606",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bile",
+      "productCode": "72.606",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:95;product-code:72.606",
+        "bbox": [
+          681.26,
+          153.96,
+          724.16,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.607",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Acid",
+      "productCode": "72.607",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:96;product-code:72.607",
+        "bbox": [
+          724.41,
+          153.96,
+          767.31,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.608",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Corrosion",
+      "productCode": "72.608",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:97;product-code:72.608",
+        "bbox": [
+          767.56,
+          153.96,
+          810.46,
+          166.96
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.609",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Rust",
+      "productCode": "72.609",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:98;product-code:72.609",
+        "bbox": [
+          422.36,
+          196.48,
+          465.26,
+          209.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.610",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Galvanic Corrosion",
+      "productCode": "72.610",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:99;product-code:72.610",
+        "bbox": [
+          465.51,
+          196.48,
+          508.41,
+          209.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.611",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Moss and Lichen",
+      "productCode": "72.611",
+      "kind": "paint",
+      "subtype": "Effect",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:100;product-code:72.611",
+        "bbox": [
+          508.66,
+          196.48,
+          551.56,
+          209.48
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.103",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Yellow",
+      "productCode": "72.103",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:101;product-code:72.103",
+        "bbox": [
+          422.36,
+          104.36,
+          465.26,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.156",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Orange",
+      "productCode": "72.156",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:102;product-code:72.156",
+        "bbox": [
+          465.51,
+          104.36,
+          508.41,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.157",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Red",
+      "productCode": "72.157",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:103;product-code:72.157",
+        "bbox": [
+          508.66,
+          104.36,
+          551.56,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.158",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluoresc. Magenta",
+      "productCode": "72.158",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:104;product-code:72.158",
+        "bbox": [
+          551.81,
+          104.36,
+          594.71,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.159",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Violet",
+      "productCode": "72.159",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:105;product-code:72.159",
+        "bbox": [
+          594.96,
+          104.36,
+          637.86,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.160",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Blue",
+      "productCode": "72.160",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:106;product-code:72.160",
+        "bbox": [
+          638.11,
+          104.36,
+          681.01,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.104",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluorescent Green",
+      "productCode": "72.104",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:107;product-code:72.104",
+        "bbox": [
+          681.26,
+          104.36,
+          724.16,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.161",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Fluo. Cold Green",
+      "productCode": "72.161",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:108;product-code:72.161",
+        "bbox": [
+          724.41,
+          104.36,
+          767.31,
+          117.36
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.082",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "White",
+      "productCode": "72.082",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:109;product-code:72.082",
+        "bbox": [
+          1675.28,
+          525.14,
+          1718.18,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.093",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Skin",
+      "productCode": "72.093",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:110;product-code:72.093",
+        "bbox": [
+          1718.43,
+          525.14,
+          1761.33,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.085",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Yellow",
+      "productCode": "72.085",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:111;product-code:72.085",
+        "bbox": [
+          1761.58,
+          525.14,
+          1804.48,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.086",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Red",
+      "productCode": "72.086",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:112;product-code:72.086",
+        "bbox": [
+          1804.73,
+          525.14,
+          1847.63,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.083",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Magenta",
+      "productCode": "72.083",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:113;product-code:72.083",
+        "bbox": [
+          1847.88,
+          525.14,
+          1890.78,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.087",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Violet",
+      "productCode": "72.087",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:114;product-code:72.087",
+        "bbox": [
+          1891.03,
+          525.14,
+          1933.93,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.088",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Blue",
+      "productCode": "72.088",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:115;product-code:72.088",
+        "bbox": [
+          1934.17,
+          525.14,
+          1977.07,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.084",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dark Turquoise",
+      "productCode": "72.084",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:116;product-code:72.084",
+        "bbox": [
+          1977.32,
+          525.14,
+          2020.22,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.089",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Green",
+      "productCode": "72.089",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:117;product-code:72.089",
+        "bbox": [
+          2020.47,
+          525.14,
+          2063.37,
+          538.14
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.090",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Black Green",
+      "productCode": "72.090",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:118;product-code:72.090",
+        "bbox": [
+          1675.28,
+          567.66,
+          1718.18,
+          580.66
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.091",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Sepia",
+      "productCode": "72.091",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:119;product-code:72.091",
+        "bbox": [
+          1718.43,
+          567.66,
+          1761.33,
+          580.66
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.094",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Black",
+      "productCode": "72.094",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:120;product-code:72.094",
+        "bbox": [
+          1761.58,
+          567.66,
+          1804.48,
+          580.66
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.052",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Silver",
+      "productCode": "72.052",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:121;product-code:72.052",
+        "bbox": [
+          1675.28,
+          466.11,
+          1718.18,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.053",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Chainmail",
+      "productCode": "72.053",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:122;product-code:72.053",
+        "bbox": [
+          1718.42,
+          466.11,
+          1761.32,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.054",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Dark Gunmetal",
+      "productCode": "72.054",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:123;product-code:72.054",
+        "bbox": [
+          1761.57,
+          466.11,
+          1804.47,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.055",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Polished Gold",
+      "productCode": "72.055",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:124;product-code:72.055",
+        "bbox": [
+          1804.72,
+          466.11,
+          1847.62,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.056",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Glorious Gold",
+      "productCode": "72.056",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:125;product-code:72.056",
+        "bbox": [
+          1847.87,
+          466.11,
+          1890.77,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.057",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Bright Bronze",
+      "productCode": "72.057",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:126;product-code:72.057",
+        "bbox": [
+          1891.02,
+          466.11,
+          1933.92,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.058",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Brassy Brass",
+      "productCode": "72.058",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:127;product-code:72.058",
+        "bbox": [
+          1934.17,
+          466.11,
+          1977.07,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.059",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Hammered Copper",
+      "productCode": "72.059",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:128;product-code:72.059",
+        "bbox": [
+          1977.32,
+          466.11,
+          2020.22,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    },
+    {
+      "id": "paint:vallejo:game-color:72.060",
+      "companyId": "vallejo",
+      "rangeId": "game-color",
+      "name": "Tinny Tin",
+      "productCode": "72.060",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:129;product-code:72.060",
+        "bbox": [
+          2020.47,
+          466.11,
+          2063.37,
+          479.11
+        ],
+        "id": "vallejo-game-color-cc266-2025"
+      }
+    }
+  ],
+  "excludedAuxiliaries": []
+}

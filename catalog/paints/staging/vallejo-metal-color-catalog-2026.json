@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "vallejo-metal-color-catalog-2026",
+  "sourceSha256": "112c145a7d438131240e8791687da46ef6b575a883d10891c39c004ec666249a",
+  "paints": [
+    {
+      "id": "paint:vallejo:metal-color:77.701",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Aluminium",
+      "productCode": "77.701",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.701",
+        "bbox": [
+          120.94,
+          85.42,
+          240.94,
+          100.42
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.702",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Duraluminium",
+      "productCode": "77.702",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.702",
+        "bbox": [
+          292.91,
+          85.42,
+          412.91,
+          100.42
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.703",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Dark Aluminium",
+      "productCode": "77.703",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.703",
+        "bbox": [
+          464.88,
+          85.42,
+          584.88,
+          100.42
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.704",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Pale Burnt Metal",
+      "productCode": "77.704",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.704",
+        "bbox": [
+          120.94,
+          150.61,
+          240.94,
+          165.61
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.706",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "White Aluminium",
+      "productCode": "77.706",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.706",
+        "bbox": [
+          292.91,
+          150.61,
+          412.91,
+          165.61
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.707",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Chrome",
+      "productCode": "77.707",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.707",
+        "bbox": [
+          464.88,
+          150.61,
+          584.88,
+          165.61
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.710",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Copper",
+      "productCode": "77.710",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.710",
+        "bbox": [
+          120.94,
+          215.81,
+          240.94,
+          230.81
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.711",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Magnesium",
+      "productCode": "77.711",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.711",
+        "bbox": [
+          292.91,
+          215.81,
+          412.91,
+          230.81
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.712",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Steel",
+      "productCode": "77.712",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.712",
+        "bbox": [
+          464.88,
+          215.81,
+          584.88,
+          230.81
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.713",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Jet Exhaust",
+      "productCode": "77.713",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.713",
+        "bbox": [
+          120.94,
+          281.01,
+          240.94,
+          296.01
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.716",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Semi Matt Aluminium",
+      "productCode": "77.716",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.716",
+        "bbox": [
+          292.91,
+          281.01,
+          412.91,
+          296.01
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.717",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Dull Aluminium",
+      "productCode": "77.717",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.717",
+        "bbox": [
+          464.88,
+          281.01,
+          584.88,
+          296.01
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.720",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Gunmetal Grey",
+      "productCode": "77.720",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.720",
+        "bbox": [
+          120.94,
+          346.2,
+          240.94,
+          361.2
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.721",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Burnt Iron",
+      "productCode": "77.721",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.721",
+        "bbox": [
+          292.91,
+          346.2,
+          412.91,
+          361.2
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.723",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Exhaust Manifold",
+      "productCode": "77.723",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.723",
+        "bbox": [
+          464.88,
+          346.2,
+          584.88,
+          361.2
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.724",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Silver",
+      "productCode": "77.724",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.724",
+        "bbox": [
+          120.94,
+          411.4,
+          240.94,
+          426.4
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.725",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Gold",
+      "productCode": "77.725",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.725",
+        "bbox": [
+          292.91,
+          411.4,
+          412.91,
+          426.4
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    }
+  ],
+  "excludedAuxiliaries": [
+    {
+      "id": "paint:vallejo:metal-color:77.660",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Gloss Black Primer",
+      "productCode": "77.660",
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.660",
+        "bbox": [
+          464.88,
+          411.4,
+          584.88,
+          426.4
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    },
+    {
+      "id": "paint:vallejo:metal-color:77.657",
+      "companyId": "vallejo",
+      "rangeId": "metal-color",
+      "name": "Gloss Metal Varnish",
+      "productCode": "77.657",
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 44,
+        "locator": "product-code:77.657",
+        "bbox": [
+          120.94,
+          476.6,
+          240.94,
+          491.6
+        ],
+        "id": "vallejo-metal-color-catalog-2026"
+      }
+    }
+  ]
+}

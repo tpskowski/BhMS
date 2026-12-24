@@ -1,0 +1,4293 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "two-thin-coats-180-v6",
+  "sourceSha256": "33543ba8ddc80033af3b576ae207d185c61a28fd107aad1b401da26d6bb54893",
+  "paints": [
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:berserker-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Berserker Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:1",
+        "bbox": [
+          43.15,
+          86.22,
+          125.15,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sanguine-scarlet",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sanguine Scarlet",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:2",
+        "bbox": [
+          167.92,
+          86.22,
+          249.92,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:demon-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Demon Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:3",
+        "bbox": [
+          292.69,
+          86.22,
+          374.69,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:amphora-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Amphora Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:4",
+        "bbox": [
+          417.46,
+          86.22,
+          499.46,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:emperor-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Emperor Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:5",
+        "bbox": [
+          542.23,
+          86.22,
+          624.23,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:centurion-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Centurion Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:1;column:6",
+        "bbox": [
+          667.0,
+          86.22,
+          749.0,
+          98.22
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dread-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dread Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:1",
+        "bbox": [
+          43.15,
+          120.24,
+          125.15,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:asmodeus-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Asmodeus Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:2",
+        "bbox": [
+          167.92,
+          120.24,
+          249.92,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:evil-eye-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Evil Eye Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:3",
+        "bbox": [
+          292.69,
+          120.24,
+          374.69,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:red-rage",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Red Rage",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:4",
+        "bbox": [
+          417.46,
+          120.24,
+          499.46,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:apocalypse-sky",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Apocalypse Sky",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:5",
+        "bbox": [
+          542.23,
+          120.24,
+          624.23,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:inferno-orange",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Inferno Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:2;column:6",
+        "bbox": [
+          667.0,
+          120.24,
+          749.0,
+          132.24
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:rust-orange",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Rust Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:1",
+        "bbox": [
+          43.15,
+          154.25,
+          125.15,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:fanatic-orange",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Fanatic Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:2",
+        "bbox": [
+          167.92,
+          154.25,
+          249.92,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:orange-flare",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Orange Flare",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:3",
+        "bbox": [
+          292.69,
+          154.25,
+          374.69,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dark-sun-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dark Sun Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:4",
+        "bbox": [
+          417.46,
+          154.25,
+          499.46,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:skulker-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Skulker Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:5",
+        "bbox": [
+          542.23,
+          154.25,
+          624.23,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:yellow-flame",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Yellow Flame",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:3;column:6",
+        "bbox": [
+          667.0,
+          154.25,
+          749.0,
+          166.25
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:panzer-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Panzer Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:1",
+        "bbox": [
+          43.15,
+          188.27,
+          125.15,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:flak-gun-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Flak Gun Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:2",
+        "bbox": [
+          167.92,
+          188.27,
+          249.92,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ambush-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ambush Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:3",
+        "bbox": [
+          292.69,
+          188.27,
+          374.69,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:serpent-eye-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Serpent Eye Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:4",
+        "bbox": [
+          417.46,
+          188.27,
+          499.46,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sun-bleach-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sun Bleach Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:5",
+        "bbox": [
+          542.23,
+          188.27,
+          624.23,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:twin-suns-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Twin Suns Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:4;column:6",
+        "bbox": [
+          667.0,
+          188.27,
+          749.0,
+          200.27
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:field-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Field Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:1",
+        "bbox": [
+          43.15,
+          222.28,
+          125.15,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ranger-cloak",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ranger Cloak",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:2",
+        "bbox": [
+          167.92,
+          222.28,
+          249.92,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:kobold-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Kobold Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:3",
+        "bbox": [
+          292.69,
+          222.28,
+          374.69,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:fury-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Fury Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:4",
+        "bbox": [
+          417.46,
+          222.28,
+          499.46,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:gung-ho-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Gung-Ho Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:5",
+        "bbox": [
+          542.23,
+          222.28,
+          624.23,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:green-beret",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Green Beret",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:5;column:6",
+        "bbox": [
+          667.0,
+          222.28,
+          749.0,
+          234.28
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:contagion-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Contagion Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:1",
+        "bbox": [
+          43.15,
+          256.3,
+          125.15,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:zombie-rot",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Zombie Rot",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:2",
+        "bbox": [
+          167.92,
+          256.3,
+          249.92,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:pestilence-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Pestilence Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:3",
+        "bbox": [
+          292.69,
+          256.3,
+          374.69,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:orc-hide",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Orc Hide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:4",
+        "bbox": [
+          417.46,
+          256.3,
+          499.46,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:goblinoid-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Goblinoid Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:5",
+        "bbox": [
+          542.23,
+          256.3,
+          624.23,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:troll-snot-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Troll Snot Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:6;column:6",
+        "bbox": [
+          667.0,
+          256.3,
+          749.0,
+          268.3
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:wyvern-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Wyvern Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:1",
+        "bbox": [
+          43.15,
+          290.32,
+          125.15,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:emerald-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Emerald Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:2",
+        "bbox": [
+          167.92,
+          290.32,
+          249.92,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ethereal-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ethereal Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:3",
+        "bbox": [
+          292.69,
+          290.32,
+          374.69,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:war-master-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "War Master Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:4",
+        "bbox": [
+          417.46,
+          290.32,
+          499.46,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:traitor-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Traitor Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:5",
+        "bbox": [
+          542.23,
+          290.32,
+          624.23,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:legion-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Legion Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:7;column:6",
+        "bbox": [
+          667.0,
+          290.32,
+          749.0,
+          302.32
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:hydra-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Hydra Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:1",
+        "bbox": [
+          43.15,
+          324.33,
+          125.15,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:jade-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Jade Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:2",
+        "bbox": [
+          167.92,
+          324.33,
+          249.92,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ghoul-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ghoul Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:3",
+        "bbox": [
+          292.69,
+          324.33,
+          374.69,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:oxidation-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Oxidation Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:4",
+        "bbox": [
+          417.46,
+          324.33,
+          499.46,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:antiquity-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Antiquity Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:5",
+        "bbox": [
+          542.23,
+          324.33,
+          624.23,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:mythic-turquoise",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Mythic Turquoise",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:8;column:6",
+        "bbox": [
+          667.0,
+          324.33,
+          749.0,
+          336.33
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sentient-turquoise",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sentient Turquoise",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:1",
+        "bbox": [
+          43.15,
+          358.35,
+          125.15,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:cursed-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Cursed Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:2",
+        "bbox": [
+          167.92,
+          358.35,
+          249.92,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ray-gun-glow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ray Gun Glow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:3",
+        "bbox": [
+          292.69,
+          358.35,
+          374.69,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:eldar-robe",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Eldar Robe",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:4",
+        "bbox": [
+          417.46,
+          358.35,
+          499.46,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:relic-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Relic Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:5",
+        "bbox": [
+          542.23,
+          358.35,
+          624.23,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:seafarer-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Seafarer Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:9;column:6",
+        "bbox": [
+          667.0,
+          358.35,
+          749.0,
+          370.35
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:abyss-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Abyss Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:1",
+        "bbox": [
+          43.15,
+          392.36,
+          125.15,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:witching-hour-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Witching Hour Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:2",
+        "bbox": [
+          167.92,
+          392.36,
+          249.92,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:leviathan-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Leviathan Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:3",
+        "bbox": [
+          292.69,
+          392.36,
+          374.69,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:marine-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Marine Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:4",
+        "bbox": [
+          417.46,
+          392.36,
+          499.46,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:elysium-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Elysium Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:5",
+        "bbox": [
+          542.23,
+          392.36,
+          624.23,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:celestial-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Celestial Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:10;column:6",
+        "bbox": [
+          667.0,
+          392.36,
+          749.0,
+          404.36
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:faust-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Faust Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:1",
+        "bbox": [
+          43.15,
+          426.38,
+          125.15,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:shadow-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Shadow Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:2",
+        "bbox": [
+          167.92,
+          426.38,
+          249.92,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:frost-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Frost Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:3",
+        "bbox": [
+          292.69,
+          426.38,
+          374.69,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:cold-corpse-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Cold Corpse Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:4",
+        "bbox": [
+          417.46,
+          426.38,
+          499.46,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:wolf-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Wolf Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:5",
+        "bbox": [
+          542.23,
+          426.38,
+          624.23,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:gravestone-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Gravestone Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:11;column:6",
+        "bbox": [
+          667.0,
+          426.38,
+          749.0,
+          438.38
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:incubus-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Incubus Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:1",
+        "bbox": [
+          43.15,
+          460.4,
+          125.15,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:enticing-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Enticing Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:2",
+        "bbox": [
+          167.92,
+          460.4,
+          249.92,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:decadent-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Decadent Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:3",
+        "bbox": [
+          292.69,
+          460.4,
+          374.69,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:amethyst-rayne",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Amethyst Rayne",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:4",
+        "bbox": [
+          417.46,
+          460.4,
+          499.46,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sorcerer-s-cloak",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sorcerer's Cloak",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:5",
+        "bbox": [
+          542.23,
+          460.4,
+          624.23,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:runic-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Runic Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:12;column:6",
+        "bbox": [
+          667.0,
+          460.4,
+          749.0,
+          472.4
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:von-evile-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Von Evile Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:1",
+        "bbox": [
+          43.15,
+          494.41,
+          125.15,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:enchantress-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Enchantress Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:2",
+        "bbox": [
+          167.92,
+          494.41,
+          249.92,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:spectral-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Spectral Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:3",
+        "bbox": [
+          292.69,
+          494.41,
+          374.69,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:royal-cloak",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Royal Cloak",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:4",
+        "bbox": [
+          417.46,
+          494.41,
+          499.46,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sword-hilt-burgundy",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sword Hilt Burgundy",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:5",
+        "bbox": [
+          542.23,
+          494.41,
+          624.23,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:glistening-gums",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Glistening Gums",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:13;column:6",
+        "bbox": [
+          667.0,
+          494.41,
+          749.0,
+          506.41
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:perisher-pink",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Perisher Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:1",
+        "bbox": [
+          43.15,
+          528.43,
+          125.15,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:hot-pink",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Hot Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:2",
+        "bbox": [
+          167.92,
+          528.43,
+          249.92,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:neo-pink",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Neo Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:3",
+        "bbox": [
+          292.69,
+          528.43,
+          374.69,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:druid-flesh",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Druid Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:4",
+        "bbox": [
+          417.46,
+          528.43,
+          499.46,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:paladin-flesh",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Paladin Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:5",
+        "bbox": [
+          542.23,
+          528.43,
+          624.23,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:bard-skin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Bard Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:14;column:6",
+        "bbox": [
+          667.0,
+          528.43,
+          749.0,
+          540.43
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:argonaut-skin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Argonaut Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:1",
+        "bbox": [
+          43.15,
+          562.44,
+          125.15,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:kronos-flesh",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Kronos Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:2",
+        "bbox": [
+          167.92,
+          562.44,
+          249.92,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ares-flesh",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ares Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:3",
+        "bbox": [
+          292.69,
+          562.44,
+          374.69,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:barbarian-brawn",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Barbarian Brawn",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:4",
+        "bbox": [
+          417.46,
+          562.44,
+          499.46,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dwarven-skin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dwarven Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:5",
+        "bbox": [
+          542.23,
+          562.44,
+          624.23,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:elven-skin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Elven Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:15;column:6",
+        "bbox": [
+          667.0,
+          562.44,
+          749.0,
+          574.44
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:doom-death-black",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Doom Death Black",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:1",
+        "bbox": [
+          43.15,
+          596.46,
+          125.15,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:death-reaper",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Death Reaper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:2",
+        "bbox": [
+          167.92,
+          596.46,
+          249.92,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dungeon-stone-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dungeon Stone Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:3",
+        "bbox": [
+          292.69,
+          596.46,
+          374.69,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:wizard-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Wizard Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:4",
+        "bbox": [
+          417.46,
+          596.46,
+          499.46,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:carcharodon-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Carcharodon Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:5",
+        "bbox": [
+          542.23,
+          596.46,
+          624.23,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:white-star",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "White Star",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:16;column:6",
+        "bbox": [
+          667.0,
+          596.46,
+          749.0,
+          608.46
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dragon-fang",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dragon Fang",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:1",
+        "bbox": [
+          43.15,
+          630.48,
+          125.15,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:skeleton-legion",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Skeleton Legion",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:2",
+        "bbox": [
+          167.92,
+          630.48,
+          249.92,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:vampire-fang",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Vampire Fang",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:3",
+        "bbox": [
+          292.69,
+          630.48,
+          374.69,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:griffon-claw",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Griffon Claw",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:4",
+        "bbox": [
+          417.46,
+          630.48,
+          499.46,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ivory-tusk",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ivory Tusk",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:5",
+        "bbox": [
+          542.23,
+          630.48,
+          624.23,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:trooper-white",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Trooper White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:17;column:6",
+        "bbox": [
+          667.0,
+          630.48,
+          749.0,
+          642.48
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ashen-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ashen Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:1",
+        "bbox": [
+          43.15,
+          664.49,
+          125.15,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:eidolon-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Eidolon Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:2",
+        "bbox": [
+          167.92,
+          664.49,
+          249.92,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:rodent-grey",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Rodent Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:3",
+        "bbox": [
+          292.69,
+          664.49,
+          374.69,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dust-bowl",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dust Bowl",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:4",
+        "bbox": [
+          417.46,
+          664.49,
+          499.46,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sandstone",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sandstone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:5",
+        "bbox": [
+          542.23,
+          664.49,
+          624.23,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:temple-stone",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Temple Stone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:18;column:6",
+        "bbox": [
+          667.0,
+          664.49,
+          749.0,
+          676.49
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:cuirass-leather",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Cuirass Leather",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:1",
+        "bbox": [
+          43.15,
+          698.51,
+          125.15,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:boar-hide",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Boar Hide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:2",
+        "bbox": [
+          167.92,
+          698.51,
+          249.92,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:fur-cloak",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Fur Cloak",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:3",
+        "bbox": [
+          292.69,
+          698.51,
+          374.69,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:scorched-earth",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Scorched Earth",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:4",
+        "bbox": [
+          417.46,
+          698.51,
+          499.46,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ancient-forest",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ancient Forest",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:5",
+        "bbox": [
+          542.23,
+          698.51,
+          624.23,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:wasteland-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Wasteland Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:19;column:6",
+        "bbox": [
+          667.0,
+          698.51,
+          749.0,
+          710.51
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:noble-steed-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Noble Steed Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:1",
+        "bbox": [
+          43.15,
+          732.52,
+          125.15,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dry-rust-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dry Rust Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:2",
+        "bbox": [
+          167.92,
+          732.52,
+          249.92,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:satyr-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Satyr Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:3",
+        "bbox": [
+          292.69,
+          732.52,
+          374.69,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:gyzmo-fur",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Gyzmo Fur",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:4",
+        "bbox": [
+          417.46,
+          732.52,
+          499.46,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:manticore-ochre",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Manticore Ochre",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:5",
+        "bbox": [
+          542.23,
+          732.52,
+          624.23,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:cerberus-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Cerberus Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:20;column:6",
+        "bbox": [
+          667.0,
+          732.52,
+          749.0,
+          744.52
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:scabbard-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Scabbard Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:1",
+        "bbox": [
+          43.15,
+          766.54,
+          125.15,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Shadow"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:boot-strap-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Boot Strap Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:2",
+        "bbox": [
+          167.92,
+          766.54,
+          249.92,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Midtone"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:vambrace-brown",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Vambrace Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:3",
+        "bbox": [
+          292.69,
+          766.54,
+          374.69,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Highlight"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:oblivion-black-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Oblivion Black Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:4",
+        "bbox": [
+          417.46,
+          766.54,
+          499.46,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:battle-mud-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Battle Mud Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:5",
+        "bbox": [
+          542.23,
+          766.54,
+          624.23,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:flesh-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Flesh Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:21;column:6",
+        "bbox": [
+          667.0,
+          766.54,
+          749.0,
+          778.54
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:orc-flesh-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Orc Flesh Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:1",
+        "bbox": [
+          43.15,
+          800.56,
+          125.15,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:necrosis-green-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Necrosis Green Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:2",
+        "bbox": [
+          167.92,
+          800.56,
+          249.92,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:archaic-sepia-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Archaic Sepia Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:3",
+        "bbox": [
+          292.69,
+          800.56,
+          374.69,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:hellion-red-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Hellion Red Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:4",
+        "bbox": [
+          417.46,
+          800.56,
+          499.46,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:tempest-blue-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Tempest Blue Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:5",
+        "bbox": [
+          542.23,
+          800.56,
+          624.23,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:magi-purple-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Magi Purple Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:22;column:6",
+        "bbox": [
+          667.0,
+          800.56,
+          749.0,
+          812.56
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:smoke-grey-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Smoke Grey Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:1",
+        "bbox": [
+          43.15,
+          834.57,
+          125.15,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:hazard-yellow-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Hazard Yellow Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:2",
+        "bbox": [
+          167.92,
+          834.57,
+          249.92,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:aztec-turquoise-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Aztec Turquoise Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:3",
+        "bbox": [
+          292.69,
+          834.57,
+          374.69,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:bone-wash",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Bone Wash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:4",
+        "bbox": [
+          417.46,
+          834.57,
+          499.46,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:red-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Red Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:1",
+        "bbox": [
+          43.15,
+          868.59,
+          125.15,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:yellow-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Yellow Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:2",
+        "bbox": [
+          167.92,
+          868.59,
+          249.92,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:blue-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Blue Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:3",
+        "bbox": [
+          292.69,
+          868.59,
+          374.69,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:orange-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Orange Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:4",
+        "bbox": [
+          417.46,
+          868.59,
+          499.46,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:green-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Green Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:5",
+        "bbox": [
+          542.23,
+          868.59,
+          624.23,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:purple-glaze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Purple Glaze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Glaze",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:24;column:6",
+        "bbox": [
+          667.0,
+          868.59,
+          749.0,
+          880.59
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:hellspawn-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Hellspawn Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:1",
+        "bbox": [
+          43.15,
+          902.6,
+          125.15,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:craven-yellow",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Craven Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:2",
+        "bbox": [
+          167.92,
+          902.6,
+          249.92,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:gigawatt-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Gigawatt Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:3",
+        "bbox": [
+          292.69,
+          902.6,
+          374.69,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:flaming-forge-orange",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Flaming Forge Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:4",
+        "bbox": [
+          417.46,
+          902.6,
+          499.46,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:talisman-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Talisman Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:5",
+        "bbox": [
+          542.23,
+          902.6,
+          624.23,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:amulet-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Amulet Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:25;column:6",
+        "bbox": [
+          667.0,
+          902.6,
+          749.0,
+          914.6
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:cyber-pink",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Cyber Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:1",
+        "bbox": [
+          43.15,
+          936.62,
+          125.15,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:elixir-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Elixir Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:2",
+        "bbox": [
+          167.92,
+          936.62,
+          249.92,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:solar-flare",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Solar Flare",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:3",
+        "bbox": [
+          292.69,
+          936.62,
+          374.69,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ion-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ion Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:4",
+        "bbox": [
+          417.46,
+          936.62,
+          499.46,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:septic-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Septic Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:5",
+        "bbox": [
+          542.23,
+          936.62,
+          624.23,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:pale-skin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Pale Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:26;column:6",
+        "bbox": [
+          667.0,
+          936.62,
+          749.0,
+          948.62
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "sourceRole": "Brights"
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:spartan-bronze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Spartan Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:2",
+        "bbox": [
+          167.92,
+          970.64,
+          249.92,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dragon-s-gold",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dragon's Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:3",
+        "bbox": [
+          292.69,
+          970.64,
+          374.69,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:heirloom-gold",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Heirloom Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:4",
+        "bbox": [
+          417.46,
+          970.64,
+          499.46,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:ancient-gold",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Ancient Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:5",
+        "bbox": [
+          542.23,
+          970.64,
+          624.23,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:glistening-gold",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Glistening Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:6",
+        "bbox": [
+          667.0,
+          970.64,
+          749.0,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:bitz-o-tin",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Bitz O'Tin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:1",
+        "bbox": [
+          43.15,
+          1004.65,
+          125.15,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:chaos-bronze",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Chaos Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:2",
+        "bbox": [
+          167.92,
+          1004.65,
+          249.92,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:steampunk-copper",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Steampunk Copper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:3",
+        "bbox": [
+          292.69,
+          1004.65,
+          374.69,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:top-brass",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Top Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:4",
+        "bbox": [
+          417.46,
+          1004.65,
+          499.46,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:battle-axe-brass",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Battle Axe Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:5",
+        "bbox": [
+          542.23,
+          1004.65,
+          624.23,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:doom-metal",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Doom Metal",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:1",
+        "bbox": [
+          43.15,
+          1038.67,
+          125.15,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:dwarven-iron",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Dwarven Iron",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:2",
+        "bbox": [
+          167.92,
+          1038.67,
+          249.92,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:sir-coates-silver",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Sir Coates Silver",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:3",
+        "bbox": [
+          292.69,
+          1038.67,
+          374.69,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:blue-steel",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Blue Steel",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:4",
+        "bbox": [
+          417.46,
+          1038.67,
+          499.46,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:plate-armour",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Plate Armour",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:5",
+        "bbox": [
+          542.23,
+          1038.67,
+          624.23,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:mythril-blade",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Mythril Blade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:29;column:6",
+        "bbox": [
+          667.0,
+          1038.67,
+          749.0,
+          1050.67
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:scarab-red",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Scarab Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:1",
+        "bbox": [
+          43.15,
+          1072.68,
+          125.15,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:omega-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Omega Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:2",
+        "bbox": [
+          167.92,
+          1072.68,
+          249.92,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:enchantment-blue",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Enchantment Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:3",
+        "bbox": [
+          292.69,
+          1072.68,
+          374.69,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:emperor-s-purple",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Emperor's Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:4",
+        "bbox": [
+          417.46,
+          1072.68,
+          499.46,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:carapace-green",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Carapace Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:5",
+        "bbox": [
+          542.23,
+          1072.68,
+          624.23,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:fire-opal",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Fire Opal",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:30;column:6",
+        "bbox": [
+          667.0,
+          1072.68,
+          749.0,
+          1084.68
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    }
+  ],
+  "excludedAuxiliaries": [
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:matt-varnish",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Matt Varnish",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:5",
+        "bbox": [
+          542.23,
+          834.57,
+          624.23,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:gloss-varnish",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Gloss Varnish",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:23;column:6",
+        "bbox": [
+          667.0,
+          834.57,
+          749.0,
+          846.57
+        ],
+        "id": "two-thin-coats-180-v6"
+      }
+    }
+  ],
+  "unresolvedEntries": [
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:overlord-brass-unresolved-row-27-column-1",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Overlord Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "needs-review",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:27;column:1",
+        "bbox": [
+          43.15,
+          970.64,
+          125.15,
+          982.64
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "reviewIssues": [
+        "Two different swatches print Overlord Brass. Resolve against primary product listings and the colour wheel before assigning identity; do not import either automatically."
+      ]
+    },
+    {
+      "id": "paint:two-thin-coats:two-thin-coats:overlord-brass-unresolved-row-28-column-6",
+      "companyId": "two-thin-coats",
+      "rangeId": "two-thin-coats",
+      "name": "Overlord Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "needs-review",
+      "source": {
+        "page": 2,
+        "locator": "comparison-header-row:28;column:6",
+        "bbox": [
+          667.0,
+          1004.65,
+          749.0,
+          1016.65
+        ],
+        "id": "two-thin-coats-180-v6"
+      },
+      "reviewIssues": [
+        "Two different swatches print Overlord Brass. Resolve against primary product listings and the colour wheel before assigning identity; do not import either automatically."
+      ]
+    }
+  ]
+}

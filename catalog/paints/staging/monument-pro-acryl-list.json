@@ -1,0 +1,3490 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "monument-pro-acryl-list",
+  "sourceSha256": "bd4b7071d50e51ee60620dfa7635c91ff3d427bbe1d52d5094bb54d90aaa68e6",
+  "paints": [
+    {
+      "id": "paint:monument-hobbies:pro-acryl:001",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bold Titanium White",
+      "productCode": "001",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:001",
+        "bbox": [
+          13.61,
+          78.35,
+          127.61,
+          188.35
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:002",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Coal Black",
+      "productCode": "002",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:002",
+        "bbox": [
+          131.2,
+          79.59,
+          245.2,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:003",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bold Pyrrole Red",
+      "productCode": "003",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:003",
+        "bbox": [
+          248.5,
+          79.59,
+          362.5,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:004",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Green",
+      "productCode": "004",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:004",
+        "bbox": [
+          365.95,
+          79.59,
+          479.95,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:005",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Blue",
+      "productCode": "005",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:005",
+        "bbox": [
+          483.4,
+          79.59,
+          597.4,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:006",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Golden Yellow",
+      "productCode": "006",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:006",
+        "bbox": [
+          600.84,
+          79.59,
+          714.84,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:007",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Orange",
+      "productCode": "007",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:007",
+        "bbox": [
+          718.29,
+          79.59,
+          832.29,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:008",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Burnt Red",
+      "productCode": "008",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:008",
+        "bbox": [
+          835.74,
+          79.59,
+          949.74,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:009",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Mahogany",
+      "productCode": "009",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:009",
+        "bbox": [
+          953.18,
+          79.59,
+          1067.18,
+          189.59
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:010",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Purple",
+      "productCode": "010",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:010",
+        "bbox": [
+          13.61,
+          200.07,
+          127.61,
+          310.07
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:011",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Magenta",
+      "productCode": "011",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:011",
+        "bbox": [
+          131.06,
+          201.31,
+          245.06,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:012",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Sky Blue",
+      "productCode": "012",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:012",
+        "bbox": [
+          248.5,
+          201.31,
+          362.5,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:013",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Faded Ultramarine",
+      "productCode": "013",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:013",
+        "bbox": [
+          365.95,
+          201.31,
+          479.95,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:014",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Grey Blue",
+      "productCode": "014",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:014",
+        "bbox": [
+          483.4,
+          201.31,
+          597.4,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:015",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Warm Grey",
+      "productCode": "015",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:015",
+        "bbox": [
+          600.85,
+          201.31,
+          714.85,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:016",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Warm Grey",
+      "productCode": "016",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:016",
+        "bbox": [
+          718.29,
+          201.31,
+          832.29,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:017",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Golden Brown",
+      "productCode": "017",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:017",
+        "bbox": [
+          835.74,
+          201.31,
+          949.74,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:018",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Light Umber",
+      "productCode": "018",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:018",
+        "bbox": [
+          953.18,
+          201.31,
+          1067.18,
+          311.31
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:019",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Umber",
+      "productCode": "019",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:019",
+        "bbox": [
+          13.62,
+          321.79,
+          127.62,
+          431.79
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:020",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Camo Green",
+      "productCode": "020",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:020",
+        "bbox": [
+          131.06,
+          323.03,
+          245.06,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:021",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Jade",
+      "productCode": "021",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:021",
+        "bbox": [
+          248.5,
+          323.03,
+          362.5,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:022",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Ivory",
+      "productCode": "022",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:022",
+        "bbox": [
+          365.95,
+          323.03,
+          479.95,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:023",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Ivory",
+      "productCode": "023",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:023",
+        "bbox": [
+          483.39,
+          323.03,
+          597.39,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:024",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Tan Flesh",
+      "productCode": "024",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:024",
+        "bbox": [
+          600.85,
+          323.03,
+          714.85,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:034",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Blue",
+      "productCode": "034",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:034",
+        "bbox": [
+          718.29,
+          323.03,
+          832.29,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:035",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Purple",
+      "productCode": "035",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:035",
+        "bbox": [
+          835.74,
+          323.03,
+          949.74,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:036",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Camo Green",
+      "productCode": "036",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:036",
+        "bbox": [
+          953.18,
+          323.03,
+          1067.18,
+          433.03
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:037",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Burnt Orange",
+      "productCode": "037",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:037",
+        "bbox": [
+          13.61,
+          443.51,
+          127.61,
+          553.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:038",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Yellow Ochre",
+      "productCode": "038",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:038",
+        "bbox": [
+          131.06,
+          444.76,
+          245.06,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:039",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Yellow Green",
+      "productCode": "039",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:039",
+        "bbox": [
+          248.51,
+          444.76,
+          362.51,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:040",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Black Brown",
+      "productCode": "040",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:040",
+        "bbox": [
+          365.95,
+          444.76,
+          479.95,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:041",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Olive Flesh",
+      "productCode": "041",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:041",
+        "bbox": [
+          483.4,
+          444.76,
+          597.4,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:042",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Shadow Flesh",
+      "productCode": "042",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:042",
+        "bbox": [
+          600.84,
+          444.76,
+          714.84,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:043",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Pale Pink",
+      "productCode": "043",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:043",
+        "bbox": [
+          718.29,
+          444.76,
+          832.29,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:044",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Neutral Grey",
+      "productCode": "044",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:044",
+        "bbox": [
+          835.74,
+          444.76,
+          949.74,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:045",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Neutral Grey",
+      "productCode": "045",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:045",
+        "bbox": [
+          953.18,
+          444.76,
+          1067.18,
+          554.76
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:054",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Turquoise",
+      "productCode": "054",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:054",
+        "bbox": [
+          13.62,
+          565.24,
+          127.62,
+          675.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:055",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Grey Blue",
+      "productCode": "055",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:055",
+        "bbox": [
+          131.06,
+          566.48,
+          245.06,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:056",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Blue Black",
+      "productCode": "056",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:056",
+        "bbox": [
+          248.51,
+          566.48,
+          362.51,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:057",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Black Green",
+      "productCode": "057",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:057",
+        "bbox": [
+          365.95,
+          566.48,
+          479.95,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:058",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Pale Green",
+      "productCode": "058",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:058",
+        "bbox": [
+          483.4,
+          566.48,
+          597.4,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:059",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Burnt Sienna",
+      "productCode": "059",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:059",
+        "bbox": [
+          600.85,
+          566.48,
+          714.85,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:060",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Pale Yellow",
+      "productCode": "060",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:060",
+        "bbox": [
+          718.29,
+          566.48,
+          832.29,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:061",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Khaki",
+      "productCode": "061",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:061",
+        "bbox": [
+          835.74,
+          566.48,
+          949.74,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:062",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Golden Brown",
+      "productCode": "062",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:062",
+        "bbox": [
+          953.18,
+          566.48,
+          1067.18,
+          676.48
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:063",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Faded Plum",
+      "productCode": "063",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:063",
+        "bbox": [
+          13.61,
+          686.96,
+          127.61,
+          796.96
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:065",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Yellow Green",
+      "productCode": "065",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:065",
+        "bbox": [
+          131.06,
+          688.2,
+          245.06,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:066",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Faded Green",
+      "productCode": "066",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:066",
+        "bbox": [
+          248.51,
+          688.2,
+          362.51,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:067",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Jade",
+      "productCode": "067",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:067",
+        "bbox": [
+          365.95,
+          688.2,
+          479.95,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:068",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Flesh",
+      "productCode": "068",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:068",
+        "bbox": [
+          483.4,
+          688.2,
+          597.4,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:069",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Burgundy",
+      "productCode": "069",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:069",
+        "bbox": [
+          600.84,
+          688.2,
+          714.84,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:070",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Plum",
+      "productCode": "070",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:070",
+        "bbox": [
+          718.29,
+          688.2,
+          832.29,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:071",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Pink",
+      "productCode": "071",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:071",
+        "bbox": [
+          835.74,
+          688.2,
+          949.74,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:072",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Warm Yellow",
+      "productCode": "072",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:072",
+        "bbox": [
+          953.18,
+          688.2,
+          1067.18,
+          798.2
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:073",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Warm Flesh",
+      "productCode": "073",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:073",
+        "bbox": [
+          13.61,
+          808.68,
+          127.61,
+          918.68
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:074",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Warm Grey",
+      "productCode": "074",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:074",
+        "bbox": [
+          131.06,
+          809.92,
+          245.06,
+          919.92
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:075",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Neutral Grey",
+      "productCode": "075",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "standard-colors;product-code:075",
+        "bbox": [
+          248.51,
+          809.92,
+          362.51,
+          919.92
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Standard Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:025",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Silver",
+      "productCode": "025",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:025",
+        "bbox": [
+          13.61,
+          1011.71,
+          127.61,
+          1121.71
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:026",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Light Bronze",
+      "productCode": "026",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:026",
+        "bbox": [
+          131.06,
+          1012.95,
+          245.06,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:027",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Copper",
+      "productCode": "027",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:027",
+        "bbox": [
+          248.51,
+          1012.95,
+          362.51,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:028",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Rich Gold",
+      "productCode": "028",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:028",
+        "bbox": [
+          365.95,
+          1012.95,
+          479.95,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:029",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "White Gold",
+      "productCode": "029",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:029",
+        "bbox": [
+          483.4,
+          1012.95,
+          597.4,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:030",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Silver",
+      "productCode": "030",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:030",
+        "bbox": [
+          600.84,
+          1012.95,
+          714.84,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:031",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Gold",
+      "productCode": "031",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:031",
+        "bbox": [
+          718.29,
+          1012.95,
+          832.29,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:032",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bronze",
+      "productCode": "032",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:032",
+        "bbox": [
+          835.73,
+          1012.95,
+          949.73,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:046",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Blue",
+      "productCode": "046",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:046",
+        "bbox": [
+          13.61,
+          1214.75,
+          127.61,
+          1324.75
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:047",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Red",
+      "productCode": "047",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:047",
+        "bbox": [
+          131.06,
+          1215.99,
+          245.06,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:048",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Green",
+      "productCode": "048",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:048",
+        "bbox": [
+          248.51,
+          1215.99,
+          362.51,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:049",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Yellow",
+      "productCode": "049",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:049",
+        "bbox": [
+          365.95,
+          1215.99,
+          479.95,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:050",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Orange",
+      "productCode": "050",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:050",
+        "bbox": [
+          483.4,
+          1215.99,
+          597.4,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:051",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Purple",
+      "productCode": "051",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:051",
+        "bbox": [
+          600.84,
+          1215.99,
+          714.84,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:052",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Brown",
+      "productCode": "052",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:052",
+        "bbox": [
+          718.29,
+          1215.99,
+          832.29,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:053",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent Black",
+      "productCode": "053",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:053",
+        "bbox": [
+          835.74,
+          1215.99,
+          949.74,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:064",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Transparent White",
+      "productCode": "064",
+      "kind": "paint",
+      "subtype": "Transparent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "transparents;product-code:064",
+        "bbox": [
+          953.18,
+          1215.99,
+          1067.18,
+          1325.99
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Transparents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s01",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Jade",
+      "productCode": "S01",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S01",
+        "bbox": [
+          13.61,
+          1415.56,
+          127.61,
+          1525.56
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s02",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Payne’s Grey",
+      "productCode": "S02",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S02",
+        "bbox": [
+          131.06,
+          1416.8,
+          245.06,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s03",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Royal Purple",
+      "productCode": "S03",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S03",
+        "bbox": [
+          248.5,
+          1416.8,
+          362.5,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s04",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "White Blue",
+      "productCode": "S04",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S04",
+        "bbox": [
+          365.95,
+          1416.8,
+          479.95,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s05",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Beige Red",
+      "productCode": "S05",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S05",
+        "bbox": [
+          483.4,
+          1416.8,
+          597.4,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s06",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Yellow Green",
+      "productCode": "S06",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S06",
+        "bbox": [
+          600.84,
+          1416.8,
+          714.84,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s07",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Ivory",
+      "productCode": "S07",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S07",
+        "bbox": [
+          718.29,
+          1416.8,
+          832.29,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s08",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Warm Flesh",
+      "productCode": "S08",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S08",
+        "bbox": [
+          835.74,
+          1416.8,
+          949.74,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s09",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Warm Brown",
+      "productCode": "S09",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S09",
+        "bbox": [
+          953.18,
+          1416.8,
+          1067.18,
+          1526.8
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s10",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Magenta",
+      "productCode": "S10",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S10",
+        "bbox": [
+          13.61,
+          1537.28,
+          127.61,
+          1647.28
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s11",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Plum",
+      "productCode": "S11",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S11",
+        "bbox": [
+          131.06,
+          1538.52,
+          245.06,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s12",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Red Grey",
+      "productCode": "S12",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S12",
+        "bbox": [
+          248.51,
+          1538.52,
+          362.51,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s13",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Sea Ben",
+      "productCode": "S13",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S13",
+        "bbox": [
+          365.95,
+          1538.52,
+          479.95,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s14",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Petroleum Brown",
+      "productCode": "S14",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S14",
+        "bbox": [
+          483.4,
+          1538.52,
+          597.4,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s15",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Burgundy",
+      "productCode": "S15",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S15",
+        "bbox": [
+          600.85,
+          1538.52,
+          714.85,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s16",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Green Oxide",
+      "productCode": "S16",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S16",
+        "bbox": [
+          718.29,
+          1538.52,
+          832.29,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s17",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Advanced Flesh Tone",
+      "productCode": "S17",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S17",
+        "bbox": [
+          835.74,
+          1538.52,
+          949.74,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s18",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Heavy Warm White",
+      "productCode": "S18",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S18",
+        "bbox": [
+          953.18,
+          1538.52,
+          1067.18,
+          1648.52
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s19",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Crimson",
+      "productCode": "S19",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S19",
+        "bbox": [
+          13.62,
+          1659.0,
+          127.62,
+          1769.0
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s20",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Emerald",
+      "productCode": "S20",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S20",
+        "bbox": [
+          131.06,
+          1660.24,
+          245.06,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s21",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Heavy Titanium White",
+      "productCode": "S21",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S21",
+        "bbox": [
+          248.51,
+          1660.24,
+          362.51,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s22",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Brown Grey",
+      "productCode": "S22",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S22",
+        "bbox": [
+          365.95,
+          1660.24,
+          479.95,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s23",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bone",
+      "productCode": "S23",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S23",
+        "bbox": [
+          483.4,
+          1660.24,
+          597.4,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s24",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Bronze",
+      "productCode": "S24",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S24",
+        "bbox": [
+          600.85,
+          1660.24,
+          714.85,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s25",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Green Brown",
+      "productCode": "S25",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S25",
+        "bbox": [
+          718.77,
+          1660.24,
+          832.77,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s26",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Orange Brown",
+      "productCode": "S26",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S26",
+        "bbox": [
+          835.74,
+          1660.24,
+          949.74,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s27",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Orange Brown",
+      "productCode": "S27",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S27",
+        "bbox": [
+          953.18,
+          1660.24,
+          1067.18,
+          1770.24
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s28",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Caramel Brown",
+      "productCode": "S28",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S28",
+        "bbox": [
+          13.61,
+          1780.67,
+          127.61,
+          1890.67
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s29",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Yellow Ochre",
+      "productCode": "S29",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S29",
+        "bbox": [
+          131.06,
+          1781.91,
+          245.06,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s30",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Pale Yellow",
+      "productCode": "S30",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S30",
+        "bbox": [
+          248.5,
+          1781.91,
+          362.5,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s31",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Orange Red",
+      "productCode": "S31",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S31",
+        "bbox": [
+          365.95,
+          1781.91,
+          479.95,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s32",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Hot Pink",
+      "productCode": "S32",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S32",
+        "bbox": [
+          483.4,
+          1781.91,
+          597.4,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s33",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Green",
+      "productCode": "S33",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S33",
+        "bbox": [
+          600.84,
+          1781.91,
+          714.84,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s34",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Turquoise",
+      "productCode": "S34",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S34",
+        "bbox": [
+          718.77,
+          1781.91,
+          832.77,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s35",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Ultramarine",
+      "productCode": "S35",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S35",
+        "bbox": [
+          835.74,
+          1781.91,
+          949.74,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s36",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bismuth Yellow",
+      "productCode": "S36",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S36",
+        "bbox": [
+          953.18,
+          1781.91,
+          1067.18,
+          1891.91
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s37",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Red Oxide",
+      "productCode": "S37",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S37",
+        "bbox": [
+          13.61,
+          1902.27,
+          127.61,
+          2012.27
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s38",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Orange Oxide",
+      "productCode": "S38",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S38",
+        "bbox": [
+          131.06,
+          1903.51,
+          245.06,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s39",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Satin Black",
+      "productCode": "S39",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S39",
+        "bbox": [
+          248.51,
+          1903.51,
+          362.51,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s40",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Drab Brown",
+      "productCode": "S40",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S40",
+        "bbox": [
+          365.95,
+          1903.51,
+          479.95,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s41",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Shadow Flesh",
+      "productCode": "S41",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S41",
+        "bbox": [
+          483.4,
+          1903.51,
+          597.4,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s42",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Magnesium",
+      "productCode": "S42",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S42",
+        "bbox": [
+          600.84,
+          1903.51,
+          714.84,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:s49",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "NOVA Orange",
+      "productCode": "S49",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "signature-series;product-code:S49",
+        "bbox": [
+          718.77,
+          1903.51,
+          832.77,
+          2013.51
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Signature Series"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-002",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Cool Grey",
+      "productCode": "AMP-002",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-002",
+        "bbox": [
+          15.24,
+          2107.42,
+          129.24,
+          2217.42
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-004",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Black Red",
+      "productCode": "AMP-004",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-004",
+        "bbox": [
+          132.66,
+          2107.23,
+          246.66,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-005",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Dark Navy Blue",
+      "productCode": "AMP-005",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-005",
+        "bbox": [
+          250.08,
+          2107.23,
+          364.08,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-006",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Beige Grey",
+      "productCode": "AMP-006",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-006",
+        "bbox": [
+          367.51,
+          2107.23,
+          481.51,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-007",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Orange Yellow",
+      "productCode": "AMP-007",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-007",
+        "bbox": [
+          484.93,
+          2107.23,
+          598.93,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-008",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Peach Flesh",
+      "productCode": "AMP-008",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-008",
+        "bbox": [
+          602.35,
+          2107.23,
+          716.35,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-009",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Green Blue",
+      "productCode": "AMP-009",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-009",
+        "bbox": [
+          719.77,
+          2107.23,
+          833.77,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-011",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Magenta Wash",
+      "productCode": "AMP-011",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-011",
+        "bbox": [
+          837.19,
+          2107.23,
+          951.19,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-012",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Petroleum Brown Wash",
+      "productCode": "AMP-012",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-012",
+        "bbox": [
+          954.75,
+          2107.23,
+          1068.75,
+          2217.23
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-013",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Slate Grey",
+      "productCode": "AMP-013",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-013",
+        "bbox": [
+          15.24,
+          2230.89,
+          129.24,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-017",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Red Orange",
+      "productCode": "AMP-017",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-017",
+        "bbox": [
+          132.66,
+          2230.89,
+          246.66,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-018",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Burnt Umber",
+      "productCode": "AMP-018",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-018",
+        "bbox": [
+          250.08,
+          2230.89,
+          364.08,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-020",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Green Brown",
+      "productCode": "AMP-020",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-020",
+        "bbox": [
+          367.64,
+          2230.89,
+          481.64,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-021",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Bright Brown Grey",
+      "productCode": "AMP-021",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-021",
+        "bbox": [
+          484.93,
+          2230.89,
+          598.93,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-022",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Grey Green",
+      "productCode": "AMP-022",
+      "kind": "paint",
+      "subtype": "Unspecified",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-022",
+        "bbox": [
+          602.35,
+          2230.89,
+          716.35,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-010",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Steel",
+      "productCode": "AMP-010",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-010",
+        "bbox": [
+          719.91,
+          2230.89,
+          833.91,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-023",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Brown Grey Wash",
+      "productCode": "AMP-023",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-023",
+        "bbox": [
+          837.19,
+          2230.89,
+          951.19,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:amp-024",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Payne’s Grey Wash",
+      "productCode": "AMP-024",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "amp-colors;product-code:AMP-024",
+        "bbox": [
+          954.61,
+          2230.89,
+          1068.61,
+          2340.89
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "AMP Colors"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f01",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Red",
+      "productCode": "F01",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F01",
+        "bbox": [
+          13.61,
+          2431.41,
+          127.61,
+          2541.41
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f02",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Orange",
+      "productCode": "F02",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F02",
+        "bbox": [
+          131.06,
+          2432.65,
+          245.06,
+          2542.65
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f03",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Yellow",
+      "productCode": "F03",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F03",
+        "bbox": [
+          248.5,
+          2432.65,
+          362.5,
+          2542.65
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f04",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Green",
+      "productCode": "F04",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F04",
+        "bbox": [
+          365.95,
+          2432.65,
+          479.95,
+          2542.65
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f05",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Purple",
+      "productCode": "F05",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F05",
+        "bbox": [
+          483.4,
+          2432.65,
+          597.4,
+          2542.65
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:f06",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Fluorescent Pink",
+      "productCode": "F06",
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "fluorescents;product-code:F06",
+        "bbox": [
+          600.85,
+          2432.65,
+          714.85,
+          2542.65
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Fluorescents"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:200",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Black Wash",
+      "productCode": "200",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "washes;product-code:200",
+        "bbox": [
+          13.43,
+          3738.93,
+          127.43,
+          3848.93
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Washes"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:201",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Brown Wash",
+      "productCode": "201",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "washes;product-code:201",
+        "bbox": [
+          130.88,
+          3738.93,
+          244.88,
+          3848.93
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Washes"
+    },
+    {
+      "id": "paint:monument-hobbies:pro-acryl:202",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Flesh Wash",
+      "productCode": "202",
+      "kind": "paint",
+      "subtype": "Wash",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "washes;product-code:202",
+        "bbox": [
+          248.32,
+          3738.93,
+          362.32,
+          3848.93
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Washes"
+    }
+  ],
+  "excludedAuxiliaries": [
+    {
+      "id": "paint:monument-hobbies:pro-acryl:033",
+      "companyId": "monument-hobbies",
+      "rangeId": "pro-acryl",
+      "name": "Metallic Medium",
+      "productCode": "033",
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "metallics;product-code:033",
+        "bbox": [
+          953.18,
+          1012.95,
+          1067.18,
+          1122.95
+        ],
+        "id": "monument-pro-acryl-list"
+      },
+      "sourceSection": "Metallics"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "reviewedOn": "2026-10-08",
+  "sha256": "2c0ccc9a32529860fbf9b5190bb15ca60dff946b123aeda3fcea7811654a3a23",
+  "sourceSha256": "328814842ba65f4049db3fc4d2ef72db4d2fd614ab47dbc42e16290a6c0b4f8f",
+  "entries": 90,
+  "secondaryNames": 79,
+  "faceSamples": 270,
+  "review": "All 90 name/description pairs checked against the PDF grid; all three face samples compared to cube crops in tmp/pdfs/speedpaint-colour-review.png. Metallics and medium have no secondary name; no product codes appear.",
+  "reproduce": "python scripts/extract-speedpaint-colors.py"
+}

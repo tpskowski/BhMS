@@ -1,0 +1,3092 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "army-painter-air-poster",
+  "sourceSha256": "bdf4deffab56f21efc225c51212f4bf98f34c77bee5d7d178774474bb101691a",
+  "paints": [
+    {
+      "id": "paint:army-painter:warpaints-air:matt-black",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt Black",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:1",
+        "bbox": [
+          36.5,
+          177.0,
+          104.5,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:raven-black",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Raven Black",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:2",
+        "bbox": [
+          108.93,
+          177.0,
+          176.93,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:crow-hue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Crow Hue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:3",
+        "bbox": [
+          181.36,
+          177.0,
+          249.36,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:regiment-grey",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Regiment Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:4",
+        "bbox": [
+          253.79,
+          177.0,
+          321.79,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:uniform-grey",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Uniform Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:5",
+        "bbox": [
+          326.22,
+          177.0,
+          394.22,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:cadre-grey",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Cadre Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:6",
+        "bbox": [
+          398.65,
+          177.0,
+          466.65,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:shark-white",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Shark White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:7",
+        "bbox": [
+          471.08,
+          177.0,
+          539.08,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:yeti-white",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Yeti White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:8",
+        "bbox": [
+          543.51,
+          177.0,
+          611.51,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:matt-white",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:9",
+        "bbox": [
+          615.94,
+          177.0,
+          683.94,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:iron-wolf",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Iron Wolf",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:10",
+        "bbox": [
+          688.37,
+          177.0,
+          756.37,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:wolf-grey",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Wolf Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:11",
+        "bbox": [
+          760.8,
+          177.0,
+          828.8,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:storm-wolf",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Storm Wolf",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:12",
+        "bbox": [
+          833.23,
+          177.0,
+          901.23,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:thunder-storm",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Thunder Storm",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:13",
+        "bbox": [
+          905.66,
+          177.0,
+          973.66,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:dark-sky",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Dark Sky",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:14",
+        "bbox": [
+          978.09,
+          177.0,
+          1046.09,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:twilight-sky",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Twilight Sky",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:1;column:15",
+        "bbox": [
+          1050.52,
+          177.0,
+          1118.52,
+          251.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:unforgiven-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Unforgiven Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:1",
+        "bbox": [
+          72.72,
+          238.5,
+          140.72,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:angel-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Angel Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:2",
+        "bbox": [
+          145.15,
+          238.5,
+          213.15,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:exile-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Exile Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:3",
+        "bbox": [
+          217.58,
+          238.5,
+          285.58,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:majestic-fortress",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Majestic Fortress",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:4",
+        "bbox": [
+          290.0,
+          238.5,
+          358.0,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:elemental-bolt",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Elemental Bolt",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:5",
+        "bbox": [
+          362.44,
+          238.5,
+          430.44,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:psychic-shock",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Psychic Shock",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:6",
+        "bbox": [
+          434.87,
+          238.5,
+          502.87,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:ruinous-spell",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Ruinous Spell",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:7",
+        "bbox": [
+          507.3,
+          238.5,
+          575.3,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:wizards-orb",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Wizards Orb",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:8",
+        "bbox": [
+          579.73,
+          238.5,
+          647.73,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:potion-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Potion Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:9",
+        "bbox": [
+          652.16,
+          238.5,
+          720.16,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:hazardous-smog",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Hazardous Smog",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:10",
+        "bbox": [
+          724.59,
+          238.5,
+          792.59,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:toxic-mist",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Toxic Mist",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:11",
+        "bbox": [
+          797.02,
+          238.5,
+          865.02,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:leviathan-light",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Leviathan Light",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:12",
+        "bbox": [
+          869.45,
+          238.5,
+          937.45,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:ocean-depths",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Ocean Depths",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:13",
+        "bbox": [
+          941.88,
+          238.5,
+          1009.88,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:hydra-turquoise",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Hydra Turquoise",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:14",
+        "bbox": [
+          1014.31,
+          238.5,
+          1082.31,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:phantasmal-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Phantasmal Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:2;column:15",
+        "bbox": [
+          1086.73,
+          238.5,
+          1154.73,
+          312.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:militia-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Militia Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:1",
+        "bbox": [
+          36.5,
+          300.0,
+          104.5,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:army-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Army Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:2",
+        "bbox": [
+          108.93,
+          300.0,
+          176.93,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:drab-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Drab Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:3",
+        "bbox": [
+          181.36,
+          300.0,
+          249.36,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:savage-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Savage Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:4",
+        "bbox": [
+          253.79,
+          300.0,
+          321.79,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:greenskin",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Greenskin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:5",
+        "bbox": [
+          326.22,
+          300.0,
+          394.22,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:feral-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Feral Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:6",
+        "bbox": [
+          398.65,
+          300.0,
+          466.65,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gremlin-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gremlin Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:7",
+        "bbox": [
+          471.08,
+          300.0,
+          539.08,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:goblin-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Goblin Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:8",
+        "bbox": [
+          543.51,
+          300.0,
+          611.51,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:bogey-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Bogey Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:9",
+        "bbox": [
+          615.94,
+          300.0,
+          683.94,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:undergrowth-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Undergrowth Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:10",
+        "bbox": [
+          688.37,
+          300.0,
+          756.37,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:jungle-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Jungle Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:11",
+        "bbox": [
+          760.8,
+          300.0,
+          828.8,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:canopy-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Canopy Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:12",
+        "bbox": [
+          833.23,
+          300.0,
+          901.23,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:pestilent-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Pestilent Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:13",
+        "bbox": [
+          905.66,
+          300.0,
+          973.66,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:necrotic-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Necrotic Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:14",
+        "bbox": [
+          978.09,
+          300.0,
+          1046.09,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:zombie-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Zombie Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:3;column:15",
+        "bbox": [
+          1050.52,
+          300.0,
+          1118.52,
+          374.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:traitor-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Traitor Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:1",
+        "bbox": [
+          72.72,
+          361.5,
+          140.72,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:chaotic-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Chaotic Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:2",
+        "bbox": [
+          145.15,
+          361.5,
+          213.15,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:rebel-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Rebel Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:3",
+        "bbox": [
+          217.58,
+          361.5,
+          285.58,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:chimera-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Chimera Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:4",
+        "bbox": [
+          290.0,
+          361.5,
+          358.0,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:dragon-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Dragon Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:5",
+        "bbox": [
+          362.44,
+          361.5,
+          430.44,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:wyrmling-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Wyrmling Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:6",
+        "bbox": [
+          434.87,
+          361.5,
+          502.87,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:encarmine-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Encarmine Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:7",
+        "bbox": [
+          507.3,
+          361.5,
+          575.3,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:pure-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Pure Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:8",
+        "bbox": [
+          579.73,
+          361.5,
+          647.73,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:archangel-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Archangel Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:9",
+        "bbox": [
+          652.16,
+          361.5,
+          720.16,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:molten-orange",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Molten Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:10",
+        "bbox": [
+          724.59,
+          361.5,
+          792.59,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:lava-orange",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Lava Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:11",
+        "bbox": [
+          797.02,
+          361.5,
+          865.02,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:orange-magma",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Orange Magma",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:12",
+        "bbox": [
+          869.45,
+          361.5,
+          937.45,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:incursion-orange",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Incursion Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:13",
+        "bbox": [
+          941.88,
+          361.5,
+          1009.88,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:daemonic-yellow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Daemonic Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:14",
+        "bbox": [
+          1014.31,
+          361.5,
+          1082.31,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:imp-yellow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Imp Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:4;column:15",
+        "bbox": [
+          1086.73,
+          361.5,
+          1154.73,
+          435.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:witchbane-plum",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Witchbane Plum",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:1",
+        "bbox": [
+          36.5,
+          423.0,
+          104.5,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:warlock-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Warlock Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:2",
+        "bbox": [
+          108.93,
+          423.0,
+          176.93,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:talisman-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Talisman Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:3",
+        "bbox": [
+          181.36,
+          423.0,
+          249.36,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:fairy-pink",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Fairy Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:4",
+        "bbox": [
+          253.79,
+          423.0,
+          321.79,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:pixie-pink",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Pixie Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:5",
+        "bbox": [
+          326.22,
+          423.0,
+          394.22,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:fey-pink",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Fey Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:6",
+        "bbox": [
+          398.65,
+          423.0,
+          466.65,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:broodmother-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Broodmother Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:7",
+        "bbox": [
+          471.08,
+          423.0,
+          539.08,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:alien-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Alien Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:8",
+        "bbox": [
+          543.51,
+          423.0,
+          611.51,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:coven-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Coven Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:9",
+        "bbox": [
+          615.94,
+          423.0,
+          683.94,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:magnolia-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Magnolia Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:10",
+        "bbox": [
+          688.37,
+          423.0,
+          756.37,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:oak-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Oak Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:11",
+        "bbox": [
+          760.8,
+          423.0,
+          828.8,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:cypress-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Cypress Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:12",
+        "bbox": [
+          833.23,
+          423.0,
+          901.23,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:rawhide-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Rawhide Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:13",
+        "bbox": [
+          905.66,
+          423.0,
+          973.66,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:leather-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Leather Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:14",
+        "bbox": [
+          978.09,
+          423.0,
+          1046.09,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:bullwhack-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Bullwhack Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:5;column:15",
+        "bbox": [
+          1050.52,
+          423.0,
+          1118.52,
+          497.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:charred-bone",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Charred Bone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:1",
+        "bbox": [
+          72.72,
+          484.5,
+          140.72,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:skeleton-bone",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Skeleton Bone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:2",
+        "bbox": [
+          145.15,
+          484.5,
+          213.15,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:bleached-bone",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Bleached Bone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:3",
+        "bbox": [
+          217.58,
+          484.5,
+          285.58,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:nomad-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Nomad Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:4",
+        "bbox": [
+          290.0,
+          484.5,
+          358.0,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:barbarian-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Barbarian Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:5",
+        "bbox": [
+          362.44,
+          484.5,
+          430.44,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:wildling-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Wildling Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:6",
+        "bbox": [
+          434.87,
+          484.5,
+          502.87,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:brethil-blush",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Brethil Blush",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:7",
+        "bbox": [
+          507.3,
+          484.5,
+          575.3,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:elven-flesh",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Elven Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:8",
+        "bbox": [
+          579.73,
+          484.5,
+          647.73,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:feywild-glow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Feywild Glow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:9",
+        "bbox": [
+          652.16,
+          484.5,
+          720.16,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gnome-cheeks",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gnome Cheeks",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:10",
+        "bbox": [
+          724.59,
+          484.5,
+          792.59,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:kobold-skin",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Kobold Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:11",
+        "bbox": [
+          797.02,
+          484.5,
+          865.02,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:hobgoblin-hue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Hobgoblin Hue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:12",
+        "bbox": [
+          869.45,
+          484.5,
+          937.45,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:husk-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Husk Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:13",
+        "bbox": [
+          941.88,
+          484.5,
+          1009.88,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:fur-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Fur Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:14",
+        "bbox": [
+          1014.31,
+          484.5,
+          1082.31,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:viper-brown",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Viper Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:6;column:15",
+        "bbox": [
+          1086.73,
+          484.5,
+          1154.73,
+          558.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:meteor-rock",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Meteor Rock",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:1",
+        "bbox": [
+          36.5,
+          546.0,
+          104.5,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:moon-dust",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Moon Dust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:2",
+        "bbox": [
+          108.93,
+          546.0,
+          176.93,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:cosmic-dust",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Cosmic Dust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:3",
+        "bbox": [
+          181.36,
+          546.0,
+          249.36,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:barren-yellow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Barren Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:4",
+        "bbox": [
+          253.79,
+          546.0,
+          321.79,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:desert-yellow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Desert Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:5",
+        "bbox": [
+          326.22,
+          546.0,
+          394.22,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:yellow-dune",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Yellow Dune",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:6",
+        "bbox": [
+          398.65,
+          546.0,
+          466.65,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:omega-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Omega Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:7",
+        "bbox": [
+          471.08,
+          546.0,
+          539.08,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:ultramarine-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Ultramarine Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:8",
+        "bbox": [
+          543.51,
+          546.0,
+          611.51,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:consul-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Consul Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:9",
+        "bbox": [
+          615.94,
+          546.0,
+          683.94,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:sapphire-gem",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Sapphire Gem",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:10",
+        "bbox": [
+          688.37,
+          546.0,
+          756.37,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:crystal-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Crystal Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:11",
+        "bbox": [
+          760.8,
+          546.0,
+          828.8,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:ionic-blue",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Ionic Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:12",
+        "bbox": [
+          833.23,
+          546.0,
+          901.23,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:plate-mail-metal",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Plate Mail Metal",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:13",
+        "bbox": [
+          905.66,
+          546.0,
+          973.66,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:shining-silver",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Shining Silver",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:14",
+        "bbox": [
+          978.09,
+          546.0,
+          1046.09,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:fairy-dust",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Fairy Dust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:7;column:15",
+        "bbox": [
+          1050.52,
+          546.0,
+          1118.52,
+          620.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:night-scales",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Night Scales",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:1",
+        "bbox": [
+          72.72,
+          607.5,
+          140.72,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:rough-iron",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Rough Iron",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:2",
+        "bbox": [
+          145.15,
+          607.5,
+          213.15,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:elven-armour",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Elven Armour",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:3",
+        "bbox": [
+          217.58,
+          607.5,
+          285.58,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:azure-magic",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Azure Magic",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:4",
+        "bbox": [
+          290.0,
+          607.5,
+          358.0,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:glittering-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Glittering Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:5",
+        "bbox": [
+          362.44,
+          607.5,
+          430.44,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:zephyr-pink",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Zephyr Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:6",
+        "bbox": [
+          434.87,
+          607.5,
+          502.87,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gemstone-red",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gemstone Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:7",
+        "bbox": [
+          507.3,
+          607.5,
+          575.3,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:royal-purple",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Royal Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:8",
+        "bbox": [
+          579.73,
+          607.5,
+          647.73,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:evil-chrome",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Evil Chrome",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:9",
+        "bbox": [
+          652.16,
+          607.5,
+          720.16,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:true-copper",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "True Copper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:10",
+        "bbox": [
+          724.59,
+          607.5,
+          792.59,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:weapon-bronze",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Weapon Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:11",
+        "bbox": [
+          797.02,
+          607.5,
+          865.02,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:tainted-gold",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Tainted Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:12",
+        "bbox": [
+          869.45,
+          607.5,
+          937.45,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:greedy-gold",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Greedy Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:13",
+        "bbox": [
+          941.88,
+          607.5,
+          1009.88,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:bright-gold",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Bright Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:14",
+        "bbox": [
+          1014.31,
+          607.5,
+          1082.31,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gun-metal",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gun Metal",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:8;column:15",
+        "bbox": [
+          1086.73,
+          607.5,
+          1154.73,
+          681.5
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:violet-volt",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Violet Volt",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:1",
+        "bbox": [
+          108.93,
+          669.0,
+          176.93,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:hot-pink",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Hot Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:2",
+        "bbox": [
+          181.36,
+          669.0,
+          249.36,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:safety-orange",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Safety Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:3",
+        "bbox": [
+          253.79,
+          669.0,
+          321.79,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:neon-yellow",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Neon Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:4",
+        "bbox": [
+          326.22,
+          669.0,
+          394.22,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:blue-flux",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Blue Flux",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:5",
+        "bbox": [
+          398.65,
+          669.0,
+          466.65,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gauss-green",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gauss Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Fluorescent",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:6",
+        "bbox": [
+          471.08,
+          669.0,
+          539.08,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    }
+  ],
+  "excludedAuxiliaries": [
+    {
+      "id": "paint:army-painter:warpaints-air:matt-black-primer",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt Black Primer",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:7",
+        "bbox": [
+          543.51,
+          669.0,
+          611.51,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:matt-grey-primer",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt Grey Primer",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:8",
+        "bbox": [
+          615.94,
+          669.0,
+          683.94,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:matt-white-primer",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt White Primer",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:9",
+        "bbox": [
+          688.37,
+          669.0,
+          756.37,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:airbrush-medium",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Airbrush Medium",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:10",
+        "bbox": [
+          760.8,
+          669.0,
+          828.8,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:airbrush-cleaner",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Airbrush Cleaner",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:11",
+        "bbox": [
+          833.23,
+          669.0,
+          901.23,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:matt-varnish",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Matt Varnish",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:12",
+        "bbox": [
+          905.66,
+          669.0,
+          973.66,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:satin-varnish",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Satin Varnish",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:13",
+        "bbox": [
+          978.09,
+          669.0,
+          1046.09,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    },
+    {
+      "id": "paint:army-painter:warpaints-air:gloss-varnish",
+      "companyId": "army-painter",
+      "rangeId": "warpaints-air",
+      "name": "Gloss Varnish",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "hex-row:9;column:14",
+        "bbox": [
+          1050.52,
+          669.0,
+          1118.52,
+          743.0
+        ],
+        "id": "army-painter-air-poster"
+      }
+    }
+  ]
+}

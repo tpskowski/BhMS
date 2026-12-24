@@ -1,0 +1,60 @@
+# Build outputs and local tools
+node_modules/
+/.work/
+/target/
+dist/
+coverage/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases, sidecars and exports
+/data/
+/dev-data/
+backups/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.partial
+quartermaster-backup-*.json
+bhms-backup-*.json
+
+# Private workbooks, regression expectations and audit notes
+/private-imports/
+# Keep source documents and import data out of the public repository.
+*.xlsx
+*.xlsx.expected.json
+*.xls
+*.csv
+*.pdf
+~$*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Preview files, research downloads and OS metadata
+/tmp/
+/mockups/
+/docs/ideas/
+/public/samples/
+*.jsonl
+*.zip
+*.tgz
+*.exe
+*.bak
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+Desktop.ini

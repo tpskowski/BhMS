@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-09-26",
+  "method": "Compared extracted names and available product codes with rendered chart panels. No color sampling. This verifies transcription against the pinned chart, not current market availability or permission to distribute.",
+  "releaseApproved": false,
+  "files": [
+    { "sourceId": "vallejo-model-color-cc329-r00", "sha256": "dd76d677a51dd646cb370f507ed254c9028017b37e9bf7f8492405c2b65259fb", "paints": 204, "auxiliaries": 0 },
+    { "sourceId": "army-painter-fanatic-poster", "sha256": "b893bf93cf1e2f42cb0e52d37df27c209d619121d1de88e8954d39a7bde7890b", "paints": 210, "auxiliaries": 6 },
+    { "sourceId": "vallejo-game-color-cc266-2025", "sha256": "77d5e8379f77e785271f106a99bbcf8637c5bfe776923fad66f4313e756a0181", "paints": 129, "auxiliaries": 0 },
+    { "sourceId": "vallejo-metal-color-catalog-2026", "sha256": "1117efd3a00729eca88cee8604e8a74bf0b02bf8119150fc7e76edf8148e0bee", "paints": 17, "auxiliaries": 2 },
+    { "sourceId": "monument-pro-acryl-list", "sha256": "e1f3d9815ff623063b5fbe61e7e761c1302770951a0c42a4cf7c673af1c011b2", "paints": 144, "auxiliaries": 1 },
+    { "sourceId": "gw-citadel-gift-guide-2025", "sha256": "fa4933f1bf3f59785c395c5065cf3f1d6d5af9c0800f9ddcba36d781e0b9ed96", "paints": 271, "auxiliaries": 4 },
+    { "sourceId": "two-thin-coats-180-v6", "sha256": "3bae40679c6a95cfa5cae70652eac8f82a4004aa238f5653f68224df0735bcda", "paints": 176, "auxiliaries": 2, "unresolved": 2 },
+    { "sourceId": "army-painter-air-poster", "sha256": "6de4c93813ac589d6f04ffdcaafa0cc4f8ed1ccfbf8418aa54f6f20134f07114", "paints": 126, "auxiliaries": 8 }
+  ],
+  "remaining": [
+    "Resolve two different Two Thin Coats swatches labelled Overlord Brass; both are quarantined outside paints.",
+    "Enrich manufacturer codes for Citadel, Two Thin Coats, Fanatic and Air; their chart entries print names only.",
+    "Verify Citadel Air/sprays and Monument excluded subranges separately; preserve documented extraction scope.",
+    "Reconcile current listings, later releases and legacy/formulation variants for every range.",
+    "Expand chart abbreviations only with corroborating official product names; retain chart spelling as evidence.",
+    "Review source-use terms before publishing reference data.",
+    "Finalize immutable IDs and migration strategy before linking any private inventory or recipes."
+  ]
+}

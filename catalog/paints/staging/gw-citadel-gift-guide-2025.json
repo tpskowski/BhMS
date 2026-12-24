@@ -1,0 +1,6335 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "gw-citadel-gift-guide-2025",
+  "sourceSha256": "e625d1c0b9fac1dd29ada5b50e06e478d17fc7b924ffe7e4f2d658d4125682a9",
+  "paints": [
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-armageddon-dust",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Armageddon Dust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:1;column:1",
+        "bbox": [
+          273.0,
+          37.0,
+          332.0,
+          67.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-agrellan-earth",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Agrellan Earth",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:1;column:2",
+        "bbox": [
+          338.8,
+          37.0,
+          397.8,
+          67.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-agrellan-badland",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Agrellan Badland",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:1;column:3",
+        "bbox": [
+          404.6,
+          37.0,
+          463.6,
+          67.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-martian-ironearth",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Martian Ironearth",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:1;column:4",
+        "bbox": [
+          470.4,
+          37.0,
+          529.4,
+          67.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-martian-ironcrust",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Martian Ironcrust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:1;column:5",
+        "bbox": [
+          536.2,
+          37.0,
+          595.2,
+          67.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-stirland-mud",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stirland Mud",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:2;column:1",
+        "bbox": [
+          273.0,
+          71.1,
+          332.0,
+          101.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-astrogranite",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Astrogranite",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:2;column:2",
+        "bbox": [
+          338.8,
+          71.1,
+          397.8,
+          101.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-mordant-earth",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mordant Earth",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:2;column:3",
+        "bbox": [
+          404.6,
+          71.1,
+          463.6,
+          101.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-valhallan-blizzard",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Valhallan Blizzard",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:2;column:4",
+        "bbox": [
+          470.4,
+          71.1,
+          529.4,
+          101.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-nurgle-s-rot",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nurgle's Rot",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:3;column:2",
+        "bbox": [
+          338.8,
+          105.2,
+          397.8,
+          135.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-spiritstone-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Spiritstone Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:3;column:3",
+        "bbox": [
+          404.6,
+          105.2,
+          463.6,
+          135.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-soulstone-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Soulstone Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:3;column:4",
+        "bbox": [
+          470.4,
+          105.2,
+          529.4,
+          135.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-waystone-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Waystone Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:3;column:5",
+        "bbox": [
+          536.2,
+          105.2,
+          595.2,
+          135.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-tesseract-glow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tesseract Glow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:4;column:1",
+        "bbox": [
+          273.0,
+          139.3,
+          332.0,
+          169.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-nihilakh-oxide",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nihilakh Oxide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:4;column:2",
+        "bbox": [
+          338.8,
+          139.3,
+          397.8,
+          169.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-typhus-corrosion",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Typhus Corrosion",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:4;column:3",
+        "bbox": [
+          404.6,
+          139.3,
+          463.6,
+          169.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-blood-for-the-blood-god",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Blood for the Blood God",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Technical",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:4;column:4",
+        "bbox": [
+          470.4,
+          139.3,
+          529.4,
+          169.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-praxeti-white",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Praxeti White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:1;column:1",
+        "bbox": [
+          273.0,
+          229.0,
+          332.0,
+          259.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-wrack-white",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Wrack White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:1;column:2",
+        "bbox": [
+          338.8,
+          229.0,
+          397.8,
+          259.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-hexos-palesun",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hexos Palesun",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:1;column:3",
+        "bbox": [
+          404.6,
+          229.0,
+          463.6,
+          259.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-ryza-rust",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ryza Rust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:1;column:4",
+        "bbox": [
+          470.4,
+          229.0,
+          529.4,
+          259.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-astorath-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Astorath Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:1;column:5",
+        "bbox": [
+          536.2,
+          229.0,
+          595.2,
+          259.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-lucius-lilac",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Lucius Lilac",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:2;column:1",
+        "bbox": [
+          273.0,
+          263.1,
+          332.0,
+          293.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-skink-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skink Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:2;column:2",
+        "bbox": [
+          338.8,
+          263.1,
+          397.8,
+          293.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-etherium-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Etherium Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:2;column:3",
+        "bbox": [
+          404.6,
+          263.1,
+          463.6,
+          293.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-hoeth-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hoeth Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:2;column:4",
+        "bbox": [
+          470.4,
+          263.1,
+          529.4,
+          293.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-imrik-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Imrik Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:2;column:5",
+        "bbox": [
+          536.2,
+          263.1,
+          595.2,
+          293.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-underhive-ash",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Underhive Ash",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:3;column:1",
+        "bbox": [
+          273.0,
+          297.2,
+          332.0,
+          327.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-nurgling-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nurgling Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:3;column:2",
+        "bbox": [
+          338.8,
+          297.2,
+          397.8,
+          327.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-niblet-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Niblet Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:3;column:3",
+        "bbox": [
+          404.6,
+          297.2,
+          463.6,
+          327.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-tyrant-skull",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tyrant Skull",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:3;column:4",
+        "bbox": [
+          470.4,
+          297.2,
+          529.4,
+          327.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-terminatus-stone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Terminatus Stone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:3;column:5",
+        "bbox": [
+          536.2,
+          297.2,
+          595.2,
+          327.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-golgfag-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Golgfag Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:4;column:1",
+        "bbox": [
+          273.0,
+          331.3,
+          332.0,
+          361.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-sylvaneth-bark",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sylvaneth Bark",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:4;column:2",
+        "bbox": [
+          338.8,
+          331.3,
+          397.8,
+          361.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-eldar-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Eldar Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:4;column:3",
+        "bbox": [
+          404.6,
+          331.3,
+          463.6,
+          361.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-stormfang",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stormfang",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:4;column:4",
+        "bbox": [
+          470.4,
+          331.3,
+          529.4,
+          361.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-longbeard-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Longbeard Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:4;column:5",
+        "bbox": [
+          536.2,
+          331.3,
+          595.2,
+          361.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-dawnstone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dawnstone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:5;column:1",
+        "bbox": [
+          273.0,
+          365.4,
+          332.0,
+          395.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-necron-compound",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Necron Compound",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:5;column:2",
+        "bbox": [
+          338.8,
+          365.4,
+          397.8,
+          395.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-sigmarite",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sigmarite",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:5;column:3",
+        "bbox": [
+          404.6,
+          365.4,
+          463.6,
+          395.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:dry-golden-griffon",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Golden Griffon",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Dry",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "dry-row:5;column:4",
+        "bbox": [
+          470.4,
+          365.4,
+          529.4,
+          395.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-bad-moon-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Bad Moon Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:1",
+        "bbox": [
+          671.0,
+          160.0,
+          730.0,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-imperial-fist",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Imperial Fist",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:2",
+        "bbox": [
+          736.8,
+          160.0,
+          795.8,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-ironjawz-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ironjawz Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:3",
+        "bbox": [
+          802.6,
+          160.0,
+          861.6,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-iyanden-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Iyanden Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:4",
+        "bbox": [
+          868.4,
+          160.0,
+          927.4,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-nazdreg-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nazdreg Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:5",
+        "bbox": [
+          934.2,
+          160.0,
+          993.2,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-magmadroth-flame",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Magmadroth Flame",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:6",
+        "bbox": [
+          1000.0,
+          160.0,
+          1059.0,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-gryph-hound-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gryph-Hound Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:7",
+        "bbox": [
+          1065.8,
+          160.0,
+          1124.8,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-baal-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Baal Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:1;column:8",
+        "bbox": [
+          1131.6,
+          160.0,
+          1190.6,
+          190.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-blood-angels-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Blood Angels Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:1",
+        "bbox": [
+          671.0,
+          193.7,
+          730.0,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-flesh-tearers-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Flesh Tearers Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:2",
+        "bbox": [
+          736.8,
+          193.7,
+          795.8,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-doomfire-magenta",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Doomfire Magenta",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:3",
+        "bbox": [
+          802.6,
+          193.7,
+          861.6,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-volupus-pink",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Volupus Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:4",
+        "bbox": [
+          868.4,
+          193.7,
+          927.4,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-sigvald-burgundy",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sigvald Burgundy",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:5",
+        "bbox": [
+          934.2,
+          193.7,
+          993.2,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-magos-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Magos Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:6",
+        "bbox": [
+          1000.0,
+          193.7,
+          1059.0,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-luxion-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Luxion Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:7",
+        "bbox": [
+          1065.8,
+          193.7,
+          1124.8,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-leviathan-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Leviathan Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:2;column:8",
+        "bbox": [
+          1131.6,
+          193.7,
+          1190.6,
+          223.7
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-shyish-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Shyish Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:1",
+        "bbox": [
+          671.0,
+          227.4,
+          730.0,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-pylar-glacier",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Pylar Glacier",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:2",
+        "bbox": [
+          736.8,
+          227.4,
+          795.8,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-frostheart",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Frostheart",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:3",
+        "bbox": [
+          802.6,
+          227.4,
+          861.6,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-talassar-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Talassar Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:4",
+        "bbox": [
+          868.4,
+          227.4,
+          927.4,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-asurmen-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Asurmen Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:5",
+        "bbox": [
+          934.2,
+          227.4,
+          993.2,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-celestium-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Celestium Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:6",
+        "bbox": [
+          1000.0,
+          227.4,
+          1059.0,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-ultramarines-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ultramarines Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:7",
+        "bbox": [
+          1065.8,
+          227.4,
+          1124.8,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-leviadon-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Leviadon Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:3;column:8",
+        "bbox": [
+          1131.6,
+          227.4,
+          1190.6,
+          257.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-stormfiend",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stormfiend",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:1",
+        "bbox": [
+          671.0,
+          261.1,
+          730.0,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-aethermatic-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Aethermatic Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:2",
+        "bbox": [
+          736.8,
+          261.1,
+          795.8,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-kroxigor-scales",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kroxigor Scales",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:3",
+        "bbox": [
+          802.6,
+          261.1,
+          861.6,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-akhelian-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Akhelian Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:4",
+        "bbox": [
+          868.4,
+          261.1,
+          927.4,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-terradon-turquoise",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Terradon Turquoise",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:5",
+        "bbox": [
+          934.2,
+          261.1,
+          993.2,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-aeldari-emerald",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Aeldari Emerald",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:6",
+        "bbox": [
+          1000.0,
+          261.1,
+          1059.0,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-ork-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ork Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:7",
+        "bbox": [
+          1065.8,
+          261.1,
+          1124.8,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-warp-lightning",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Warp Lightning",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:4;column:8",
+        "bbox": [
+          1131.6,
+          261.1,
+          1190.6,
+          291.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-karandras-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Karandras Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:1",
+        "bbox": [
+          671.0,
+          294.8,
+          730.0,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-striking-scorpion-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Striking Scorpion Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:2",
+        "bbox": [
+          736.8,
+          294.8,
+          795.8,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-mantis-warriors-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mantis Warriors Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:3",
+        "bbox": [
+          802.6,
+          294.8,
+          861.6,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-plaguebearer-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Plaguebearer Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:4",
+        "bbox": [
+          868.4,
+          294.8,
+          927.4,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-gutrippa-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gutrippa Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:5",
+        "bbox": [
+          934.2,
+          294.8,
+          993.2,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-militarum-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Militarum Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:6",
+        "bbox": [
+          1000.0,
+          294.8,
+          1059.0,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-creed-camo",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Creed Camo",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:7",
+        "bbox": [
+          1065.8,
+          294.8,
+          1124.8,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-dark-angels-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dark Angels Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:5;column:8",
+        "bbox": [
+          1131.6,
+          294.8,
+          1190.6,
+          324.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-hexwraith-flame",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hexwraith Flame",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:1",
+        "bbox": [
+          671.0,
+          328.5,
+          730.0,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-briar-queen-chill",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Briar Queen Chill",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:2",
+        "bbox": [
+          736.8,
+          328.5,
+          795.8,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-nighthaunt-gloom",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nighthaunt Gloom",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:3",
+        "bbox": [
+          802.6,
+          328.5,
+          861.6,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-gryph-charger-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gryph-Charger Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:4",
+        "bbox": [
+          868.4,
+          328.5,
+          927.4,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-space-wolves-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Space Wolves Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:5",
+        "bbox": [
+          934.2,
+          328.5,
+          993.2,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-skeleton-horde",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skeleton Horde",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:6",
+        "bbox": [
+          1000.0,
+          328.5,
+          1059.0,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-aggaros-dunes",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Aggaros Dunes",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:7",
+        "bbox": [
+          1065.8,
+          328.5,
+          1124.8,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-garaghak-s-sewer",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Garaghak's Sewer",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:6;column:8",
+        "bbox": [
+          1131.6,
+          328.5,
+          1190.6,
+          358.5
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-snakebite-leather",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Snakebite Leather",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:1",
+        "bbox": [
+          671.0,
+          362.2,
+          730.0,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-gore-grunta-fur",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gore-Grunta Fur",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:2",
+        "bbox": [
+          736.8,
+          362.2,
+          795.8,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-ratling-grime",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ratling Grime",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:3",
+        "bbox": [
+          802.6,
+          362.2,
+          861.6,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-wyldwood",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Wyldwood",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:4",
+        "bbox": [
+          868.4,
+          362.2,
+          927.4,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-cygor-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Cygor Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:5",
+        "bbox": [
+          934.2,
+          362.2,
+          993.2,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-guilliman-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Guilliman Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:6",
+        "bbox": [
+          1000.0,
+          362.2,
+          1059.0,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-fyreslayer-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fyreslayer Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:7",
+        "bbox": [
+          1065.8,
+          362.2,
+          1124.8,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-darkoath-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Darkoath Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:7;column:8",
+        "bbox": [
+          1131.6,
+          362.2,
+          1190.6,
+          392.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-dreadful-visage",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dreadful Visage",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:8;column:1",
+        "bbox": [
+          671.0,
+          395.9,
+          730.0,
+          425.9
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-apothecary-white",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Apothecary White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:8;column:2",
+        "bbox": [
+          736.8,
+          395.9,
+          795.8,
+          425.9
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-basilicanum-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Basilicanum Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:8;column:3",
+        "bbox": [
+          802.6,
+          395.9,
+          861.6,
+          425.9
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-black-templar",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Black Templar",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:8;column:4",
+        "bbox": [
+          868.4,
+          395.9,
+          927.4,
+          425.9
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:contrast-black-legion",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Black Legion",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Contrast",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "contrast-row:8;column:5",
+        "bbox": [
+          934.2,
+          395.9,
+          993.2,
+          425.9
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-averland-sunset",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Averland Sunset",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:1",
+        "bbox": [
+          73.0,
+          32.0,
+          132.0,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-hobgrot-hide",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hobgrot Hide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:2",
+        "bbox": [
+          138.8,
+          32.0,
+          197.8,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-jokaero-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Jokaero Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:3",
+        "bbox": [
+          204.6,
+          32.0,
+          263.6,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-mephiston-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mephiston Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:4",
+        "bbox": [
+          270.4,
+          32.0,
+          329.4,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-khorne-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Khorne Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:5",
+        "bbox": [
+          336.2,
+          32.0,
+          395.2,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-gal-vorbak-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gal Vorbak Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:6",
+        "bbox": [
+          402.0,
+          32.0,
+          461.0,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-barak-nar-burgundy",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Barak-Nar Burgundy",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:7",
+        "bbox": [
+          467.8,
+          32.0,
+          526.8,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-screamer-pink",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Screamer Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:1;column:8",
+        "bbox": [
+          533.6,
+          32.0,
+          592.6,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-daemonette-hide",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Daemonette Hide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:1",
+        "bbox": [
+          73.0,
+          65.8,
+          132.0,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-phoenician-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Phoenician Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:2",
+        "bbox": [
+          138.8,
+          65.8,
+          197.8,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-naggaroth-night",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Naggaroth Night",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:3",
+        "bbox": [
+          204.6,
+          65.8,
+          263.6,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-caledor-sky",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Caledor Sky",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:4",
+        "bbox": [
+          270.4,
+          65.8,
+          329.4,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-macragge-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Macragge Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:5",
+        "bbox": [
+          336.2,
+          65.8,
+          395.2,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-kantor-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kantor Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:6",
+        "bbox": [
+          402.0,
+          65.8,
+          461.0,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-night-lords-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Night Lords Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:7",
+        "bbox": [
+          467.8,
+          65.8,
+          526.8,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-thousand-sons-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Thousand Sons Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:2;column:8",
+        "bbox": [
+          533.6,
+          65.8,
+          592.6,
+          95.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-stegadon-scale-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stegadon Scale Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:1",
+        "bbox": [
+          73.0,
+          99.6,
+          132.0,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-lupercal-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Lupercal Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:2",
+        "bbox": [
+          138.8,
+          99.6,
+          197.8,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-incubi-darkness",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Incubi Darkness",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:3",
+        "bbox": [
+          204.6,
+          99.6,
+          263.6,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-death-guard-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Death Guard Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:4",
+        "bbox": [
+          270.4,
+          99.6,
+          329.4,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-deathworld-forest",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Deathworld Forest",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:5",
+        "bbox": [
+          336.2,
+          99.6,
+          395.2,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-castellan-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Castellan Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:6",
+        "bbox": [
+          402.0,
+          99.6,
+          461.0,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-death-korps-drab",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Death Korps Drab",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:7",
+        "bbox": [
+          467.8,
+          99.6,
+          526.8,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-waaagh-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Waaagh! Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:3;column:8",
+        "bbox": [
+          533.6,
+          99.6,
+          592.6,
+          129.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-orruk-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Orruk Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:1",
+        "bbox": [
+          73.0,
+          133.4,
+          132.0,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-caliban-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Caliban Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:2",
+        "bbox": [
+          138.8,
+          133.4,
+          197.8,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-nocturne-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nocturne Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:3",
+        "bbox": [
+          204.6,
+          133.4,
+          263.6,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-wraithbone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Wraithbone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:4",
+        "bbox": [
+          270.4,
+          133.4,
+          329.4,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-morghast-bone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Morghast Bone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:5",
+        "bbox": [
+          336.2,
+          133.4,
+          395.2,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-zandri-dust",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Zandri Dust",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:6",
+        "bbox": [
+          402.0,
+          133.4,
+          461.0,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-xv-88",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "XV-88",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:7",
+        "bbox": [
+          467.8,
+          133.4,
+          526.8,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-steel-legion-drab",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Steel Legion Drab",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:4;column:8",
+        "bbox": [
+          533.6,
+          133.4,
+          592.6,
+          163.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-mournfang-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mournfang Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:1",
+        "bbox": [
+          73.0,
+          167.2,
+          132.0,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-rhinox-hide",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Rhinox Hide",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:2",
+        "bbox": [
+          138.8,
+          167.2,
+          197.8,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-thondia-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Thondia Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:3",
+        "bbox": [
+          204.6,
+          167.2,
+          263.6,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-dryad-bark",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dryad Bark",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:4",
+        "bbox": [
+          270.4,
+          167.2,
+          329.4,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-ionrach-skin",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ionrach Skin",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:5",
+        "bbox": [
+          336.2,
+          167.2,
+          395.2,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-rakarth-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Rakarth Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:6",
+        "bbox": [
+          402.0,
+          167.2,
+          461.0,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-ratskin-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ratskin Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:7",
+        "bbox": [
+          467.8,
+          167.2,
+          526.8,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-bugman-s-glow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Bugman's Glow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:5;column:8",
+        "bbox": [
+          533.6,
+          167.2,
+          592.6,
+          197.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-catachan-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Catachan Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:1",
+        "bbox": [
+          73.0,
+          201.0,
+          132.0,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-the-fang",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "The Fang",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:2",
+        "bbox": [
+          138.8,
+          201.0,
+          197.8,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-corax-white",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Corax White",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:3",
+        "bbox": [
+          204.6,
+          201.0,
+          263.6,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-grey-seer",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Grey Seer",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:4",
+        "bbox": [
+          270.4,
+          201.0,
+          329.4,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-celestra-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Celestra Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:5",
+        "bbox": [
+          336.2,
+          201.0,
+          395.2,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-mechanicus-standard-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mechanicus Standard Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:6",
+        "bbox": [
+          402.0,
+          201.0,
+          461.0,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-corvus-black",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Corvus Black",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:7",
+        "bbox": [
+          467.8,
+          201.0,
+          526.8,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-abaddon-black",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Abaddon Black",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:6;column:8",
+        "bbox": [
+          533.6,
+          201.0,
+          592.6,
+          231.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-grey-knights-steel",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Grey Knights Steel",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:1",
+        "bbox": [
+          73.0,
+          234.8,
+          132.0,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-iron-hands-steel",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Iron Hands Steel",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:2",
+        "bbox": [
+          138.8,
+          234.8,
+          197.8,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-leadbelcher",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Leadbelcher",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:3",
+        "bbox": [
+          204.6,
+          234.8,
+          263.6,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-iron-warriors",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Iron Warriors",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:4",
+        "bbox": [
+          270.4,
+          234.8,
+          329.4,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-retributor-armour",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Retributor Armour",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:5",
+        "bbox": [
+          336.2,
+          234.8,
+          395.2,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-balthasar-gold",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Balthasar Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:6",
+        "bbox": [
+          402.0,
+          234.8,
+          461.0,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-screaming-bell",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Screaming Bell",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:7",
+        "bbox": [
+          467.8,
+          234.8,
+          526.8,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-warplock-bronze",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Warplock Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:7;column:8",
+        "bbox": [
+          533.6,
+          234.8,
+          592.6,
+          264.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:base-runelord-brass",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Runelord Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Base",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "base-row:8;column:1",
+        "bbox": [
+          73.0,
+          268.6,
+          132.0,
+          298.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-casandora-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Casandora Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:1",
+        "bbox": [
+          73.0,
+          310.0,
+          132.0,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-fuegan-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fuegan Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:2",
+        "bbox": [
+          138.8,
+          310.0,
+          197.8,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-berserker-bloodshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Berserker Bloodshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:3",
+        "bbox": [
+          204.6,
+          310.0,
+          263.6,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-carroburg-crimson",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Carroburg Crimson",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:4",
+        "bbox": [
+          270.4,
+          310.0,
+          329.4,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-targor-rageshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Targor Rageshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:5",
+        "bbox": [
+          336.2,
+          310.0,
+          395.2,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-druchii-violet",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Druchii Violet",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:6",
+        "bbox": [
+          402.0,
+          310.0,
+          461.0,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-tyran-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tyran Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:7",
+        "bbox": [
+          467.8,
+          310.0,
+          526.8,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-drakenhof-nightshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Drakenhof Nightshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:1;column:8",
+        "bbox": [
+          533.6,
+          310.0,
+          592.6,
+          340.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-athonian-camoshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Athonian Camoshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:1",
+        "bbox": [
+          73.0,
+          343.8,
+          132.0,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-biel-tan-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Biel-Tan Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:2",
+        "bbox": [
+          138.8,
+          343.8,
+          197.8,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-coelia-greenshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Coelia Greenshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:3",
+        "bbox": [
+          204.6,
+          343.8,
+          263.6,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-kroak-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kroak Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:4",
+        "bbox": [
+          270.4,
+          343.8,
+          329.4,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-poxwalker",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Poxwalker",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:5",
+        "bbox": [
+          336.2,
+          343.8,
+          395.2,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-mortarion-grime",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Mortarion Grime",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:6",
+        "bbox": [
+          402.0,
+          343.8,
+          461.0,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-seraphim-sepia",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Seraphim Sepia",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:7",
+        "bbox": [
+          467.8,
+          343.8,
+          526.8,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-reikland-fleshshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Reikland Fleshshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:2;column:8",
+        "bbox": [
+          533.6,
+          343.8,
+          592.6,
+          373.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-nuln-oil",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nuln Oil",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:3;column:1",
+        "bbox": [
+          73.0,
+          377.6,
+          132.0,
+          407.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-agrax-earthshade",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Agrax Earthshade",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:3;column:2",
+        "bbox": [
+          138.8,
+          377.6,
+          197.8,
+          407.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:shade-soulblight-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Soulblight Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Shade",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "shade-row:3;column:3",
+        "bbox": [
+          204.6,
+          377.6,
+          263.6,
+          407.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-dorn-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dorn Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:1",
+        "bbox": [
+          668.0,
+          32.0,
+          727.0,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-phalanx-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Phalanx Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:2",
+        "bbox": [
+          733.8,
+          32.0,
+          792.8,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-flash-gitz-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Flash Gitz Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:3",
+        "bbox": [
+          799.6,
+          32.0,
+          858.6,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-yriel-yellow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Yriel Yellow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:4",
+        "bbox": [
+          865.4,
+          32.0,
+          924.4,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-lugganath-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Lugganath Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:5",
+        "bbox": [
+          931.2,
+          32.0,
+          990.2,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-fire-dragon-bright",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fire Dragon Bright",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:6",
+        "bbox": [
+          997.0,
+          32.0,
+          1056.0,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-troll-slayer-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Troll Slayer Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:7",
+        "bbox": [
+          1062.8,
+          32.0,
+          1121.8,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-squig-orange",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Squig Orange",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:1;column:8",
+        "bbox": [
+          1128.6,
+          32.0,
+          1187.6,
+          62.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-wild-rider-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Wild Rider Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:1",
+        "bbox": [
+          668.0,
+          65.6,
+          727.0,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-evil-sunz-scarlet",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Evil Sunz Scarlet",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:2",
+        "bbox": [
+          733.8,
+          65.6,
+          792.8,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-wazdakka-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Wazdakka Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:3",
+        "bbox": [
+          799.6,
+          65.6,
+          858.6,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-word-bearers-red",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Word Bearers Red",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:4",
+        "bbox": [
+          865.4,
+          65.6,
+          924.4,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-fulgrim-pink",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fulgrim Pink",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:5",
+        "bbox": [
+          931.2,
+          65.6,
+          990.2,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-emperor-s-children",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Emperor's Children",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:6",
+        "bbox": [
+          997.0,
+          65.6,
+          1056.0,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-pink-horror",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Pink Horror",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:7",
+        "bbox": [
+          1062.8,
+          65.6,
+          1121.8,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-slaanesh-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Slaanesh Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:2;column:8",
+        "bbox": [
+          1128.6,
+          65.6,
+          1187.6,
+          95.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-warpfiend-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Warpfiend Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:1",
+        "bbox": [
+          668.0,
+          99.2,
+          727.0,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-dechala-lilac",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dechala Lilac",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:2",
+        "bbox": [
+          733.8,
+          99.2,
+          792.8,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-kakophoni-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kakophoni Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:3",
+        "bbox": [
+          799.6,
+          99.2,
+          858.6,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-genestealer-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Genestealer Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:4",
+        "bbox": [
+          865.4,
+          99.2,
+          924.4,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-xereus-purple",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Xereus Purple",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:5",
+        "bbox": [
+          931.2,
+          99.2,
+          990.2,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-blue-horror",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Blue Horror",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:6",
+        "bbox": [
+          997.0,
+          99.2,
+          1056.0,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-hoeth-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hoeth Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:7",
+        "bbox": [
+          1062.8,
+          99.2,
+          1121.8,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-lothern-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Lothern Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:3;column:8",
+        "bbox": [
+          1128.6,
+          99.2,
+          1187.6,
+          129.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-calgar-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Calgar Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:1",
+        "bbox": [
+          668.0,
+          132.8,
+          727.0,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-teclis-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Teclis Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:2",
+        "bbox": [
+          733.8,
+          132.8,
+          792.8,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-alaitoc-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Alaitoc Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:3",
+        "bbox": [
+          799.6,
+          132.8,
+          858.6,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-altdorf-guard-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Altdorf Guard Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:4",
+        "bbox": [
+          865.4,
+          132.8,
+          924.4,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-baharroth-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Baharroth Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:5",
+        "bbox": [
+          931.2,
+          132.8,
+          990.2,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-temple-guard-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Temple Guard Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:6",
+        "bbox": [
+          997.0,
+          132.8,
+          1056.0,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ahriman-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ahriman Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:7",
+        "bbox": [
+          1062.8,
+          132.8,
+          1121.8,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-sotek-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sotek Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:4;column:8",
+        "bbox": [
+          1128.6,
+          132.8,
+          1187.6,
+          162.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-gauss-blaster-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gauss Blaster Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:1",
+        "bbox": [
+          668.0,
+          166.4,
+          727.0,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-sybarite-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sybarite Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:2",
+        "bbox": [
+          733.8,
+          166.4,
+          792.8,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-kabalite-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kabalite Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:3",
+        "bbox": [
+          799.6,
+          166.4,
+          858.6,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-nurgling-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Nurgling Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:4",
+        "bbox": [
+          865.4,
+          166.4,
+          924.4,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-elysian-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Elysian Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:5",
+        "bbox": [
+          931.2,
+          166.4,
+          990.2,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ogryn-camo",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ogryn Camo",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:6",
+        "bbox": [
+          997.0,
+          166.4,
+          1056.0,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-straken-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Straken Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:7",
+        "bbox": [
+          1062.8,
+          166.4,
+          1121.8,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-loren-forest",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Loren Forest",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:5;column:8",
+        "bbox": [
+          1128.6,
+          166.4,
+          1187.6,
+          196.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-sons-of-horus-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sons of Horus Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:1",
+        "bbox": [
+          668.0,
+          200.0,
+          727.0,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-vulkan-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Vulkan Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:2",
+        "bbox": [
+          733.8,
+          200.0,
+          792.8,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-skarsnik-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skarsnik Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:3",
+        "bbox": [
+          799.6,
+          200.0,
+          858.6,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-moot-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Moot Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:4",
+        "bbox": [
+          865.4,
+          200.0,
+          924.4,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-warboss-green",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Warboss Green",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:5",
+        "bbox": [
+          931.2,
+          200.0,
+          990.2,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-warpstone-glow",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Warpstone Glow",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:6",
+        "bbox": [
+          997.0,
+          200.0,
+          1056.0,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-screaming-skull",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Screaming Skull",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:7",
+        "bbox": [
+          1062.8,
+          200.0,
+          1121.8,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ushabti-bone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ushabti Bone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:6;column:8",
+        "bbox": [
+          1128.6,
+          200.0,
+          1187.6,
+          230.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-krieg-khaki",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Krieg Khaki",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:1",
+        "bbox": [
+          668.0,
+          233.6,
+          727.0,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-karak-stone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Karak Stone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:2",
+        "bbox": [
+          733.8,
+          233.6,
+          792.8,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-baneblade-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Baneblade Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:3",
+        "bbox": [
+          799.6,
+          233.6,
+          858.6,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-gorthor-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gorthor Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:4",
+        "bbox": [
+          865.4,
+          233.6,
+          924.4,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-zamesi-desert",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Zamesi Desert",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:5",
+        "bbox": [
+          931.2,
+          233.6,
+          990.2,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-tallarn-sand",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tallarn Sand",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:6",
+        "bbox": [
+          997.0,
+          233.6,
+          1056.0,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-balor-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Balor Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:7",
+        "bbox": [
+          1062.8,
+          233.6,
+          1121.8,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-tau-light-ochre",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tau Light Ochre",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:7;column:8",
+        "bbox": [
+          1128.6,
+          233.6,
+          1187.6,
+          263.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-deathclaw-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Deathclaw Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:1",
+        "bbox": [
+          668.0,
+          267.2,
+          727.0,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-skrag-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skrag Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:2",
+        "bbox": [
+          733.8,
+          267.2,
+          792.8,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-tuskgor-fur",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Tuskgor Fur",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:3",
+        "bbox": [
+          799.6,
+          267.2,
+          858.6,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-doombull-brown",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Doombull Brown",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:4",
+        "bbox": [
+          865.4,
+          267.2,
+          924.4,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-pallid-wych-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Pallid Wych Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:5",
+        "bbox": [
+          931.2,
+          267.2,
+          990.2,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-deepkin-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Deepkin Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:6",
+        "bbox": [
+          997.0,
+          267.2,
+          1056.0,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-flayed-one-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Flayed One Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:7",
+        "bbox": [
+          1062.8,
+          267.2,
+          1121.8,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ungor-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ungor Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:8;column:8",
+        "bbox": [
+          1128.6,
+          267.2,
+          1187.6,
+          297.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-kislev-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Kislev Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:1",
+        "bbox": [
+          668.0,
+          300.8,
+          727.0,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-bestigor-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Bestigor Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:2",
+        "bbox": [
+          733.8,
+          300.8,
+          792.8,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-cadian-fleshtone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Cadian Fleshtone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:3",
+        "bbox": [
+          799.6,
+          300.8,
+          858.6,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-knight-questor-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Knight-Questor Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:4",
+        "bbox": [
+          865.4,
+          300.8,
+          924.4,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-bloodreaver-flesh",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Bloodreaver Flesh",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:5",
+        "bbox": [
+          931.2,
+          300.8,
+          990.2,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-fenrisian-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fenrisian Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:6",
+        "bbox": [
+          997.0,
+          300.8,
+          1056.0,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-russ-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Russ Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:7",
+        "bbox": [
+          1062.8,
+          300.8,
+          1121.8,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-white-scar",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "White Scar",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:9;column:8",
+        "bbox": [
+          1128.6,
+          300.8,
+          1187.6,
+          330.8
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ulthuan-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ulthuan Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:1",
+        "bbox": [
+          668.0,
+          334.4,
+          727.0,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-administratum-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Administratum Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:2",
+        "bbox": [
+          733.8,
+          334.4,
+          792.8,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-dawnstone",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dawnstone",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:3",
+        "bbox": [
+          799.6,
+          334.4,
+          858.6,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-stormvermin-fur",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stormvermin Fur",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:4",
+        "bbox": [
+          865.4,
+          334.4,
+          924.4,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-eshin-grey",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Eshin Grey",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:5",
+        "bbox": [
+          931.2,
+          334.4,
+          990.2,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-skavenblight-dinge",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skavenblight Dinge",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:6",
+        "bbox": [
+          997.0,
+          334.4,
+          1056.0,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-thunderhawk-blue",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Thunderhawk Blue",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:7",
+        "bbox": [
+          1062.8,
+          334.4,
+          1121.8,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-dark-reaper",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Dark Reaper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:10;column:8",
+        "bbox": [
+          1128.6,
+          334.4,
+          1187.6,
+          364.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-canoptek-alloy",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Canoptek Alloy",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:1",
+        "bbox": [
+          668.0,
+          368.0,
+          727.0,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-stormhost-silver",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stormhost Silver",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:2",
+        "bbox": [
+          733.8,
+          368.0,
+          792.8,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-runefang-steel",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Runefang Steel",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:3",
+        "bbox": [
+          799.6,
+          368.0,
+          858.6,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-ironbreaker",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ironbreaker",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:4",
+        "bbox": [
+          865.4,
+          368.0,
+          924.4,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-liberator-gold",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Liberator Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:5",
+        "bbox": [
+          931.2,
+          368.0,
+          990.2,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-auric-armour-gold",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Auric Armour Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:6",
+        "bbox": [
+          997.0,
+          368.0,
+          1056.0,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-gehenna-s-gold",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Gehenna's Gold",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:7",
+        "bbox": [
+          1062.8,
+          368.0,
+          1121.8,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-fulgurite-copper",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Fulgurite Copper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:11;column:8",
+        "bbox": [
+          1128.6,
+          368.0,
+          1187.6,
+          398.0
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-brass-scorpion",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Brass Scorpion",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:12;column:1",
+        "bbox": [
+          668.0,
+          401.6,
+          727.0,
+          431.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-sycorax-bronze",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Sycorax Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:12;column:2",
+        "bbox": [
+          733.8,
+          401.6,
+          792.8,
+          431.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-castellax-bronze",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Castellax Bronze",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:12;column:3",
+        "bbox": [
+          799.6,
+          401.6,
+          858.6,
+          431.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-hashut-copper",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Hashut Copper",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:12;column:4",
+        "bbox": [
+          865.4,
+          401.6,
+          924.4,
+          431.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:layer-skullcrusher-brass",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Skullcrusher Brass",
+      "productCode": null,
+      "kind": "paint",
+      "subtype": "Layer",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 23,
+        "locator": "layer-row:12;column:5",
+        "bbox": [
+          931.2,
+          401.6,
+          990.2,
+          431.6
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    }
+  ],
+  "excludedAuxiliaries": [
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-stormshield",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Stormshield",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:2;column:5",
+        "bbox": [
+          536.2,
+          71.1,
+          595.2,
+          101.1
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-ardcoat",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Ardcoat",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:3;column:1",
+        "bbox": [
+          273.0,
+          105.2,
+          332.0,
+          135.2
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-lahmian-medium",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Lahmian Medium",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:4;column:5",
+        "bbox": [
+          536.2,
+          139.3,
+          595.2,
+          169.3
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    },
+    {
+      "id": "paint:games-workshop:citadel-colour:technical-contrast-medium",
+      "companyId": "games-workshop",
+      "rangeId": "citadel-colour",
+      "name": "Contrast Medium",
+      "productCode": null,
+      "kind": "auxiliary",
+      "subtype": "Auxiliary",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 22,
+        "locator": "technical-row:5;column:1",
+        "bbox": [
+          273.0,
+          173.4,
+          332.0,
+          203.4
+        ],
+        "id": "gw-citadel-gift-guide-2025"
+      }
+    }
+  ]
+}

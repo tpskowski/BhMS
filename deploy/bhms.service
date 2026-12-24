@@ -1,0 +1,27 @@
+[Unit]
+Description=BhMS miniature tracker
+After=network.target
+
+[Service]
+Type=simple
+User=bhms
+Group=bhms
+WorkingDirectory=/opt/bhms
+Environment=HOST=127.0.0.1 PORT=3003 DATA_DIR=/var/lib/bhms BACKUP_DIR=/var/backups/bhms TRUSTED_PROXY_IP=127.0.0.1
+EnvironmentFile=/etc/bhms.env
+ExecStart=/opt/bhms/bhms
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=60
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+StateDirectory=bhms
+ReadWritePaths=/var/backups/bhms
+MemoryMax=1G
+TasksMax=96
+
+[Install]
+WantedBy=multi-user.target

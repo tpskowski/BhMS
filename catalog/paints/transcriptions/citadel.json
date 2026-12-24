@@ -1,0 +1,78 @@
+{
+  "sourceId": "gw-citadel-gift-guide-2025",
+  "sourceSha256": "e625d1c0b9fac1dd29ada5b50e06e478d17fc7b924ffe7e4f2d658d4125682a9",
+  "method": "Manual transcription of rendered PDF pages 22-23 to avoid overlaid duplicate glyphs. Trademark symbols are omitted; subtype distinguishes same-named products. Bounding boxes are chart-cell regions in PDF points, not glyph boxes.",
+  "panels": [
+    {
+      "page": 22, "subtype": "Technical", "x": 273, "y": 37, "dx": 65.8, "dy": 34.1,
+      "rows": [
+        "Armageddon Dust|Agrellan Earth|Agrellan Badland|Martian Ironearth|Martian Ironcrust",
+        "Stirland Mud|Astrogranite|Mordant Earth|Valhallan Blizzard|Stormshield",
+        "Ardcoat|Nurgle's Rot|Spiritstone Red|Soulstone Blue|Waystone Green",
+        "Tesseract Glow|Nihilakh Oxide|Typhus Corrosion|Blood for the Blood God|Lahmian Medium",
+        "Contrast Medium"
+      ]
+    },
+    {
+      "page": 22, "subtype": "Dry", "x": 273, "y": 229, "dx": 65.8, "dy": 34.1,
+      "rows": [
+        "Praxeti White|Wrack White|Hexos Palesun|Ryza Rust|Astorath Red",
+        "Lucius Lilac|Skink Blue|Etherium Blue|Hoeth Blue|Imrik Blue",
+        "Underhive Ash|Nurgling Green|Niblet Green|Tyrant Skull|Terminatus Stone",
+        "Golgfag Brown|Sylvaneth Bark|Eldar Flesh|Stormfang|Longbeard Grey",
+        "Dawnstone|Necron Compound|Sigmarite|Golden Griffon"
+      ]
+    },
+    {
+      "page": 22, "subtype": "Contrast", "x": 671, "y": 160, "dx": 65.8, "dy": 33.7,
+      "rows": [
+        "Bad Moon Yellow|Imperial Fist|Ironjawz Yellow|Iyanden Yellow|Nazdreg Yellow|Magmadroth Flame|Gryph-Hound Orange|Baal Red",
+        "Blood Angels Red|Flesh Tearers Red|Doomfire Magenta|Volupus Pink|Sigvald Burgundy|Magos Purple|Luxion Purple|Leviathan Purple",
+        "Shyish Purple|Pylar Glacier|Frostheart|Talassar Blue|Asurmen Blue|Celestium Blue|Ultramarines Blue|Leviadon Blue",
+        "Stormfiend|Aethermatic Blue|Kroxigor Scales|Akhelian Green|Terradon Turquoise|Aeldari Emerald|Ork Flesh|Warp Lightning",
+        "Karandras Green|Striking Scorpion Green|Mantis Warriors Green|Plaguebearer Flesh|Gutrippa Flesh|Militarum Green|Creed Camo|Dark Angels Green",
+        "Hexwraith Flame|Briar Queen Chill|Nighthaunt Gloom|Gryph-Charger Grey|Space Wolves Grey|Skeleton Horde|Aggaros Dunes|Garaghak's Sewer",
+        "Snakebite Leather|Gore-Grunta Fur|Ratling Grime|Wyldwood|Cygor Brown|Guilliman Flesh|Fyreslayer Flesh|Darkoath Flesh",
+        "Dreadful Visage|Apothecary White|Basilicanum Grey|Black Templar|Black Legion"
+      ]
+    },
+    {
+      "page": 23, "subtype": "Base", "x": 73, "y": 32, "dx": 65.8, "dy": 33.8,
+      "rows": [
+        "Averland Sunset|Hobgrot Hide|Jokaero Orange|Mephiston Red|Khorne Red|Gal Vorbak Red|Barak-Nar Burgundy|Screamer Pink",
+        "Daemonette Hide|Phoenician Purple|Naggaroth Night|Caledor Sky|Macragge Blue|Kantor Blue|Night Lords Blue|Thousand Sons Blue",
+        "Stegadon Scale Green|Lupercal Green|Incubi Darkness|Death Guard Green|Deathworld Forest|Castellan Green|Death Korps Drab|Waaagh! Flesh",
+        "Orruk Flesh|Caliban Green|Nocturne Green|Wraithbone|Morghast Bone|Zandri Dust|XV-88|Steel Legion Drab",
+        "Mournfang Brown|Rhinox Hide|Thondia Brown|Dryad Bark|Ionrach Skin|Rakarth Flesh|Ratskin Flesh|Bugman's Glow",
+        "Catachan Flesh|The Fang|Corax White|Grey Seer|Celestra Grey|Mechanicus Standard Grey|Corvus Black|Abaddon Black",
+        "Grey Knights Steel|Iron Hands Steel|Leadbelcher|Iron Warriors|Retributor Armour|Balthasar Gold|Screaming Bell|Warplock Bronze",
+        "Runelord Brass"
+      ]
+    },
+    {
+      "page": 23, "subtype": "Shade", "x": 73, "y": 310, "dx": 65.8, "dy": 33.8,
+      "rows": [
+        "Casandora Yellow|Fuegan Orange|Berserker Bloodshade|Carroburg Crimson|Targor Rageshade|Druchii Violet|Tyran Blue|Drakenhof Nightshade",
+        "Athonian Camoshade|Biel-Tan Green|Coelia Greenshade|Kroak Green|Poxwalker|Mortarion Grime|Seraphim Sepia|Reikland Fleshshade",
+        "Nuln Oil|Agrax Earthshade|Soulblight Grey"
+      ]
+    },
+    {
+      "page": 23, "subtype": "Layer", "x": 668, "y": 32, "dx": 65.8, "dy": 33.6,
+      "rows": [
+        "Dorn Yellow|Phalanx Yellow|Flash Gitz Yellow|Yriel Yellow|Lugganath Orange|Fire Dragon Bright|Troll Slayer Orange|Squig Orange",
+        "Wild Rider Red|Evil Sunz Scarlet|Wazdakka Red|Word Bearers Red|Fulgrim Pink|Emperor's Children|Pink Horror|Slaanesh Grey",
+        "Warpfiend Grey|Dechala Lilac|Kakophoni Purple|Genestealer Purple|Xereus Purple|Blue Horror|Hoeth Blue|Lothern Blue",
+        "Calgar Blue|Teclis Blue|Alaitoc Blue|Altdorf Guard Blue|Baharroth Blue|Temple Guard Blue|Ahriman Blue|Sotek Green",
+        "Gauss Blaster Green|Sybarite Green|Kabalite Green|Nurgling Green|Elysian Green|Ogryn Camo|Straken Green|Loren Forest",
+        "Sons of Horus Green|Vulkan Green|Skarsnik Green|Moot Green|Warboss Green|Warpstone Glow|Screaming Skull|Ushabti Bone",
+        "Krieg Khaki|Karak Stone|Baneblade Brown|Gorthor Brown|Zamesi Desert|Tallarn Sand|Balor Brown|Tau Light Ochre",
+        "Deathclaw Brown|Skrag Brown|Tuskgor Fur|Doombull Brown|Pallid Wych Flesh|Deepkin Flesh|Flayed One Flesh|Ungor Flesh",
+        "Kislev Flesh|Bestigor Flesh|Cadian Fleshtone|Knight-Questor Flesh|Bloodreaver Flesh|Fenrisian Grey|Russ Grey|White Scar",
+        "Ulthuan Grey|Administratum Grey|Dawnstone|Stormvermin Fur|Eshin Grey|Skavenblight Dinge|Thunderhawk Blue|Dark Reaper",
+        "Canoptek Alloy|Stormhost Silver|Runefang Steel|Ironbreaker|Liberator Gold|Auric Armour Gold|Gehenna's Gold|Fulgurite Copper",
+        "Brass Scorpion|Sycorax Bronze|Castellax Bronze|Hashut Copper|Skullcrusher Brass"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Verified BhMS backup
+Requires=docker.service
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-/etc/bhms-backup.env
+ExecStart=/usr/bin/bash /opt/bhms/deploy/backup.sh
+TimeoutStartSec=1h
+UMask=0077
+PrivateTmp=true
+NoNewPrivileges=true

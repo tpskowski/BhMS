@@ -1,0 +1,4701 @@
+{
+  "schemaVersion": 1,
+  "status": "staging-only",
+  "sourceId": "vallejo-model-color-cc329-r00",
+  "sourceSha256": "5e226eb3b27c02fdc5e09dabe24da0d6e04e53cf66fe4de29c386351e4269abb",
+  "paints": [
+    {
+      "id": "paint:vallejo:model-color:70.951",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "White",
+      "productCode": "70.951",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:1",
+        "bbox": [
+          1672.44,
+          59.84,
+          1711.54,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.919",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cold White",
+      "productCode": "70.919",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:2",
+        "bbox": [
+          1711.84,
+          59.84,
+          1750.94,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.820",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Off-White",
+      "productCode": "70.820",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:3",
+        "bbox": [
+          1751.24,
+          59.84,
+          1790.34,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.918",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Ivory",
+      "productCode": "70.918",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:4",
+        "bbox": [
+          1790.65,
+          59.84,
+          1829.75,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.928",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Flesh",
+      "productCode": "70.928",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:5",
+        "bbox": [
+          1830.05,
+          59.84,
+          1869.15,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.815",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Basic Skin Tone",
+      "productCode": "70.815",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:6",
+        "bbox": [
+          1869.45,
+          59.84,
+          1908.55,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.835",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Salmon Rose",
+      "productCode": "70.835",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:7",
+        "bbox": [
+          1908.85,
+          59.84,
+          1947.95,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.805",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "German Orange",
+      "productCode": "70.805",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:8",
+        "bbox": [
+          1948.25,
+          59.84,
+          1987.35,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.944",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Old Rose",
+      "productCode": "70.944",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:9",
+        "bbox": [
+          1987.65,
+          59.84,
+          2026.75,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.803",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Brown Rose",
+      "productCode": "70.803",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:10",
+        "bbox": [
+          2027.06,
+          59.84,
+          2066.16,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.745",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Rose",
+      "productCode": "70.745",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:11",
+        "bbox": [
+          1672.44,
+          105.77,
+          1711.54,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.845",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Sunny Skin Tone",
+      "productCode": "70.845",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:12",
+        "bbox": [
+          1711.84,
+          105.77,
+          1750.94,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.804",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Beige Red",
+      "productCode": "70.804",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:13",
+        "bbox": [
+          1751.24,
+          105.77,
+          1790.34,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.843",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cork Brown",
+      "productCode": "70.843",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:14",
+        "bbox": [
+          1790.65,
+          105.77,
+          1829.75,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.876",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Brown Sand",
+      "productCode": "70.876",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:15",
+        "bbox": [
+          1830.05,
+          105.77,
+          1869.15,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.746",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Chestnut Brown",
+      "productCode": "70.746",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:16",
+        "bbox": [
+          1869.45,
+          105.77,
+          1908.55,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.955",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Flesh",
+      "productCode": "70.955",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:17",
+        "bbox": [
+          1908.85,
+          105.77,
+          1947.95,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.927",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Flesh",
+      "productCode": "70.927",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:18",
+        "bbox": [
+          1948.25,
+          105.77,
+          1987.35,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.860",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Med. Flesh Tone",
+      "productCode": "70.860",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:19",
+        "bbox": [
+          1987.65,
+          105.77,
+          2026.75,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.929",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Brown",
+      "productCode": "70.929",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:20",
+        "bbox": [
+          2027.06,
+          105.77,
+          2066.16,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.766",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cream White",
+      "productCode": "70.766",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:21",
+        "bbox": [
+          1672.44,
+          151.7,
+          1711.54,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.837",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pale Sand",
+      "productCode": "70.837",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:22",
+        "bbox": [
+          1711.84,
+          151.7,
+          1750.94,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.858",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Ice Yellow",
+      "productCode": "70.858",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:23",
+        "bbox": [
+          1751.24,
+          151.7,
+          1790.34,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.949",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Yellow",
+      "productCode": "70.949",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:24",
+        "bbox": [
+          1790.65,
+          151.7,
+          1829.75,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.952",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Lemon Yellow",
+      "productCode": "70.952",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:25",
+        "bbox": [
+          1830.05,
+          151.7,
+          1869.15,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.915",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Deep Yellow",
+      "productCode": "70.915",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:26",
+        "bbox": [
+          1869.45,
+          151.7,
+          1908.55,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.953",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Yellow",
+      "productCode": "70.953",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:27",
+        "bbox": [
+          1908.85,
+          151.7,
+          1947.95,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.948",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Golden Yellow",
+      "productCode": "70.948",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:28",
+        "bbox": [
+          1948.25,
+          151.7,
+          1987.35,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.911",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Orange",
+      "productCode": "70.911",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:29",
+        "bbox": [
+          1987.65,
+          151.7,
+          2026.75,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.851",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Bright Orange",
+      "productCode": "70.851",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:30",
+        "bbox": [
+          2027.06,
+          151.7,
+          2066.16,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.956",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Clear Orange",
+      "productCode": "70.956",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:31",
+        "bbox": [
+          1672.44,
+          197.63,
+          1711.54,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.909",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Vermilion",
+      "productCode": "70.909",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:32",
+        "bbox": [
+          1711.84,
+          197.63,
+          1750.94,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.908",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Carmine Red",
+      "productCode": "70.908",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:33",
+        "bbox": [
+          1751.24,
+          197.63,
+          1790.34,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.926",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Red",
+      "productCode": "70.926",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:34",
+        "bbox": [
+          1790.65,
+          197.63,
+          1829.75,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.747",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Faded Red",
+      "productCode": "70.747",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:35",
+        "bbox": [
+          1830.05,
+          197.63,
+          1869.15,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.829",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Amaranth Red",
+      "productCode": "70.829",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:36",
+        "bbox": [
+          1869.45,
+          197.63,
+          1908.55,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.817",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Scarlet",
+      "productCode": "70.817",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:37",
+        "bbox": [
+          1908.85,
+          197.63,
+          1947.95,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.947",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Vermilion",
+      "productCode": "70.947",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:38",
+        "bbox": [
+          1948.25,
+          197.63,
+          1987.35,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.957",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Red",
+      "productCode": "70.957",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:39",
+        "bbox": [
+          1987.65,
+          197.63,
+          2026.75,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.946",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Red",
+      "productCode": "70.946",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:40",
+        "bbox": [
+          2027.06,
+          197.63,
+          2066.16,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.859",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Black Red",
+      "productCode": "70.859",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:41",
+        "bbox": [
+          1672.44,
+          243.56,
+          1711.54,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.748",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Pink",
+      "productCode": "70.748",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:42",
+        "bbox": [
+          1711.84,
+          243.56,
+          1750.94,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.958",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pink",
+      "productCode": "70.958",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:43",
+        "bbox": [
+          1751.24,
+          243.56,
+          1790.34,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.945",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Magenta",
+      "productCode": "70.945",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:44",
+        "bbox": [
+          1790.65,
+          243.56,
+          1829.75,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.802",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Sunset Red",
+      "productCode": "70.802",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:45",
+        "bbox": [
+          1830.05,
+          243.56,
+          1869.15,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.812",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Violet Red",
+      "productCode": "70.812",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:46",
+        "bbox": [
+          1869.45,
+          243.56,
+          1908.55,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.959",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Purple",
+      "productCode": "70.959",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:47",
+        "bbox": [
+          1908.85,
+          243.56,
+          1947.95,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.810",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Royal Purple",
+      "productCode": "70.810",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:48",
+        "bbox": [
+          1948.25,
+          243.56,
+          1987.35,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.749",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Purple",
+      "productCode": "70.749",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:49",
+        "bbox": [
+          1987.65,
+          243.56,
+          2026.75,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.750",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Violet",
+      "productCode": "70.750",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:50",
+        "bbox": [
+          2027.06,
+          243.56,
+          2066.16,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.811",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Blue Violet",
+      "productCode": "70.811",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:51",
+        "bbox": [
+          1672.44,
+          289.49,
+          1711.54,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.807",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Oxford Blue",
+      "productCode": "70.807",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:52",
+        "bbox": [
+          1711.84,
+          289.49,
+          1750.94,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.960",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Violet",
+      "productCode": "70.960",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:53",
+        "bbox": [
+          1751.24,
+          289.49,
+          1790.34,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.751",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Black Violet",
+      "productCode": "70.751",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:54",
+        "bbox": [
+          1790.65,
+          289.49,
+          1829.75,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.902",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Azure",
+      "productCode": "70.902",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:55",
+        "bbox": [
+          1830.05,
+          289.49,
+          1869.15,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.965",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Prussian Blue",
+      "productCode": "70.965",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:56",
+        "bbox": [
+          1869.45,
+          289.49,
+          1908.55,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.899",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Prussian Blue",
+      "productCode": "70.899",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:57",
+        "bbox": [
+          1908.85,
+          289.49,
+          1947.95,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.901",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pastel Blue",
+      "productCode": "70.901",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:58",
+        "bbox": [
+          1948.25,
+          289.49,
+          1987.35,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.962",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Blue",
+      "productCode": "70.962",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:59",
+        "bbox": [
+          1987.65,
+          289.49,
+          2026.75,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.809",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Royal Blue",
+      "productCode": "70.809",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:60",
+        "bbox": [
+          2027.06,
+          289.49,
+          2066.16,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.930",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Blue",
+      "productCode": "70.930",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:61",
+        "bbox": [
+          1672.44,
+          335.42,
+          1711.54,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.925",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Blue",
+      "productCode": "70.925",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:62",
+        "bbox": [
+          1711.84,
+          335.42,
+          1750.94,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.752",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Infantry Blue",
+      "productCode": "70.752",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:63",
+        "bbox": [
+          1751.24,
+          335.42,
+          1790.34,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.961",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Sky Blue",
+      "productCode": "70.961",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:64",
+        "bbox": [
+          1790.65,
+          335.42,
+          1829.75,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.844",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Deep Sky Blue",
+      "productCode": "70.844",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:65",
+        "bbox": [
+          1830.05,
+          335.42,
+          1869.15,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.841",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Andrea Blue",
+      "productCode": "70.841",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:66",
+        "bbox": [
+          1869.45,
+          335.42,
+          1908.55,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.963",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Blue",
+      "productCode": "70.963",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:67",
+        "bbox": [
+          1908.85,
+          335.42,
+          1947.95,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.753",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Blue Green",
+      "productCode": "70.753",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:68",
+        "bbox": [
+          1948.25,
+          335.42,
+          1987.35,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.808",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Blue Green",
+      "productCode": "70.808",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:69",
+        "bbox": [
+          1987.65,
+          335.42,
+          2026.75,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.840",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Turquoise",
+      "productCode": "70.840",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:70",
+        "bbox": [
+          2027.06,
+          335.42,
+          2066.16,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.966",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Turquoise",
+      "productCode": "70.966",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:71",
+        "bbox": [
+          1672.44,
+          381.35,
+          1711.54,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.898",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Sea Blue",
+      "productCode": "70.898",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:72",
+        "bbox": [
+          1711.84,
+          381.35,
+          1750.94,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.754",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Continental Blue",
+      "productCode": "70.754",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:73",
+        "bbox": [
+          1751.24,
+          381.35,
+          1790.34,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.755",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Emerald",
+      "productCode": "70.755",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:74",
+        "bbox": [
+          1790.65,
+          381.35,
+          1829.75,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.838",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Emerald",
+      "productCode": "70.838",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:75",
+        "bbox": [
+          1830.05,
+          381.35,
+          1869.15,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.974",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Green Sky",
+      "productCode": "70.974",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:76",
+        "bbox": [
+          1869.45,
+          381.35,
+          1908.55,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.756",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Splinter Green",
+      "productCode": "70.756",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:77",
+        "bbox": [
+          1908.85,
+          381.35,
+          1947.95,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.969",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Park Green Flat",
+      "productCode": "70.969",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:78",
+        "bbox": [
+          1948.25,
+          381.35,
+          1987.35,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.970",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Deep Green",
+      "productCode": "70.970",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:79",
+        "bbox": [
+          1987.65,
+          381.35,
+          2026.75,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.980",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Black Green",
+      "productCode": "70.980",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:80",
+        "bbox": [
+          2027.06,
+          381.35,
+          2066.16,
+          394.35
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.757",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pacific Green",
+      "productCode": "70.757",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:81",
+        "bbox": [
+          1672.44,
+          427.28,
+          1711.54,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.895",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gunship Green",
+      "productCode": "70.895",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:82",
+        "bbox": [
+          1711.84,
+          427.28,
+          1750.94,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.920",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "German Uniform",
+      "productCode": "70.920",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:83",
+        "bbox": [
+          1751.24,
+          427.28,
+          1790.34,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.897",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Bronze Green",
+      "productCode": "70.897",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:84",
+        "bbox": [
+          1790.65,
+          427.28,
+          1829.75,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.758",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Bright Green",
+      "productCode": "70.758",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:85",
+        "bbox": [
+          1830.05,
+          427.28,
+          1869.15,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.891",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Intermediate Green",
+      "productCode": "70.891",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:86",
+        "bbox": [
+          1869.45,
+          427.28,
+          1908.55,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.833",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Fern Green",
+      "productCode": "70.833",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:87",
+        "bbox": [
+          1908.85,
+          427.28,
+          1947.95,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.968",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Green",
+      "productCode": "70.968",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:88",
+        "bbox": [
+          1948.25,
+          427.28,
+          1987.35,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.979",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cam. Dark Green",
+      "productCode": "70.979",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:89",
+        "bbox": [
+          1987.65,
+          427.28,
+          2026.75,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.954",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Yellow Green",
+      "productCode": "70.954",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:90",
+        "bbox": [
+          2027.06,
+          427.28,
+          2066.16,
+          440.28
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.827",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Lime Green",
+      "productCode": "70.827",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:91",
+        "bbox": [
+          1672.44,
+          473.21,
+          1711.54,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.967",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Olive Green",
+      "productCode": "70.967",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:92",
+        "bbox": [
+          1711.84,
+          473.21,
+          1750.94,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.922",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Uniform Green",
+      "productCode": "70.922",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:93",
+        "bbox": [
+          1751.24,
+          473.21,
+          1790.34,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.850",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Olive",
+      "productCode": "70.850",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:94",
+        "bbox": [
+          1790.65,
+          473.21,
+          1829.75,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.823",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Luftwaffe Green",
+      "productCode": "70.823",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:95",
+        "bbox": [
+          1830.05,
+          473.21,
+          1869.15,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.975",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Military Green",
+      "productCode": "70.975",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:96",
+        "bbox": [
+          1869.45,
+          473.21,
+          1908.55,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.885",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pastel Green",
+      "productCode": "70.885",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:97",
+        "bbox": [
+          1908.85,
+          473.21,
+          1947.95,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.886",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Green Grey",
+      "productCode": "70.886",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:98",
+        "bbox": [
+          1948.25,
+          473.21,
+          1987.35,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.830",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Ger. Fieldgrey WWII",
+      "productCode": "70.830",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:99",
+        "bbox": [
+          1987.65,
+          473.21,
+          2026.75,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.759",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "German Tank Crew",
+      "productCode": "70.759",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:100",
+        "bbox": [
+          2027.06,
+          473.21,
+          2066.16,
+          486.21
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.892",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Yellow Olive",
+      "productCode": "70.892",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:101",
+        "bbox": [
+          1672.44,
+          519.14,
+          1711.54,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.896",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Extra Dark Green",
+      "productCode": "70.896",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:102",
+        "bbox": [
+          1711.84,
+          519.14,
+          1750.94,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.760",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Mud",
+      "productCode": "70.760",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:103",
+        "bbox": [
+          1751.24,
+          519.14,
+          1790.34,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.924",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Russian Unif. WWII",
+      "productCode": "70.924",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:104",
+        "bbox": [
+          1790.65,
+          519.14,
+          1829.75,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.893",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "US Dark Green",
+      "productCode": "70.893",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:105",
+        "bbox": [
+          1830.05,
+          519.14,
+          1869.15,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.890",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Refractive Green",
+      "productCode": "70.890",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:106",
+        "bbox": [
+          1869.45,
+          519.14,
+          1908.55,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.888",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Olive Grey",
+      "productCode": "70.888",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:107",
+        "bbox": [
+          1908.85,
+          519.14,
+          1947.95,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.894",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cam. Olive Green",
+      "productCode": "70.894",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:108",
+        "bbox": [
+          1948.25,
+          519.14,
+          1987.35,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.741",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cam. Black Green",
+      "productCode": "70.741",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:109",
+        "bbox": [
+          1987.65,
+          519.14,
+          2026.75,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.986",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Deck Tan",
+      "productCode": "70.986",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:110",
+        "bbox": [
+          2027.06,
+          519.14,
+          2066.16,
+          532.14
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.884",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Stone Grey",
+      "productCode": "70.884",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:111",
+        "bbox": [
+          1672.44,
+          565.07,
+          1711.54,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.987",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Grey",
+      "productCode": "70.987",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:112",
+        "bbox": [
+          1711.84,
+          565.07,
+          1750.94,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.821",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Germ. Beige WWII",
+      "productCode": "70.821",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:113",
+        "bbox": [
+          1751.24,
+          565.07,
+          1790.34,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.988",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Khaki",
+      "productCode": "70.988",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:114",
+        "bbox": [
+          1790.65,
+          565.07,
+          1829.75,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.762",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Grey Brown",
+      "productCode": "70.762",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:115",
+        "bbox": [
+          1830.05,
+          565.07,
+          1869.15,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.763",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Canvas",
+      "productCode": "70.763",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:116",
+        "bbox": [
+          1869.45,
+          565.07,
+          1908.55,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.740",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cam. Middle Brown",
+      "productCode": "70.740",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:117",
+        "bbox": [
+          1908.85,
+          565.07,
+          1947.95,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.941",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Burnt Umber",
+      "productCode": "70.941",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:118",
+        "bbox": [
+          1948.25,
+          565.07,
+          1987.35,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.806",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "German Yellow",
+      "productCode": "70.806",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:119",
+        "bbox": [
+          1987.65,
+          565.07,
+          2026.75,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.978",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Yellow",
+      "productCode": "70.978",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:120",
+        "bbox": [
+          2027.06,
+          565.07,
+          2066.16,
+          578.07
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.881",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Green Yellow",
+      "productCode": "70.881",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:121",
+        "bbox": [
+          419.53,
+          59.84,
+          458.63,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.887",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "US Olive Drab",
+      "productCode": "70.887",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:122",
+        "bbox": [
+          458.93,
+          59.84,
+          498.03,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.976",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Buff",
+      "productCode": "70.976",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:123",
+        "bbox": [
+          498.33,
+          59.84,
+          537.43,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.882",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Middle Stone",
+      "productCode": "70.882",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:124",
+        "bbox": [
+          537.73,
+          59.84,
+          576.83,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.764",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Military Yellow",
+      "productCode": "70.764",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:125",
+        "bbox": [
+          577.13,
+          59.84,
+          616.23,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.923",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Japan. Unif. WWII",
+      "productCode": "70.923",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:126",
+        "bbox": [
+          616.54,
+          59.84,
+          655.64,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.879",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Green Brown",
+      "productCode": "70.879",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:127",
+        "bbox": [
+          655.94,
+          59.84,
+          695.04,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.921",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "English Uniform",
+      "productCode": "70.921",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:128",
+        "bbox": [
+          695.34,
+          59.84,
+          734.44,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.826",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Brown",
+      "productCode": "70.826",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:129",
+        "bbox": [
+          734.74,
+          59.84,
+          773.84,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.889",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Olive Brown",
+      "productCode": "70.889",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:130",
+        "bbox": [
+          774.14,
+          59.84,
+          813.24,
+          72.84
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.917",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Beige",
+      "productCode": "70.917",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:131",
+        "bbox": [
+          419.53,
+          105.77,
+          458.63,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.914",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Green Ochre",
+      "productCode": "70.914",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:132",
+        "bbox": [
+          458.93,
+          105.77,
+          498.03,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.824",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Orange Ochre",
+      "productCode": "70.824",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:133",
+        "bbox": [
+          498.33,
+          105.77,
+          537.43,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.880",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Khaki Grey",
+      "productCode": "70.880",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:134",
+        "bbox": [
+          537.73,
+          105.77,
+          576.83,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.872",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Chocolate Brown",
+      "productCode": "70.872",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:135",
+        "bbox": [
+          577.13,
+          105.77,
+          616.23,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.847",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Sand",
+      "productCode": "70.847",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:136",
+        "bbox": [
+          616.54,
+          105.77,
+          655.64,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.819",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Iraqi Sand",
+      "productCode": "70.819",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:137",
+        "bbox": [
+          655.94,
+          105.77,
+          695.04,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.767",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Desert Brown",
+      "productCode": "70.767",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:138",
+        "bbox": [
+          695.34,
+          105.77,
+          734.44,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.761",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Old Wood",
+      "productCode": "70.761",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:139",
+        "bbox": [
+          734.74,
+          105.77,
+          773.84,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.765",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Desert Tan",
+      "productCode": "70.765",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:140",
+        "bbox": [
+          774.14,
+          105.77,
+          813.24,
+          118.77
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.874",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Tan Earth",
+      "productCode": "70.874",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:141",
+        "bbox": [
+          419.53,
+          151.7,
+          458.63,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.873",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "US Field Drab",
+      "productCode": "70.873",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:142",
+        "bbox": [
+          458.93,
+          151.7,
+          498.03,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.768",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "BC Dark Brown",
+      "productCode": "70.768",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:143",
+        "bbox": [
+          498.33,
+          151.7,
+          537.43,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.871",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Leather Brown",
+      "productCode": "70.871",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:144",
+        "bbox": [
+          537.73,
+          151.7,
+          576.83,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.822",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cam. Black Brown",
+      "productCode": "70.822",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:145",
+        "bbox": [
+          577.13,
+          151.7,
+          616.23,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.916",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Sand Yellow",
+      "productCode": "70.916",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:146",
+        "bbox": [
+          616.54,
+          151.7,
+          655.64,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.977",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Desert Yellow",
+      "productCode": "70.977",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:147",
+        "bbox": [
+          655.94,
+          151.7,
+          695.04,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.769",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Mustard Brown",
+      "productCode": "70.769",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:148",
+        "bbox": [
+          695.34,
+          151.7,
+          734.44,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.770",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "New Wood",
+      "productCode": "70.770",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:149",
+        "bbox": [
+          734.74,
+          151.7,
+          773.84,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.875",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Beige Brown",
+      "productCode": "70.875",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:150",
+        "bbox": [
+          774.14,
+          151.7,
+          813.24,
+          164.7
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.983",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Earth",
+      "productCode": "70.983",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:151",
+        "bbox": [
+          419.53,
+          197.63,
+          458.63,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.825",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pale Brown",
+      "productCode": "70.825",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:152",
+        "bbox": [
+          458.93,
+          197.63,
+          498.03,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.940",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Saddle Brown",
+      "productCode": "70.940",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:153",
+        "bbox": [
+          498.33,
+          197.63,
+          537.43,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.846",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Mahogany Brown",
+      "productCode": "70.846",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:154",
+        "bbox": [
+          537.73,
+          197.63,
+          576.83,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.984",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Flat Brown",
+      "productCode": "70.984",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:155",
+        "bbox": [
+          577.13,
+          197.63,
+          616.23,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.771",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Rust",
+      "productCode": "70.771",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:156",
+        "bbox": [
+          616.54,
+          197.63,
+          655.64,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.913",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Yellow Ochre",
+      "productCode": "70.913",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:157",
+        "bbox": [
+          655.94,
+          197.63,
+          695.04,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.877",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gold Brown",
+      "productCode": "70.877",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:158",
+        "bbox": [
+          695.34,
+          197.63,
+          734.44,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.856",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Ochre Brown",
+      "productCode": "70.856",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:159",
+        "bbox": [
+          734.74,
+          197.63,
+          773.84,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.981",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Orange Brown",
+      "productCode": "70.981",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:160",
+        "bbox": [
+          774.14,
+          197.63,
+          813.24,
+          210.63
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.818",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Red Leather",
+      "productCode": "70.818",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:161",
+        "bbox": [
+          419.53,
+          243.56,
+          458.63,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.982",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Cavalry Brown",
+      "productCode": "70.982",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:162",
+        "bbox": [
+          458.93,
+          243.56,
+          498.03,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.814",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Burnt Red",
+      "productCode": "70.814",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:163",
+        "bbox": [
+          498.33,
+          243.56,
+          537.43,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.985",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Hull Red",
+      "productCode": "70.985",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:164",
+        "bbox": [
+          537.73,
+          243.56,
+          576.83,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.993",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "White Grey",
+      "productCode": "70.993",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:165",
+        "bbox": [
+          577.13,
+          243.56,
+          616.23,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.883",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Silver Grey",
+      "productCode": "70.883",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:166",
+        "bbox": [
+          616.54,
+          243.56,
+          655.64,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.971",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Green Grey",
+      "productCode": "70.971",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:167",
+        "bbox": [
+          655.94,
+          243.56,
+          695.04,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.907",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pale Grey Blue",
+      "productCode": "70.907",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:168",
+        "bbox": [
+          695.34,
+          243.56,
+          734.44,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.906",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Pale Blue",
+      "productCode": "70.906",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:169",
+        "bbox": [
+          734.74,
+          243.56,
+          773.84,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.972",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Green Blue",
+      "productCode": "70.972",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:170",
+        "bbox": [
+          774.14,
+          243.56,
+          813.24,
+          256.56
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.772",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Grey Blue",
+      "productCode": "70.772",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:171",
+        "bbox": [
+          419.53,
+          289.49,
+          458.63,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.943",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Grey Blue",
+      "productCode": "70.943",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:172",
+        "bbox": [
+          458.93,
+          289.49,
+          498.03,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.964",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Field Blue",
+      "productCode": "70.964",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:173",
+        "bbox": [
+          498.33,
+          289.49,
+          537.43,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.816",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Luftwaffe Uniform",
+      "productCode": "70.816",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:174",
+        "bbox": [
+          537.73,
+          289.49,
+          576.83,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.994",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Grey",
+      "productCode": "70.994",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:175",
+        "bbox": [
+          577.13,
+          289.49,
+          616.23,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.989",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Sky Grey",
+      "productCode": "70.989",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:176",
+        "bbox": [
+          616.54,
+          289.49,
+          655.64,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.990",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Light Grey",
+      "productCode": "70.990",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:177",
+        "bbox": [
+          655.94,
+          289.49,
+          695.04,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.905",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Blue Grey Pale",
+      "productCode": "70.905",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:178",
+        "bbox": [
+          695.34,
+          289.49,
+          734.44,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.992",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Neutral Grey",
+      "productCode": "70.992",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:179",
+        "bbox": [
+          734.74,
+          289.49,
+          773.84,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.867",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Blue Grey",
+      "productCode": "70.867",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:180",
+        "bbox": [
+          774.14,
+          289.49,
+          813.24,
+          302.49
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.870",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Medium Sea Grey",
+      "productCode": "70.870",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:181",
+        "bbox": [
+          419.53,
+          335.42,
+          458.63,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.991",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Sea Grey",
+      "productCode": "70.991",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:182",
+        "bbox": [
+          458.93,
+          335.42,
+          498.03,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.773",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Violet Grey",
+      "productCode": "70.773",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:183",
+        "bbox": [
+          498.33,
+          335.42,
+          537.43,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.866",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Grey Green",
+      "productCode": "70.866",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:184",
+        "bbox": [
+          537.73,
+          335.42,
+          576.83,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.862",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Black Grey",
+      "productCode": "70.862",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:185",
+        "bbox": [
+          577.13,
+          335.42,
+          616.23,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.836",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "London Grey",
+      "productCode": "70.836",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:186",
+        "bbox": [
+          616.54,
+          335.42,
+          655.64,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.869",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Basalt Grey",
+      "productCode": "70.869",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:187",
+        "bbox": [
+          655.94,
+          335.42,
+          695.04,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.868",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Dark Sea Green",
+      "productCode": "70.868",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:188",
+        "bbox": [
+          695.34,
+          335.42,
+          734.44,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.995",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "German Grey",
+      "productCode": "70.995",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:189",
+        "bbox": [
+          734.74,
+          335.42,
+          773.84,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.774",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Lavender Grey",
+      "productCode": "70.774",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:190",
+        "bbox": [
+          774.14,
+          335.42,
+          813.24,
+          348.42
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.950",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Black",
+      "productCode": "70.950",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:191",
+        "bbox": [
+          419.53,
+          389.85,
+          458.63,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.861",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gloss Black",
+      "productCode": "70.861",
+      "kind": "paint",
+      "subtype": "Acrylic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:192",
+        "bbox": [
+          458.93,
+          389.85,
+          498.03,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.828",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Mahogany Ink",
+      "productCode": "70.828",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:193",
+        "bbox": [
+          498.33,
+          389.85,
+          537.43,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.939",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Smoke Ink",
+      "productCode": "70.939",
+      "kind": "paint",
+      "subtype": "Ink",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:194",
+        "bbox": [
+          537.73,
+          389.85,
+          576.83,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.997",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Silver",
+      "productCode": "70.997",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:195",
+        "bbox": [
+          577.13,
+          389.85,
+          616.23,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.865",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Oily Steel",
+      "productCode": "70.865",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:196",
+        "bbox": [
+          616.54,
+          389.85,
+          655.64,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.864",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Natural Steel",
+      "productCode": "70.864",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:197",
+        "bbox": [
+          655.94,
+          389.85,
+          695.04,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.863",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gunmetal",
+      "productCode": "70.863",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:198",
+        "bbox": [
+          695.34,
+          389.85,
+          734.44,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.996",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gold",
+      "productCode": "70.996",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:199",
+        "bbox": [
+          734.74,
+          389.85,
+          773.84,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.878",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Old Gold",
+      "productCode": "70.878",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:200",
+        "bbox": [
+          774.14,
+          389.85,
+          813.24,
+          402.85
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.998",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Bronze",
+      "productCode": "70.998",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:201",
+        "bbox": [
+          419.53,
+          444.29,
+          458.63,
+          457.29
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.801",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Brass",
+      "productCode": "70.801",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:202",
+        "bbox": [
+          458.93,
+          444.29,
+          498.03,
+          457.29
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.999",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Copper",
+      "productCode": "70.999",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:203",
+        "bbox": [
+          498.33,
+          444.29,
+          537.43,
+          457.29
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    },
+    {
+      "id": "paint:vallejo:model-color:70.800",
+      "companyId": "vallejo",
+      "rangeId": "model-color",
+      "name": "Gunmetal Blue",
+      "productCode": "70.800",
+      "kind": "paint",
+      "subtype": "Metallic",
+      "colorHex": null,
+      "availability": "unknown",
+      "reviewStatus": "extracted",
+      "source": {
+        "page": 1,
+        "locator": "chart-position:204",
+        "bbox": [
+          537.73,
+          444.29,
+          576.83,
+          457.29
+        ],
+        "id": "vallejo-model-color-cc329-r00"
+      }
+    }
+  ],
+  "excludedAuxiliaries": []
+}

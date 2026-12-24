@@ -1,0 +1,10 @@
+{
+  "reviewedAt": "2026-09-27",
+  "file": "src/data/paint-colors.json",
+  "sha256": "7a5a900f7559e9505b0967cdf8754f481e64eb3ac3cdf82f84345d02ea807fa0",
+  "paintCount": 1277,
+  "sourceCount": 8,
+  "status": "approximate-display-reference",
+  "method": "Visually checked chart layouts and all eight generated swatch contact sheets; corrected PRO Acryl sample positions to exclude printed labels and M/T/F markers.",
+  "limitations": "Not physical measurements or certified manufacturer RGB. Existing staging identity/current-range review gates remain separate. Excludes auxiliaries and the two ambiguous Overlord Brass identities."
+}
